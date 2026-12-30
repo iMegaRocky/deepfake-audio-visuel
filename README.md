@@ -1,22 +1,35 @@
-# Intégrer les modèles V2 dans l'application React
+# Détection de deepfakes audio-visuels
 
-React ne lit pas les fichiers `.keras`. L'application envoie donc la vidéo à un petit serveur Python, qui renvoie le verdict :
+Un réseau regarde le visage, un autre écoute la voix. Si l'un des deux trouve quelque chose de suspect, la vidéo est déclarée fausse.
 
-`React → serveur.py → predire.py → les deux modèles → réponse JSON`
+## Méthode
 
-## 1. Contenu
+| Partie | Entrée | Modèle | Seuil |
+|---|---|---|---|
+| Visage | jusqu'à 8 images | EfficientNetB0 (transfer learning) | 0,30 |
+| Voix | 4 secondes de son, en spectrogramme log-Mel | petit CNN | 0,75 |
 
-| Fichier | Rôle |
+Le score du visage est la moyenne des scores des images. La vidéo est déclarée fausse si `visage >= 0,30` **ou** `voix >= 0,75`. Les deux seuils sont choisis sur la validation.
+
+## Résultats
+
+| Test | Résultat |
 |---|---|
-| `modeles/` | Modèle visage B et modèle voix B |
-| `predire.py` | Prépare la vidéo, calcule les scores et décide |
-| `serveur.py` | Reçoit la vidéo envoyée par React |
-| `videos_test.csv` | 11 vidéos à tester, avec les réponses attendues |
-| `resultats/` | Chiffres et figures pour la page « Résultats » |
+| FakeAVCeleb, visage + voix | 96,5 % (279 vidéos sur 289), F1 macro 0,953 |
+| Celeb-DF v2, visage, jamais vu | AUC 0,718 |
+| In-the-Wild, voix, jamais vu | AUC 0,558 (son propre) et 0,701 (avec bruit), moyenne de 5 entraînements |
 
-## 2. Installer et lancer
+AUC : 0,5 = hasard, 1 = parfait.
 
-Il faut **Python 3.12** et **ffmpeg** (Mac : `brew install ffmpeg`, Windows : `winget install Gyan.FFmpeg`).
+## Limites
+
+Le système est bon sur FakeAVCeleb, mais fragile sur des vidéos inconnues : il accuse souvent de vraies vidéos à tort. Une alerte n'est pas une preuve.
+
+## Lancer le projet
+
+Il faut Python 3.12, Node.js et ffmpeg (Mac : `brew install ffmpeg`, Windows : `winget install Gyan.FFmpeg`).
+
+Le serveur :
 
 ```bash
 python3.12 -m venv venv
@@ -27,88 +40,31 @@ uvicorn serveur:app --port 8000
 
 Sous Windows : `py -3.12 -m venv venv`, puis `venv\Scripts\activate`.
 
-Garde les versions de `requirements.txt` : le modèle voix ne s'ouvre pas avec Keras 3.13.
-Pour essayer sans React, ouvre http://localhost:8000/docs.
-
-## 3. Appeler le serveur depuis React
-
-```jsx
-async function analyserVideo(fichier) {
-  const donnees = new FormData();
-  donnees.append("video", fichier);
-  const reponse = await fetch("http://localhost:8000/analyser", { method: "POST", body: donnees });
-  const resultat = await reponse.json();
-  if (!reponse.ok) throw new Error(typeof resultat.detail === "string" ? resultat.detail : "Analyse impossible.");
-  return resultat;
-}
-```
-
-Ne mets pas `Content-Type` à la main : le navigateur le fait. Exemple de réponse :
-
-```json
-{
-  "verdict": "FAUSSE", "categorie": "B",
-  "score_visage": 0.003, "score_voix": 0.995,
-  "seuil_visage": 0.3, "seuil_voix": 0.75, "visages_detectes": 8
-}
-```
-
-| Valeur | À afficher |
-|---|---|
-| `REELLE` | Aucune manipulation détectée |
-| `FAUSSE` | Manipulation suspectée |
-| `INCOMPLETE` | Analyse incomplète : visage ou son absent. **Ne pas écrire « réelle ».** |
-
-- Catégorie : A = rien, B = voix, C = visage, D = les deux. Elle vaut `null` s'il manque le visage ou le son.
-- Un score vaut `null` si le visage ou le son est absent.
-- Un score n'est pas une probabilité exacte. Écris « score 0,99 », pas « sûr à 99 % ».
-- Affiche toujours : « Résultat indicatif. Le modèle peut se tromper, surtout sur des deepfakes inconnus. »
-
-## 4. Données à tester
-
-### Test 1 : vérifier l'intégration (obligatoire)
-
-`videos_test.csv` contient 11 vidéos du **test** FakeAVCeleb : 2 par catégorie, 2 erreurs connues et 1 vidéo sans visage détecté.
-Donne le dossier qui contient `RealVideo-RealAudio` :
+L'interface, dans un deuxième terminal :
 
 ```bash
-python predire.py --tester "chemin/vers/FakeAVCeleb"
+cd interface-react
+npm install
+npm run dev
 ```
 
-Il faut `11/11 verdicts identiques`, avec des écarts de score proches de 0. Les deux erreurs connues doivent **rester** des erreurs : on vérifie que l'application donne les mêmes réponses que le modèle, pas qu'il est parfait.
-Envoie ensuite quelques-unes de ces vidéos depuis React : le verdict doit être le même.
+## Contenu
 
-### Test 2 : cas particuliers
-
-| Fichier | Résultat normal |
+| Dossier ou fichier | Rôle |
 |---|---|
-| Vidéo sans son | `INCOMPLETE`, ou `FAUSSE` si le visage est suspect |
-| Vidéo sans visage | `INCOMPLETE`, ou `FAUSSE` si la voix est suspecte |
-| Fichier `.txt` | Message « Format non accepté » |
+| `interface-react/` | Interface web |
+| `serveur.py`, `predire.py` | Serveur et calcul du verdict |
+| `modeles/` | Modèle du visage et modèle de la voix |
+| `resultats/` | Résultats principaux et figures |
+| `recherche/` | Notebooks d'entraînement et résultats détaillés |
+| `LISEZ_MOI.md` | Guide technique du serveur et des tests |
 
-### Test 3 : vraies vidéos (pour la démo)
+Les vidéos et les sons des datasets ne sont pas dans ce dépôt.
 
-Filmez 5 à 10 courtes vidéos avec l'accord des personnes : visage de face, une seule personne, au moins 4 secondes de parole. Testez aussi leur version envoyée par WhatsApp.
-Notez toutes les réponses, même fausses. Ces vidéos sont réelles : chaque `FAUSSE` est une fausse alerte. **Ne changez pas les seuils après ce test.**
+## Auteurs
 
-N'utilise pas les vidéos d'entraînement pour montrer que le modèle marche : il les connaît déjà.
+- Manal Nafea : visage, entraînements, application
+- Ahmed Yassine Metkoul : voix, fusion, audit des données
 
-## 5. Chiffres pour la page « Résultats »
-
-| Mesure (modèles B) | Résultat |
-|---|---|
-| Vidéo réelle ou fausse, FakeAVCeleb (289 vidéos) | 96,5 %, F1 macro 0,953 |
-| Visage, dataset inconnu (Celeb-DF v2) | AUC 0,718 |
-| Voix, dataset inconnu (In-the-Wild), 5 graines | AUC 0,558 propre, 0,701 avec bruit |
-
-AUC : 0,5 = hasard, 1 = parfait. Le modèle est bon sur FakeAVCeleb et limité sur des deepfakes inconnus.
-La ligne voix est une moyenne de 5 autres entraînements ; le modèle livré ici obtient 0,669 et 0,708.
-
-## 6. Si ça bloque
-
-| Message | Solution |
-|---|---|
-| `could not be deserialized` | Mauvaise version de Keras : réinstalle `requirements.txt` |
-| `No such file or directory: 'ffmpeg'` | ffmpeg n'est pas installé ou pas dans le PATH |
-| Erreur `CORS` | React doit tourner sur `localhost` ou `127.0.0.1` |
-| `Failed to fetch` | Le serveur n'est pas lancé sur le port 8000 |
+Encadrés par Pr. Oussama Hmidani et Pr. Ismaili Alaoui El Mehdi.
+Faculté des Sciences de Meknès, Université Moulay Ismaïl, 2026-2027.
