@@ -1,0 +1,12 @@
+role,vraie_categorie,vrai_verdict,verdict_attendu,categorie_attendue,score_visage,score_voix,chemin
+bien classee,A,REELLE,REELLE,A,0.0,0.044,RealVideo-RealAudio/Asian (East)/women/id07739/00019.mp4
+bien classee,A,REELLE,REELLE,A,0.0046,0.1708,RealVideo-RealAudio/Asian (East)/men/id00863/00069.mp4
+bien classee,B,FAUSSE,FAUSSE,B,0.0,0.9865,RealVideo-FakeAudio/Caucasian (American)/women/id00462/00143_fake.mp4
+bien classee,B,FAUSSE,FAUSSE,B,0.0,0.9677,RealVideo-FakeAudio/Asian (South)/men/id00033/00276_fake.mp4
+bien classee,C,FAUSSE,FAUSSE,C,1.0,0.1101,FakeVideo-RealAudio/Caucasian (European)/women/id00633/00088_id03589_wavtolip.mp4
+bien classee,C,FAUSSE,FAUSSE,C,1.0,0.0642,FakeVideo-RealAudio/Caucasian (European)/women/id00330/00118_id00365_XV-imLNJvfk.mp4
+bien classee,D,FAUSSE,FAUSSE,D,1.0,0.9978,FakeVideo-FakeAudio/Asian (East)/women/id00363/00014_id08819_wavtolip.mp4
+bien classee,D,FAUSSE,FAUSSE,D,1.0,0.9494,FakeVideo-FakeAudio/Caucasian (American)/men/id01048/00160_3_id00945_wavtolip.mp4
+erreur connue : fausse alerte,A,REELLE,FAUSSE,B,0.1546,0.9088,RealVideo-RealAudio/Caucasian (American)/women/id01075/00160.mp4
+erreur connue : fausse voix ratee,B,FAUSSE,REELLE,A,0.0543,0.7087,RealVideo-FakeAudio/Caucasian (American)/women/id00385/00439_fake.mp4
+aucun visage detecte,A,REELLE,INCOMPLETE,,,0.1276,RealVideo-RealAudio/Caucasian (American)/men/id01210/00283.mp4

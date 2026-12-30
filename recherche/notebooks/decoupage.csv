@@ -1,0 +1,1985 @@
+source,categorie,ensemble,chemin
+id100,A,train,RealVideo-RealAudio/Caucasian (American)/women/id00100/00028.mp4
+id100,B,train,RealVideo-FakeAudio/Caucasian (American)/women/id00100/00028_fake.mp4
+id100,C,train,FakeVideo-RealAudio/Caucasian (American)/women/id00100/00028_id01005_wavtolip.mp4
+id100,D,train,FakeVideo-FakeAudio/Caucasian (American)/women/id00100/00028_2_id00098_wavtolip.mp4
+id1001,A,train,RealVideo-RealAudio/Caucasian (European)/women/id01001/00086.mp4
+id1001,B,train,RealVideo-FakeAudio/Caucasian (European)/women/id01001/00086_fake.mp4
+id1001,C,train,FakeVideo-RealAudio/Caucasian (European)/women/id01001/00086_id00068_wavtolip.mp4
+id1001,D,train,FakeVideo-FakeAudio/Caucasian (European)/women/id01001/00086_id00735_wavtolip.mp4
+id1002,A,train,RealVideo-RealAudio/Caucasian (European)/women/id01002/00043.mp4
+id1002,B,train,RealVideo-FakeAudio/Caucasian (European)/women/id01002/00043_fake.mp4
+id1002,C,train,FakeVideo-RealAudio/Caucasian (European)/women/id01002/00043_id03371_truKMXt8Dak.mp4
+id1002,D,train,FakeVideo-FakeAudio/Caucasian (European)/women/id01002/00043_id00897_wavtolip.mp4
+id1004,A,train,RealVideo-RealAudio/Caucasian (American)/women/id01004/00028.mp4
+id1004,B,train,RealVideo-FakeAudio/Caucasian (American)/women/id01004/00028_fake.mp4
+id1004,C,train,FakeVideo-RealAudio/Caucasian (American)/women/id01004/00028_id00098_wavtolip.mp4
+id1004,D,train,FakeVideo-FakeAudio/Caucasian (American)/women/id01004/00028_id00025_PjSeVtbvSjA_id00100_wavtolip.mp4
+id1005,A,train,RealVideo-RealAudio/Caucasian (American)/women/id01005/00028.mp4
+id1005,B,train,RealVideo-FakeAudio/Caucasian (American)/women/id01005/00028_fake.mp4
+id1005,C,train,FakeVideo-RealAudio/Caucasian (American)/women/id01005/00028_id00835_wavtolip.mp4
+id1005,D,train,FakeVideo-FakeAudio/Caucasian (American)/women/id01005/00028_id02464_1hxJsZYV7mI_id00398_wavtolip.mp4
+id1018,A,train,RealVideo-RealAudio/Caucasian (European)/women/id01018/00072.mp4
+id1018,B,train,RealVideo-FakeAudio/Caucasian (European)/women/id01018/00072_fake.mp4
+id1018,C,train,FakeVideo-RealAudio/Caucasian (European)/women/id01018/00072_id00491_ShjiTWoOtM4.mp4
+id1018,D,train,FakeVideo-FakeAudio/Caucasian (European)/women/id01018/00072_id00569_gSynmpwioV4_faceswap_id00262_wavtolip.mp4
+id1026,A,train,RealVideo-RealAudio/Asian (South)/women/id01026/00083.mp4
+id1026,B,train,RealVideo-FakeAudio/Asian (South)/women/id01026/00083_fake.mp4
+id1026,C,train,FakeVideo-RealAudio/Asian (South)/women/id01026/00083_id04530_W5-PTTL9HzU.mp4
+id1026,D,train,FakeVideo-FakeAudio/Asian (South)/women/id01026/00083_id06437_wavtolip.mp4
+id103,A,train,RealVideo-RealAudio/Asian (South)/men/id00103/00241.mp4
+id103,B,train,RealVideo-FakeAudio/Asian (South)/men/id00103/00241_fake.mp4
+id103,C,train,FakeVideo-RealAudio/Asian (South)/men/id00103/00241_id00414_wavtolip.mp4
+id103,D,train,FakeVideo-FakeAudio/Asian (South)/men/id00103/00241_id06334_wavtolip.mp4
+id1035,A,train,RealVideo-RealAudio/Caucasian (American)/men/id01035/00012.mp4
+id1035,B,train,RealVideo-FakeAudio/Caucasian (American)/men/id01035/00012_fake.mp4
+id1035,C,train,FakeVideo-RealAudio/Caucasian (American)/men/id01035/00012_id00052_NK_leX996Yk.mp4
+id1035,D,train,FakeVideo-FakeAudio/Caucasian (American)/men/id01035/00012_id00021_6uNNej-JZ-c_id00169_wavtolip.mp4
+id1036,A,train,RealVideo-RealAudio/African/men/id01036/00010.mp4
+id1036,B,train,RealVideo-FakeAudio/African/men/id01036/00010_fake.mp4
+id1036,C,train,FakeVideo-RealAudio/African/men/id01036/00010_id00366_wavtolip.mp4
+id1036,D,train,FakeVideo-FakeAudio/African/men/id01036/00010_id01207_mt129WTRSII_id01835_wavtolip.mp4
+id1042,A,train,RealVideo-RealAudio/Caucasian (American)/men/id01042/00154.mp4
+id1042,B,train,RealVideo-FakeAudio/Caucasian (American)/men/id01042/00154_fake.mp4
+id1042,C,train,FakeVideo-RealAudio/Caucasian (American)/men/id01042/00154_id04221_5XfsCrxGvj4.mp4
+id1042,D,train,FakeVideo-FakeAudio/Caucasian (American)/men/id01042/00154_id00243_wavtolip.mp4
+id1044,A,train,RealVideo-RealAudio/Caucasian (American)/men/id01044/00336.mp4
+id1044,B,train,RealVideo-FakeAudio/Caucasian (American)/men/id01044/00336_fake.mp4
+id1044,C,train,FakeVideo-RealAudio/Caucasian (American)/men/id01044/00336_id00243_oWwEIXM3oZQ.mp4
+id1044,D,train,FakeVideo-FakeAudio/Caucasian (American)/men/id01044/00336_id01192_kAht8HG7-1s_faceswap_id04034_wavtolip.mp4
+id1048,A,test,RealVideo-RealAudio/Caucasian (American)/men/id01048/00160.mp4
+id1048,B,test,RealVideo-FakeAudio/Caucasian (American)/men/id01048/00160_fake.mp4
+id1048,C,test,FakeVideo-RealAudio/Caucasian (American)/men/id01048/00160_id01042_afqWPqWwJIY.mp4
+id1048,D,test,FakeVideo-FakeAudio/Caucasian (American)/men/id01048/00160_3_id00945_wavtolip.mp4
+id1051,A,train,RealVideo-RealAudio/Caucasian (European)/men/id01051/00322.mp4
+id1051,B,train,RealVideo-FakeAudio/Caucasian (European)/men/id01051/00322_fake.mp4
+id1051,C,train,FakeVideo-RealAudio/Caucasian (European)/men/id01051/00322_id00498_wavtolip.mp4
+id1051,D,train,FakeVideo-FakeAudio/Caucasian (European)/men/id01051/00322_id00709_Rh23ELMGsIQ_id00520_wavtolip.mp4
+id1052,A,train,RealVideo-RealAudio/Caucasian (European)/men/id01052/00076.mp4
+id1052,B,train,RealVideo-FakeAudio/Caucasian (European)/men/id01052/00076_fake.mp4
+id1052,C,train,FakeVideo-RealAudio/Caucasian (European)/men/id01052/00076_id01098_BwmSumx6P1U.mp4
+id1052,D,train,FakeVideo-FakeAudio/Caucasian (European)/men/id01052/00076_id00709_Rh23ELMGsIQ_faceswap_id00265_wavtolip.mp4
+id1058,A,val,RealVideo-RealAudio/Caucasian (European)/men/id01058/00005.mp4
+id1058,B,val,RealVideo-FakeAudio/Caucasian (European)/men/id01058/00005_fake.mp4
+id1058,C,val,FakeVideo-RealAudio/Caucasian (European)/men/id01058/00005_id00368_wavtolip.mp4
+id1058,D,val,FakeVideo-FakeAudio/Caucasian (European)/men/id01058/00005_id01157_wavtolip.mp4
+id1075,A,test,RealVideo-RealAudio/Caucasian (American)/women/id01075/00160.mp4
+id1075,B,test,RealVideo-FakeAudio/Caucasian (American)/women/id01075/00160_fake.mp4
+id1075,C,test,FakeVideo-RealAudio/Caucasian (American)/women/id01075/00160_3.mp4
+id1075,D,test,FakeVideo-FakeAudio/Caucasian (American)/women/id01075/00160_2_id00180_wavtolip.mp4
+id1076,A,train,RealVideo-RealAudio/African/men/id01076/00005.mp4
+id1076,B,train,RealVideo-FakeAudio/African/men/id01076/00005_fake.mp4
+id1076,C,train,FakeVideo-RealAudio/African/men/id01076/00005_id01856_wavtolip.mp4
+id1076,D,train,FakeVideo-FakeAudio/African/men/id01076/00005_id00944_DiW5D62667U_id01691_wavtolip.mp4
+id1091,A,train,RealVideo-RealAudio/Caucasian (American)/women/id01091/00236.mp4
+id1091,B,train,RealVideo-FakeAudio/Caucasian (American)/women/id01091/00236_fake.mp4
+id1091,C,train,FakeVideo-RealAudio/Caucasian (American)/women/id01091/00236_id00842_wavtolip.mp4
+id1091,D,train,FakeVideo-FakeAudio/Caucasian (American)/women/id01091/00236_id00618_wavtolip.mp4
+id1096,A,train,RealVideo-RealAudio/Caucasian (American)/men/id01096/00037.mp4
+id1096,B,train,RealVideo-FakeAudio/Caucasian (American)/men/id01096/00037_fake.mp4
+id1096,C,train,FakeVideo-RealAudio/Caucasian (American)/men/id01096/00037_id00943_LxSv2rnBGA8.mp4
+id1096,D,train,FakeVideo-FakeAudio/Caucasian (American)/men/id01096/00037_id00052_wavtolip.mp4
+id1098,A,train,RealVideo-RealAudio/Caucasian (European)/men/id01098/00044.mp4
+id1098,B,train,RealVideo-FakeAudio/Caucasian (European)/men/id01098/00044_fake.mp4
+id1098,C,train,FakeVideo-RealAudio/Caucasian (European)/men/id01098/00044_id01058_wavtolip.mp4
+id1098,D,train,FakeVideo-FakeAudio/Caucasian (European)/men/id01098/00044_id01102_aGFUkdgmo3A_faceswap_id00192_wavtolip.mp4
+id1099,A,train,RealVideo-RealAudio/Caucasian (European)/men/id01099/00206.mp4
+id1099,B,train,RealVideo-FakeAudio/Caucasian (European)/men/id01099/00206_fake.mp4
+id1099,C,train,FakeVideo-RealAudio/Caucasian (European)/men/id01099/00206_id00225_wavtolip.mp4
+id1099,D,train,FakeVideo-FakeAudio/Caucasian (European)/men/id01099/00206_id01157_yDgqfOWVKko_id00999_wavtolip.mp4
+id1102,A,train,RealVideo-RealAudio/Caucasian (European)/men/id01102/00197.mp4
+id1102,B,train,RealVideo-FakeAudio/Caucasian (European)/men/id01102/00197_fake.mp4
+id1102,C,train,FakeVideo-RealAudio/Caucasian (European)/men/id01102/00197_id00187_wavtolip.mp4
+id1102,D,train,FakeVideo-FakeAudio/Caucasian (European)/men/id01102/00197_id01051_jPxk6s6FM6Y_id00187_wavtolip.mp4
+id1105,A,val,RealVideo-RealAudio/Caucasian (American)/men/id01105/00083.mp4
+id1105,B,val,RealVideo-FakeAudio/Caucasian (American)/men/id01105/00083_fake.mp4
+id1105,C,val,FakeVideo-RealAudio/Caucasian (American)/men/id01105/00083_id01044_yL58R6zBNf4.mp4
+id1105,D,val,FakeVideo-FakeAudio/Caucasian (American)/men/id01105/00083_id03678_wavtolip.mp4
+id1123,A,train,RealVideo-RealAudio/Caucasian (European)/men/id01123/00072.mp4
+id1123,B,train,RealVideo-FakeAudio/Caucasian (European)/men/id01123/00072_fake.mp4
+id1123,C,train,FakeVideo-RealAudio/Caucasian (European)/men/id01123/00072_id00305_wavtolip.mp4
+id1123,D,train,FakeVideo-FakeAudio/Caucasian (European)/men/id01123/00072_id00694_fIQsOJG81w4_id02567_wavtolip.mp4
+id1124,A,train,RealVideo-RealAudio/Caucasian (American)/men/id01124/00063.mp4
+id1124,B,train,RealVideo-FakeAudio/Caucasian (American)/men/id01124/00063_fake.mp4
+id1124,C,train,FakeVideo-RealAudio/Caucasian (American)/men/id01124/00063_id00696_7PrURACjhqU.mp4
+id1124,D,train,FakeVideo-FakeAudio/Caucasian (American)/men/id01124/00063_id00021_wavtolip.mp4
+id1126,A,train,RealVideo-RealAudio/Caucasian (European)/men/id01126/00040.mp4
+id1126,B,train,RealVideo-FakeAudio/Caucasian (European)/men/id01126/00040_fake.mp4
+id1126,C,train,FakeVideo-RealAudio/Caucasian (European)/men/id01126/00040_id00535_wavtolip.mp4
+id1126,D,train,FakeVideo-FakeAudio/Caucasian (European)/men/id01126/00040_id01102_wavtolip.mp4
+id1154,A,val,RealVideo-RealAudio/Caucasian (European)/men/id01154/00118.mp4
+id1154,B,val,RealVideo-FakeAudio/Caucasian (European)/men/id01154/00118_fake.mp4
+id1154,C,val,FakeVideo-RealAudio/Caucasian (European)/men/id01154/00118_id02567_4Ao5jgpSXdw.mp4
+id1154,D,val,FakeVideo-FakeAudio/Caucasian (European)/men/id01154/00118_id00266_wavtolip.mp4
+id1156,A,train,RealVideo-RealAudio/Caucasian (European)/men/id01156/00078.mp4
+id1156,B,train,RealVideo-FakeAudio/Caucasian (European)/men/id01156/00078_fake.mp4
+id1156,C,train,FakeVideo-RealAudio/Caucasian (European)/men/id01156/00078_id00519_wavtolip.mp4
+id1156,D,train,FakeVideo-FakeAudio/Caucasian (European)/men/id01156/00078_id00292_qELK8N_DykA_faceswap_id00981_wavtolip.mp4
+id1157,A,train,RealVideo-RealAudio/Caucasian (European)/men/id01157/00048.mp4
+id1157,B,train,RealVideo-FakeAudio/Caucasian (European)/men/id01157/00048_fake.mp4
+id1157,C,train,FakeVideo-RealAudio/Caucasian (European)/men/id01157/00048_id00594_2WHHoksbeVw.mp4
+id1157,D,train,FakeVideo-FakeAudio/Caucasian (European)/men/id01157/00048_id00183_wavtolip.mp4
+id1163,A,train,RealVideo-RealAudio/Caucasian (American)/men/id01163/00195.mp4
+id1163,B,train,RealVideo-FakeAudio/Caucasian (American)/men/id01163/00195_fake.mp4
+id1163,C,train,FakeVideo-RealAudio/Caucasian (American)/men/id01163/00195_id00018_sap-FjURHlc_faceswap.mp4
+id1163,D,train,FakeVideo-FakeAudio/Caucasian (American)/men/id01163/00195_id00062_wavtolip.mp4
+id1168,A,train,RealVideo-RealAudio/Caucasian (American)/men/id01168/00028.mp4
+id1168,B,train,RealVideo-FakeAudio/Caucasian (American)/men/id01168/00028_fake.mp4
+id1168,C,train,FakeVideo-RealAudio/Caucasian (American)/men/id01168/00028_id00971_edWrVVn-rC4.mp4
+id1168,D,train,FakeVideo-FakeAudio/Caucasian (American)/men/id01168/00028_id01172_8f8sdrQatpw_id04219_wavtolip.mp4
+id1170,A,train,RealVideo-RealAudio/African/men/id01170/00021.mp4
+id1170,B,train,RealVideo-FakeAudio/African/men/id01170/00021_fake.mp4
+id1170,C,train,FakeVideo-RealAudio/African/men/id01170/00021_id01597_52WEZxe4_GE.mp4
+id1170,D,train,FakeVideo-FakeAudio/African/men/id01170/00021_id04727_AAnyugIAXao_id01392_wavtolip.mp4
+id1171,A,train,RealVideo-RealAudio/African/men/id01171/00053.mp4
+id1171,B,train,RealVideo-FakeAudio/African/men/id01171/00053_fake.mp4
+id1171,C,train,FakeVideo-RealAudio/African/men/id01171/00053_id01779_wavtolip.mp4
+id1171,D,train,FakeVideo-FakeAudio/African/men/id01171/00053_id02494_lObg47hQleE_faceswap_id01779_wavtolip.mp4
+id1172,A,train,RealVideo-RealAudio/Caucasian (American)/men/id01172/00015.mp4
+id1172,B,train,RealVideo-FakeAudio/Caucasian (American)/men/id01172/00015_fake.mp4
+id1172,C,train,FakeVideo-RealAudio/Caucasian (American)/men/id01172/00015_id01182_zca-PHR_U40_faceswap.mp4
+id1172,D,train,FakeVideo-FakeAudio/Caucasian (American)/men/id01172/00015_id04073_KT7B07WFWyM_id01105_wavtolip.mp4
+id1175,A,val,RealVideo-RealAudio/Caucasian (American)/men/id01175/00025.mp4
+id1175,B,val,RealVideo-FakeAudio/Caucasian (American)/men/id01175/00025_fake.mp4
+id1175,C,val,FakeVideo-RealAudio/Caucasian (American)/men/id01175/00025_id01182_zca-PHR_U40_faceswap.mp4
+id1175,D,val,FakeVideo-FakeAudio/Caucasian (American)/men/id01175/00025_id01096_wavtolip.mp4
+id1178,A,train,RealVideo-RealAudio/African/women/id01178/00028.mp4
+id1178,B,train,RealVideo-FakeAudio/African/women/id01178/00028_fake.mp4
+id1178,C,train,FakeVideo-RealAudio/African/women/id01178/00028_id02301_wavtolip.mp4
+id1178,D,train,FakeVideo-FakeAudio/African/women/id01178/00028_id05252_CMxIX3absYM_faceswap_id01838_wavtolip.mp4
+id1179,A,test,RealVideo-RealAudio/African/men/id01179/00160.mp4
+id1179,B,test,RealVideo-FakeAudio/African/men/id01179/00160_fake.mp4
+id1179,C,test,FakeVideo-RealAudio/African/men/id01179/00160_id02342_RJPBPhJB8TA.mp4
+id1179,D,test,FakeVideo-FakeAudio/African/men/id01179/00160_id01691_wavtolip.mp4
+id1182,A,train,RealVideo-RealAudio/Caucasian (American)/men/id01182/00167.mp4
+id1182,B,train,RealVideo-FakeAudio/Caucasian (American)/men/id01182/00167_fake.mp4
+id1182,C,train,FakeVideo-RealAudio/Caucasian (American)/men/id01182/00167_id00020_VXYAbbQWyQM_faceswap.mp4
+id1182,D,train,FakeVideo-FakeAudio/Caucasian (American)/men/id01182/00167_id04073_KT7B07WFWyM_id03525_wavtolip.mp4
+id1192,A,train,RealVideo-RealAudio/Caucasian (American)/men/id01192/00217.mp4
+id1192,B,train,RealVideo-FakeAudio/Caucasian (American)/men/id01192/00217_fake.mp4
+id1192,C,train,FakeVideo-RealAudio/Caucasian (American)/men/id01192/00217_id00708_wavtolip.mp4
+id1192,D,train,FakeVideo-FakeAudio/Caucasian (American)/men/id01192/00217_id00169_wavtolip.mp4
+id1201,A,val,RealVideo-RealAudio/Caucasian (American)/men/id01201/00028.mp4
+id1201,B,val,RealVideo-FakeAudio/Caucasian (American)/men/id01201/00028_fake.mp4
+id1201,C,val,FakeVideo-RealAudio/Caucasian (American)/men/id01201/00028_id00184_wavtolip.mp4
+id1201,D,val,FakeVideo-FakeAudio/Caucasian (American)/men/id01201/00028_id00052_NK_leX996Yk_id00243_wavtolip.mp4
+id1204,A,val,RealVideo-RealAudio/Asian (East)/men/id01204/00092.mp4
+id1204,B,val,RealVideo-FakeAudio/Asian (East)/men/id01204/00092_fake.mp4
+id1204,C,val,FakeVideo-RealAudio/Asian (East)/men/id01204/00092_id02493_zYAm6W46Mcg.mp4
+id1204,D,val,FakeVideo-FakeAudio/Asian (East)/men/id01204/00092_id09053_6baCAGutGFg_id04789_wavtolip.mp4
+id1207,A,val,RealVideo-RealAudio/African/men/id01207/00320.mp4
+id1207,B,val,RealVideo-FakeAudio/African/men/id01207/00320_fake.mp4
+id1207,C,val,FakeVideo-RealAudio/African/men/id01207/00320_id01920_wavtolip.mp4
+id1207,D,val,FakeVideo-FakeAudio/African/men/id01207/00320_id00076_Isiq7cA-DNE_faceswap_id04727_wavtolip.mp4
+id1210,A,test,RealVideo-RealAudio/Caucasian (American)/men/id01210/00283.mp4
+id1210,B,test,RealVideo-FakeAudio/Caucasian (American)/men/id01210/00283_fake.mp4
+id1210,C,test,FakeVideo-RealAudio/Caucasian (American)/men/id01210/00283_0.mp4
+id1210,D,test,FakeVideo-FakeAudio/Caucasian (American)/men/id01210/00283_id01175_wavtolip.mp4
+id1211,A,val,RealVideo-RealAudio/Caucasian (American)/men/id01211/00023.mp4
+id1211,B,val,RealVideo-FakeAudio/Caucasian (American)/men/id01211/00023_fake.mp4
+id1211,C,val,FakeVideo-RealAudio/Caucasian (American)/men/id01211/00023_id01175_wavtolip.mp4
+id1211,D,val,FakeVideo-FakeAudio/Caucasian (American)/men/id01211/00023_id01192_kAht8HG7-1s_id00020_wavtolip.mp4
+id1212,A,train,RealVideo-RealAudio/Asian (East)/men/id01212/00183.mp4
+id1212,B,train,RealVideo-FakeAudio/Asian (East)/men/id01212/00183_fake.mp4
+id1212,C,train,FakeVideo-RealAudio/Asian (East)/men/id01212/00183_id04222_EAw7MSynKF8.mp4
+id1212,D,train,FakeVideo-FakeAudio/Asian (East)/men/id01212/00183_id00863_wavtolip.mp4
+id1215,A,test,RealVideo-RealAudio/Asian (East)/men/id01215/00001.mp4
+id1215,B,test,RealVideo-FakeAudio/Asian (East)/men/id01215/00001_fake.mp4
+id1215,C,test,FakeVideo-RealAudio/Asian (East)/men/id01215/00001_id07102_wavtolip.mp4
+id1215,D,test,FakeVideo-FakeAudio/Asian (East)/men/id01215/00001_0_id06269_wavtolip.mp4
+id1216,A,test,RealVideo-RealAudio/Caucasian (American)/women/id01216/00025.mp4
+id1216,B,test,RealVideo-FakeAudio/Caucasian (American)/women/id01216/00025_fake.mp4
+id1216,C,test,FakeVideo-RealAudio/Caucasian (American)/women/id01216/00025_0.mp4
+id1216,D,test,FakeVideo-FakeAudio/Caucasian (American)/women/id01216/00025_id01231_XXpYdOHUF-g_id03781_wavtolip.mp4
+id1217,A,test,RealVideo-RealAudio/Caucasian (American)/women/id01217/00005.mp4
+id1217,B,test,RealVideo-FakeAudio/Caucasian (American)/women/id01217/00005_fake.mp4
+id1217,C,test,FakeVideo-RealAudio/Caucasian (American)/women/id01217/00005_id00842_wavtolip.mp4
+id1217,D,test,FakeVideo-FakeAudio/Caucasian (American)/women/id01217/00005_id01091_oM2XdIGMM2c_id00842_wavtolip.mp4
+id1223,A,test,RealVideo-RealAudio/Caucasian (American)/women/id01223/00255.mp4
+id1223,B,test,RealVideo-FakeAudio/Caucasian (American)/women/id01223/00255_fake.mp4
+id1223,C,test,FakeVideo-RealAudio/Caucasian (American)/women/id01223/00255_id01075_wavtolip.mp4
+id1223,D,test,FakeVideo-FakeAudio/Caucasian (American)/women/id01223/00255_id00145_JveyoCdoCuI_id00180_wavtolip.mp4
+id1225,A,train,RealVideo-RealAudio/Caucasian (American)/women/id01225/00300.mp4
+id1225,B,train,RealVideo-FakeAudio/Caucasian (American)/women/id01225/00300_fake.mp4
+id1225,C,train,FakeVideo-RealAudio/Caucasian (American)/women/id01225/00300_id00097_PchMB8-P1lw.mp4
+id1225,D,train,FakeVideo-FakeAudio/Caucasian (American)/women/id01225/00300_id03605_wavtolip.mp4
+id1227,A,train,RealVideo-RealAudio/Caucasian (American)/women/id01227/00052.mp4
+id1227,B,train,RealVideo-FakeAudio/Caucasian (American)/women/id01227/00052_fake.mp4
+id1227,C,train,FakeVideo-RealAudio/Caucasian (American)/women/id01227/00052_id00180_wavtolip.mp4
+id1227,D,train,FakeVideo-FakeAudio/Caucasian (American)/women/id01227/00052_id00752_mqS1sUVFjhM_id00291_wavtolip.mp4
+id1231,A,test,RealVideo-RealAudio/Caucasian (American)/women/id01231/00015.mp4
+id1231,B,test,RealVideo-FakeAudio/Caucasian (American)/women/id01231/00015_fake.mp4
+id1231,C,test,FakeVideo-RealAudio/Caucasian (American)/women/id01231/00015_id00272_VLY1boTtbRM.mp4
+id1231,D,test,FakeVideo-FakeAudio/Caucasian (American)/women/id01231/00015_id00272_VLY1boTtbRM_faceswap_id00841_wavtolip.mp4
+id1236,A,train,RealVideo-RealAudio/African/men/id01236/00005.mp4
+id1236,B,train,RealVideo-FakeAudio/African/men/id01236/00005_fake.mp4
+id1236,C,train,FakeVideo-RealAudio/African/men/id01236/00005_id00391_wavtolip.mp4
+id1236,D,train,FakeVideo-FakeAudio/African/men/id01236/00005_id02296_wavtolip.mp4
+id1238,A,train,RealVideo-RealAudio/Caucasian (American)/women/id01238/00037.mp4
+id1238,B,train,RealVideo-FakeAudio/Caucasian (American)/women/id01238/00037_fake.mp4
+id1238,C,train,FakeVideo-RealAudio/Caucasian (American)/women/id01238/00037_id00462_EMnGfAq9gg4.mp4
+id1238,D,train,FakeVideo-FakeAudio/Caucasian (American)/women/id01238/00037_id00291_L_SLT-j82Ms_id01238_wavtolip.mp4
+id1239,A,train,RealVideo-RealAudio/Caucasian (American)/men/id01239/00280.mp4
+id1239,B,train,RealVideo-FakeAudio/Caucasian (American)/men/id01239/00280_fake.mp4
+id1239,C,train,FakeVideo-RealAudio/Caucasian (American)/men/id01239/00280_id00777_PJMefOkcIoo.mp4
+id1239,D,train,FakeVideo-FakeAudio/Caucasian (American)/men/id01239/00280_id04216_uDwxIsHkBIM_id01035_wavtolip.mp4
+id1245,A,train,RealVideo-RealAudio/Caucasian (American)/women/id01245/00028.mp4
+id1245,B,train,RealVideo-FakeAudio/Caucasian (American)/women/id01245/00028_fake.mp4
+id1245,C,train,FakeVideo-RealAudio/Caucasian (American)/women/id01245/00028_id00616_wavtolip.mp4
+id1245,D,train,FakeVideo-FakeAudio/Caucasian (American)/women/id01245/00028_id00458_wavtolip.mp4
+id1248,A,train,RealVideo-RealAudio/Caucasian (American)/women/id01248/00005.mp4
+id1248,B,train,RealVideo-FakeAudio/Caucasian (American)/women/id01248/00005_fake.mp4
+id1248,C,train,FakeVideo-RealAudio/Caucasian (American)/women/id01248/00005_id00835_wavtolip.mp4
+id1248,D,train,FakeVideo-FakeAudio/Caucasian (American)/women/id01248/00005_id00428_wavtolip.mp4
+id126,A,val,RealVideo-RealAudio/Asian (East)/men/id00126/00173.mp4
+id126,B,val,RealVideo-FakeAudio/Asian (East)/men/id00126/00173_fake.mp4
+id126,C,val,FakeVideo-RealAudio/Asian (East)/men/id00126/00173_id08652_wavtolip.mp4
+id126,D,val,FakeVideo-FakeAudio/Asian (East)/men/id00126/00173_id00560_HCZHIOhZ6XM_id03965_wavtolip.mp4
+id1281,A,train,RealVideo-RealAudio/Asian (East)/women/id01281/00040.mp4
+id1281,B,train,RealVideo-FakeAudio/Asian (East)/women/id01281/00040_fake.mp4
+id1281,C,train,FakeVideo-RealAudio/Asian (East)/women/id01281/00040_id00935_09fNE0b4Dlg.mp4
+id1281,D,train,FakeVideo-FakeAudio/Asian (East)/women/id01281/00040_id09181_ypUYBHscgD8_faceswap_id05576_wavtolip.mp4
+id137,A,train,RealVideo-RealAudio/Asian (East)/women/id00137/00025.mp4
+id137,B,train,RealVideo-FakeAudio/Asian (East)/women/id00137/00025_fake.mp4
+id137,C,train,FakeVideo-RealAudio/Asian (East)/women/id00137/00025_id07383_wavtolip.mp4
+id137,D,train,FakeVideo-FakeAudio/Asian (East)/women/id00137/00025_id06427_dBBAKe2EA_o_id05631_wavtolip.mp4
+id1392,A,train,RealVideo-RealAudio/African/men/id01392/00167.mp4
+id1392,B,train,RealVideo-FakeAudio/African/men/id01392/00167_fake.mp4
+id1392,C,train,FakeVideo-RealAudio/African/men/id01392/00167_id00701_lW6uzLIOwd0.mp4
+id1392,D,train,FakeVideo-FakeAudio/African/men/id01392/00167_id02005_wavtolip.mp4
+id145,A,test,RealVideo-RealAudio/Caucasian (American)/women/id00145/00043.mp4
+id145,B,test,RealVideo-FakeAudio/Caucasian (American)/women/id00145/00043_fake.mp4
+id145,C,test,FakeVideo-RealAudio/Caucasian (American)/women/id00145/00043_id00462_wavtolip.mp4
+id145,D,test,FakeVideo-FakeAudio/Caucasian (American)/women/id00145/00043_id00025_PjSeVtbvSjA_id01075_wavtolip.mp4
+id1451,A,test,RealVideo-RealAudio/Asian (East)/women/id01451/00099.mp4
+id1451,B,test,RealVideo-FakeAudio/Asian (East)/women/id01451/00099_fake.mp4
+id1451,C,test,FakeVideo-RealAudio/Asian (East)/women/id01451/00099_id08397_wavtolip.mp4
+id1451,D,test,FakeVideo-FakeAudio/Asian (East)/women/id01451/00099_id09171_B-JRLp6chC0_faceswap_id08819_wavtolip.mp4
+id1452,A,train,RealVideo-RealAudio/African/men/id01452/00001.mp4
+id1452,B,train,RealVideo-FakeAudio/African/men/id01452/00001_fake.mp4
+id1452,C,train,FakeVideo-RealAudio/African/men/id01452/00001_id00476_wavtolip.mp4
+id1452,D,train,FakeVideo-FakeAudio/African/men/id01452/00001_id02005_wavtolip.mp4
+id149,A,val,RealVideo-RealAudio/Asian (South)/women/id00149/00284.mp4
+id149,B,val,RealVideo-FakeAudio/Asian (South)/women/id00149/00284_fake.mp4
+id149,C,val,FakeVideo-RealAudio/Asian (South)/women/id00149/00284_id03559_pgetxl1qbzM.mp4
+id149,D,val,FakeVideo-FakeAudio/Asian (South)/women/id00149/00284_id06232_wavtolip.mp4
+id1521,A,train,RealVideo-RealAudio/African/men/id01521/00109.mp4
+id1521,B,train,RealVideo-FakeAudio/African/men/id01521/00109_fake.mp4
+id1521,C,train,FakeVideo-RealAudio/African/men/id01521/00109_id01972_hBYoeQTm8ZQ.mp4
+id1521,D,train,FakeVideo-FakeAudio/African/men/id01521/00109_id01637_5VjcPZm8knM_id01544_wavtolip.mp4
+id1528,A,train,RealVideo-RealAudio/African/men/id01528/00017.mp4
+id1528,B,train,RealVideo-FakeAudio/African/men/id01528/00017_fake.mp4
+id1528,C,train,FakeVideo-RealAudio/African/men/id01528/00017_id01452_4MqeoSxSy3w.mp4
+id1528,D,train,FakeVideo-FakeAudio/African/men/id01528/00017_id02296_wavtolip.mp4
+id1530,A,test,RealVideo-RealAudio/African/men/id01530/00002.mp4
+id1530,B,test,RealVideo-FakeAudio/African/men/id01530/00002_fake.mp4
+id1530,C,test,FakeVideo-RealAudio/African/men/id01530/00002_id01691_IVtS5z8Jrrk.mp4
+id1530,D,test,FakeVideo-FakeAudio/African/men/id01530/00002_id01598_jU0e5_ktk-0_id01637_wavtolip.mp4
+id1532,A,test,RealVideo-RealAudio/African/women/id01532/00065.mp4
+id1532,B,test,RealVideo-FakeAudio/African/women/id01532/00065_fake.mp4
+id1532,C,test,FakeVideo-RealAudio/African/women/id01532/00065_id03569_YO0EpPm9p-8.mp4
+id1532,D,test,FakeVideo-FakeAudio/African/women/id01532/00065_id00568_gakhcJXnJZ8_id03747_wavtolip.mp4
+id1544,A,test,RealVideo-RealAudio/African/men/id01544/00044.mp4
+id1544,B,test,RealVideo-FakeAudio/African/men/id01544/00044_fake.mp4
+id1544,C,test,FakeVideo-RealAudio/African/men/id01544/00044_id00366_RSOgEoek8WM.mp4
+id1544,D,test,FakeVideo-FakeAudio/African/men/id01544/00044_id00166_wavtolip.mp4
+id1589,A,test,RealVideo-RealAudio/Asian (East)/men/id01589/00017.mp4
+id1589,B,test,RealVideo-FakeAudio/Asian (East)/men/id01589/00017_fake.mp4
+id1589,C,test,FakeVideo-RealAudio/Asian (East)/men/id01589/00017_id01683_wavtolip.mp4
+id1589,D,test,FakeVideo-FakeAudio/Asian (East)/men/id01589/00017_id03889_C54Tw6xrc4U_faceswap_id03889_wavtolip.mp4
+id1597,A,train,RealVideo-RealAudio/African/men/id01597/00005.mp4
+id1597,B,train,RealVideo-FakeAudio/African/men/id01597/00005_fake.mp4
+id1597,C,train,FakeVideo-RealAudio/African/men/id01597/00005_id02316_wavtolip.mp4
+id1597,D,train,FakeVideo-FakeAudio/African/men/id01597/00005_id01392_wavtolip.mp4
+id1598,A,train,RealVideo-RealAudio/African/men/id01598/00044.mp4
+id1598,B,train,RealVideo-FakeAudio/African/men/id01598/00044_fake.mp4
+id1598,C,train,FakeVideo-RealAudio/African/men/id01598/00044_id01528_wavtolip.mp4
+id1598,D,train,FakeVideo-FakeAudio/African/men/id01598/00044_id01452_wavtolip.mp4
+id1610,A,train,RealVideo-RealAudio/African/men/id01610/00090.mp4
+id1610,B,train,RealVideo-FakeAudio/African/men/id01610/00090_fake.mp4
+id1610,C,train,FakeVideo-RealAudio/African/men/id01610/00090_id02296_wavtolip.mp4
+id1610,D,train,FakeVideo-FakeAudio/African/men/id01610/00090_id01179_RnqLJMrWELw_id01452_wavtolip.mp4
+id1637,A,train,RealVideo-RealAudio/African/men/id01637/00002.mp4
+id1637,B,train,RealVideo-FakeAudio/African/men/id01637/00002_fake.mp4
+id1637,C,train,FakeVideo-RealAudio/African/men/id01637/00002_3.mp4
+id1637,D,train,FakeVideo-FakeAudio/African/men/id01637/00002_2_id01452_wavtolip.mp4
+id166,A,val,RealVideo-RealAudio/African/men/id00166/00010.mp4
+id166,B,val,RealVideo-FakeAudio/African/men/id00166/00010_fake.mp4
+id166,C,val,FakeVideo-RealAudio/African/men/id00166/00010_id02005_7_Egh9mW5y4.mp4
+id166,D,val,FakeVideo-FakeAudio/African/men/id00166/00010_id00476_wavtolip.mp4
+id1661,A,train,RealVideo-RealAudio/African/women/id01661/00059.mp4
+id1661,B,train,RealVideo-FakeAudio/African/women/id01661/00059_fake.mp4
+id1661,C,train,FakeVideo-RealAudio/African/women/id01661/00059_id04055_wavtolip.mp4
+id1661,D,train,FakeVideo-FakeAudio/African/women/id01661/00059_id03713_wavtolip.mp4
+id1683,A,train,RealVideo-RealAudio/Asian (East)/men/id01683/00052.mp4
+id1683,B,train,RealVideo-FakeAudio/Asian (East)/men/id01683/00052_fake.mp4
+id1683,C,train,FakeVideo-RealAudio/Asian (East)/men/id01683/00052_id02365_KTHM_LvjcgY.mp4
+id1683,D,train,FakeVideo-FakeAudio/Asian (East)/men/id01683/00052_id02365_KTHM_LvjcgY_id05332_wavtolip.mp4
+id169,A,train,RealVideo-RealAudio/Caucasian (American)/men/id00169/00021.mp4
+id169,B,train,RealVideo-FakeAudio/Caucasian (American)/men/id00169/00021_fake.mp4
+id169,C,train,FakeVideo-RealAudio/Caucasian (American)/men/id00169/00021_id00018_sap-FjURHlc.mp4
+id169,D,train,FakeVideo-FakeAudio/Caucasian (American)/men/id00169/00021_id00020_wavtolip.mp4
+id1691,A,train,RealVideo-RealAudio/African/men/id01691/00045.mp4
+id1691,B,train,RealVideo-FakeAudio/African/men/id01691/00045_fake.mp4
+id1691,C,train,FakeVideo-RealAudio/African/men/id01691/00045_id01995_wavtolip.mp4
+id1691,D,train,FakeVideo-FakeAudio/African/men/id01691/00045_id00944_wavtolip.mp4
+id171,A,train,RealVideo-RealAudio/Caucasian (European)/men/id00171/00092.mp4
+id171,B,train,RealVideo-FakeAudio/Caucasian (European)/men/id00171/00092_fake.mp4
+id171,C,train,FakeVideo-RealAudio/Caucasian (European)/men/id00171/00092_id00520_dOAxKi1t6GI.mp4
+id171,D,train,FakeVideo-FakeAudio/Caucasian (European)/men/id00171/00092_id00292_wavtolip.mp4
+id1717,A,train,RealVideo-RealAudio/African/men/id01717/00005.mp4
+id1717,B,train,RealVideo-FakeAudio/African/men/id01717/00005_fake.mp4
+id1717,C,train,FakeVideo-RealAudio/African/men/id01717/00005_id02005_7_Egh9mW5y4.mp4
+id1717,D,train,FakeVideo-FakeAudio/African/men/id01717/00005_id01920_w9C_knCPD94_id01598_wavtolip.mp4
+id173,A,train,RealVideo-RealAudio/African/men/id00173/00118.mp4
+id173,B,train,RealVideo-FakeAudio/African/men/id00173/00118_fake.mp4
+id173,C,train,FakeVideo-RealAudio/African/men/id00173/00118_id01207_mt129WTRSII.mp4
+id173,D,train,FakeVideo-FakeAudio/African/men/id00173/00118_id01691_wavtolip.mp4
+id1779,A,val,RealVideo-RealAudio/African/men/id01779/00010.mp4
+id1779,B,val,RealVideo-FakeAudio/African/men/id01779/00010_fake.mp4
+id1779,C,val,FakeVideo-RealAudio/African/men/id01779/00010_id01036_wavtolip.mp4
+id1779,D,val,FakeVideo-FakeAudio/African/men/id01779/00010_id01856_6Q2f3b1QNRM_id00830_wavtolip.mp4
+id1783,A,train,RealVideo-RealAudio/African/women/id01783/00015.mp4
+id1783,B,train,RealVideo-FakeAudio/African/women/id01783/00015_fake.mp4
+id1783,C,train,FakeVideo-RealAudio/African/women/id01783/00015_id04540_wavtolip.mp4
+id1783,D,train,FakeVideo-FakeAudio/African/women/id01783/00015_id04376_wavtolip.mp4
+id179,A,test,RealVideo-RealAudio/Caucasian (American)/men/id00179/00143.mp4
+id179,B,test,RealVideo-FakeAudio/Caucasian (American)/men/id00179/00143_fake.mp4
+id179,C,test,FakeVideo-RealAudio/Caucasian (American)/men/id00179/00143_id04073_KT7B07WFWyM.mp4
+id179,D,test,FakeVideo-FakeAudio/Caucasian (American)/men/id00179/00143_id00345_TIsGVOYfvZ8_id00264_wavtolip.mp4
+id18,A,train,RealVideo-RealAudio/Caucasian (American)/men/id00018/00181.mp4
+id18,B,train,RealVideo-FakeAudio/Caucasian (American)/men/id00018/00181_fake.mp4
+id18,C,train,FakeVideo-RealAudio/Caucasian (American)/men/id00018/00181_id01163_wavtolip.mp4
+id18,D,train,FakeVideo-FakeAudio/Caucasian (American)/men/id00018/00181_id01124_Lnf2oGSM00s_id00243_wavtolip.mp4
+id180,A,train,RealVideo-RealAudio/Caucasian (American)/women/id00180/00206.mp4
+id180,B,train,RealVideo-FakeAudio/Caucasian (American)/women/id00180/00206_fake.mp4
+id180,C,train,FakeVideo-RealAudio/Caucasian (American)/women/id00180/00206_id01075_MtJUiHspdT0.mp4
+id180,D,train,FakeVideo-FakeAudio/Caucasian (American)/women/id00180/00206_id01004_867Wlj7Gw68_id01248_wavtolip.mp4
+id183,A,train,RealVideo-RealAudio/Caucasian (European)/men/id00183/00015.mp4
+id183,B,train,RealVideo-FakeAudio/Caucasian (European)/men/id00183/00015_fake.mp4
+id183,C,train,FakeVideo-RealAudio/Caucasian (European)/men/id00183/00015_id00535_wavtolip.mp4
+id183,D,train,FakeVideo-FakeAudio/Caucasian (European)/men/id00183/00015_0_id00498_wavtolip.mp4
+id1835,A,val,RealVideo-RealAudio/African/men/id01835/00130.mp4
+id1835,B,val,RealVideo-FakeAudio/African/men/id01835/00130_fake.mp4
+id1835,C,val,FakeVideo-RealAudio/African/men/id01835/00130_id00830_rfl3Teg9uew.mp4
+id1835,D,val,FakeVideo-FakeAudio/African/men/id01835/00130_id04727_wavtolip.mp4
+id1838,A,train,RealVideo-RealAudio/African/women/id01838/00126.mp4
+id1838,B,train,RealVideo-FakeAudio/African/women/id01838/00126_fake.mp4
+id1838,C,train,FakeVideo-RealAudio/African/women/id01838/00126_id03103_wiCYm3THQPw.mp4
+id1838,D,train,FakeVideo-FakeAudio/African/women/id01838/00126_id05235_ASy8lP3SRtw_faceswap_id00568_wavtolip.mp4
+id184,A,val,RealVideo-RealAudio/Caucasian (American)/men/id00184/00241.mp4
+id184,B,val,RealVideo-FakeAudio/Caucasian (American)/men/id00184/00241_fake.mp4
+id184,C,val,FakeVideo-RealAudio/Caucasian (American)/men/id00184/00241_id03757_L-M-XbdFLQM.mp4
+id184,D,val,FakeVideo-FakeAudio/Caucasian (American)/men/id00184/00241_id01201_wavtolip.mp4
+id185,A,train,RealVideo-RealAudio/Caucasian (European)/men/id00185/00015.mp4
+id185,B,train,RealVideo-FakeAudio/Caucasian (European)/men/id00185/00015_fake.mp4
+id185,C,train,FakeVideo-RealAudio/Caucasian (European)/men/id00185/00015_id00498_wavtolip.mp4
+id185,D,train,FakeVideo-FakeAudio/Caucasian (European)/men/id00185/00015_id00999_wavtolip.mp4
+id1856,A,train,RealVideo-RealAudio/African/men/id01856/00006.mp4
+id1856,B,train,RealVideo-FakeAudio/African/men/id01856/00006_fake.mp4
+id1856,C,train,FakeVideo-RealAudio/African/men/id01856/00006_id01036_wavtolip.mp4
+id1856,D,train,FakeVideo-FakeAudio/African/men/id01856/00006_id00366_wavtolip.mp4
+id186,A,val,RealVideo-RealAudio/Caucasian (European)/men/id00186/00120.mp4
+id186,B,val,RealVideo-FakeAudio/Caucasian (European)/men/id00186/00120_fake.mp4
+id186,C,val,FakeVideo-RealAudio/Caucasian (European)/men/id00186/00120_id00358_vsVwGKy79kM_faceswap.mp4
+id186,D,val,FakeVideo-FakeAudio/Caucasian (European)/men/id00186/00120_id00358_vsVwGKy79kM_faceswap_id00709_wavtolip.mp4
+id187,A,train,RealVideo-RealAudio/Caucasian (European)/men/id00187/00360.mp4
+id187,B,train,RealVideo-FakeAudio/Caucasian (European)/men/id00187/00360_fake.mp4
+id187,C,train,FakeVideo-RealAudio/Caucasian (European)/men/id00187/00360_id01051_jPxk6s6FM6Y.mp4
+id187,D,train,FakeVideo-FakeAudio/Caucasian (European)/men/id00187/00360_id00265_dZq57FoxXR4_id01051_wavtolip.mp4
+id188,A,val,RealVideo-RealAudio/Caucasian (European)/women/id00188/00020.mp4
+id188,B,val,RealVideo-FakeAudio/Caucasian (European)/women/id00188/00020_fake.mp4
+id188,C,val,FakeVideo-RealAudio/Caucasian (European)/women/id00188/00020_id03816_wavtolip.mp4
+id188,D,val,FakeVideo-FakeAudio/Caucasian (European)/women/id00188/00020_id00569_gSynmpwioV4_faceswap_id00491_wavtolip.mp4
+id190,A,train,RealVideo-RealAudio/Caucasian (American)/women/id00190/00072.mp4
+id190,B,train,RealVideo-FakeAudio/Caucasian (American)/women/id00190/00072_fake.mp4
+id190,C,train,FakeVideo-RealAudio/Caucasian (American)/women/id00190/00072_id03707_pwNcRPQ5qdo.mp4
+id190,D,train,FakeVideo-FakeAudio/Caucasian (American)/women/id00190/00072_id01238_wavtolip.mp4
+id1907,A,train,RealVideo-RealAudio/African/women/id01907/00148.mp4
+id1907,B,train,RealVideo-FakeAudio/African/women/id01907/00148_fake.mp4
+id1907,C,train,FakeVideo-RealAudio/African/women/id01907/00148_0.mp4
+id1907,D,train,FakeVideo-FakeAudio/African/women/id01907/00148_id00371_t20i0HtPwW0_id00832_wavtolip.mp4
+id192,A,train,RealVideo-RealAudio/Caucasian (European)/men/id00192/00078.mp4
+id192,B,train,RealVideo-FakeAudio/Caucasian (European)/men/id00192/00078_fake.mp4
+id192,C,train,FakeVideo-RealAudio/Caucasian (European)/men/id00192/00078_id00909_wavtolip.mp4
+id192,D,train,FakeVideo-FakeAudio/Caucasian (European)/men/id00192/00078_id00358_vsVwGKy79kM_id01156_wavtolip.mp4
+id1920,A,train,RealVideo-RealAudio/African/men/id01920/00099.mp4
+id1920,B,train,RealVideo-FakeAudio/African/men/id01920/00099_fake.mp4
+id1920,C,train,FakeVideo-RealAudio/African/men/id01920/00099_id01691_wavtolip.mp4
+id1920,D,train,FakeVideo-FakeAudio/African/men/id01920/00099_id01597_52WEZxe4_GE_id01076_wavtolip.mp4
+id1933,A,train,RealVideo-RealAudio/African/men/id01933/00028.mp4
+id1933,B,train,RealVideo-FakeAudio/African/men/id01933/00028_fake.mp4
+id1933,C,train,FakeVideo-RealAudio/African/men/id01933/00028_id04727_AAnyugIAXao.mp4
+id1933,D,train,FakeVideo-FakeAudio/African/men/id01933/00028_id01995_wavtolip.mp4
+id1972,A,train,RealVideo-RealAudio/African/men/id01972/00078.mp4
+id1972,B,train,RealVideo-FakeAudio/African/men/id01972/00078_fake.mp4
+id1972,C,train,FakeVideo-RealAudio/African/men/id01972/00078_id01171_wavtolip.mp4
+id1972,D,train,FakeVideo-FakeAudio/African/men/id01972/00078_id01392_wavtolip.mp4
+id1995,A,train,RealVideo-RealAudio/African/men/id01995/00071.mp4
+id1995,B,train,RealVideo-FakeAudio/African/men/id01995/00071_fake.mp4
+id1995,C,train,FakeVideo-RealAudio/African/men/id01995/00071_id00701_lW6uzLIOwd0.mp4
+id1995,D,train,FakeVideo-FakeAudio/African/men/id01995/00071_id00173_wavtolip.mp4
+id20,A,train,RealVideo-RealAudio/Caucasian (American)/men/id00020/00206.mp4
+id20,B,train,RealVideo-FakeAudio/Caucasian (American)/men/id00020/00206_fake.mp4
+id20,C,train,FakeVideo-RealAudio/Caucasian (American)/men/id00020/00206_id01211_wavtolip.mp4
+id20,D,train,FakeVideo-FakeAudio/Caucasian (American)/men/id00020/00206_id01182_zca-PHR_U40_faceswap_id00049_wavtolip.mp4
+id2005,A,train,RealVideo-RealAudio/African/men/id02005/00052.mp4
+id2005,B,train,RealVideo-FakeAudio/African/men/id02005/00052_fake.mp4
+id2005,C,train,FakeVideo-RealAudio/African/men/id02005/00052_id00076_Isiq7cA-DNE.mp4
+id2005,D,train,FakeVideo-FakeAudio/African/men/id02005/00052_id00944_wavtolip.mp4
+id2040,A,test,RealVideo-RealAudio/African/men/id02040/00476.mp4
+id2040,B,test,RealVideo-FakeAudio/African/men/id02040/00476_fake.mp4
+id2040,C,test,FakeVideo-RealAudio/African/men/id02040/00476_id01598_wavtolip.mp4
+id2040,D,test,FakeVideo-FakeAudio/African/men/id02040/00476_id01691_IVtS5z8Jrrk_id01717_wavtolip.mp4
+id2051,A,train,RealVideo-RealAudio/African/men/id02051/00015.mp4
+id2051,B,train,RealVideo-FakeAudio/African/men/id02051/00015_fake.mp4
+id2051,C,train,FakeVideo-RealAudio/African/men/id02051/00015_id01392_wavtolip.mp4
+id2051,D,train,FakeVideo-FakeAudio/African/men/id02051/00015_id00701_lW6uzLIOwd0_id01779_wavtolip.mp4
+id2071,A,train,RealVideo-RealAudio/African/women/id02071/00195.mp4
+id2071,B,train,RealVideo-FakeAudio/African/women/id02071/00195_fake.mp4
+id2071,C,train,FakeVideo-RealAudio/African/women/id02071/00195_id02838_wavtolip.mp4
+id2071,D,train,FakeVideo-FakeAudio/African/women/id02071/00195_id02838_wavtolip.mp4
+id2089,A,train,RealVideo-RealAudio/Asian (South)/women/id02089/00092.mp4
+id2089,B,train,RealVideo-FakeAudio/Asian (South)/women/id02089/00092_fake.mp4
+id2089,C,train,FakeVideo-RealAudio/Asian (South)/women/id02089/00092_id06445_NWtdqOxEbDY.mp4
+id2089,D,train,FakeVideo-FakeAudio/Asian (South)/women/id02089/00092_id05434_6p7kCmdOjDQ_id01026_wavtolip.mp4
+id21,A,train,RealVideo-RealAudio/Caucasian (American)/men/id00021/00010.mp4
+id21,B,train,RealVideo-FakeAudio/Caucasian (American)/men/id00021/00010_fake.mp4
+id21,C,train,FakeVideo-RealAudio/Caucasian (American)/men/id00021/00010_id03525_wavtolip.mp4
+id21,D,train,FakeVideo-FakeAudio/Caucasian (American)/men/id00021/00010_id00088_6WIDWxr8vuU_faceswap_id00088_wavtolip.mp4
+id220,A,train,RealVideo-RealAudio/African/women/id00220/00027.mp4
+id220,B,train,RealVideo-FakeAudio/African/women/id00220/00027_fake.mp4
+id220,C,train,FakeVideo-RealAudio/African/women/id00220/00027_id00568_wavtolip.mp4
+id220,D,train,FakeVideo-FakeAudio/African/women/id00220/00027_id03569_YO0EpPm9p-8_id04376_wavtolip.mp4
+id225,A,train,RealVideo-RealAudio/Caucasian (European)/men/id00225/00078.mp4
+id225,B,train,RealVideo-FakeAudio/Caucasian (European)/men/id00225/00078_fake.mp4
+id225,C,train,FakeVideo-RealAudio/Caucasian (European)/men/id00225/00078_id00519_riI0J9g9OG4.mp4
+id225,D,train,FakeVideo-FakeAudio/Caucasian (European)/men/id00225/00078_id01102_aGFUkdgmo3A_id00358_wavtolip.mp4
+id2268,A,test,RealVideo-RealAudio/African/men/id02268/00036.mp4
+id2268,B,test,RealVideo-FakeAudio/African/men/id02268/00036_fake.mp4
+id2268,C,test,FakeVideo-RealAudio/African/men/id02268/00036_id01610_wavtolip.mp4
+id2268,D,test,FakeVideo-FakeAudio/African/men/id02268/00036_id00781_wavtolip.mp4
+id2296,A,train,RealVideo-RealAudio/African/men/id02296/00019.mp4
+id2296,B,train,RealVideo-FakeAudio/African/men/id02296/00019_fake.mp4
+id2296,C,train,FakeVideo-RealAudio/African/men/id02296/00019_id01170_wavtolip.mp4
+id2296,D,train,FakeVideo-FakeAudio/African/men/id02296/00019_id01717_wavtolip.mp4
+id2301,A,val,RealVideo-RealAudio/African/women/id02301/00092.mp4
+id2301,B,val,RealVideo-FakeAudio/African/women/id02301/00092_fake.mp4
+id2301,C,val,FakeVideo-RealAudio/African/women/id02301/00092_id00359_wavtolip.mp4
+id2301,D,val,FakeVideo-FakeAudio/African/women/id02301/00092_id00829_aMEvVaUBq2Y_faceswap_id01838_wavtolip.mp4
+id231,A,train,RealVideo-RealAudio/Caucasian (American)/women/id00231/00037.mp4
+id231,B,train,RealVideo-FakeAudio/Caucasian (American)/women/id00231/00037_fake.mp4
+id231,C,train,FakeVideo-RealAudio/Caucasian (American)/women/id00231/00037_id01004_867Wlj7Gw68.mp4
+id231,D,train,FakeVideo-FakeAudio/Caucasian (American)/women/id00231/00037_id00428_wavtolip.mp4
+id2310,A,train,RealVideo-RealAudio/Asian (South)/women/id02310/00139.mp4
+id2310,B,train,RealVideo-FakeAudio/Asian (South)/women/id02310/00139_fake.mp4
+id2310,C,train,FakeVideo-RealAudio/Asian (South)/women/id02310/00139_id05435_OvX-Jv_whcU.mp4
+id2310,D,train,FakeVideo-FakeAudio/Asian (South)/women/id02310/00139_id00080_y29QtxBTASE_id05478_wavtolip.mp4
+id2316,A,val,RealVideo-RealAudio/African/men/id02316/00094.mp4
+id2316,B,val,RealVideo-FakeAudio/African/men/id02316/00094_fake.mp4
+id2316,C,val,FakeVideo-RealAudio/African/men/id02316/00094_id01610_wavtolip.mp4
+id2316,D,val,FakeVideo-FakeAudio/African/men/id02316/00094_id00830_rfl3Teg9uew_id04727_wavtolip.mp4
+id232,A,train,RealVideo-RealAudio/Caucasian (European)/women/id00232/00025.mp4
+id232,B,train,RealVideo-FakeAudio/Caucasian (European)/women/id00232/00025_fake.mp4
+id232,C,train,FakeVideo-RealAudio/Caucasian (European)/women/id00232/00025_id01018_VNPt_GB5QiE.mp4
+id232,D,train,FakeVideo-FakeAudio/Caucasian (European)/women/id00232/00025_id00569_wavtolip.mp4
+id2332,A,train,RealVideo-RealAudio/Asian (East)/men/id02332/00055.mp4
+id2332,B,train,RealVideo-FakeAudio/Asian (East)/men/id02332/00055_fake.mp4
+id2332,C,train,FakeVideo-RealAudio/Asian (East)/men/id02332/00055_id04687_cSxCV6zdmwo.mp4
+id2332,D,train,FakeVideo-FakeAudio/Asian (East)/men/id02332/00055_id02365_wavtolip.mp4
+id234,A,train,RealVideo-RealAudio/Caucasian (European)/women/id00234/00063.mp4
+id234,B,train,RealVideo-FakeAudio/Caucasian (European)/women/id00234/00063_fake.mp4
+id234,C,train,FakeVideo-RealAudio/Caucasian (European)/women/id00234/00063_id00826_wavtolip.mp4
+id234,D,train,FakeVideo-FakeAudio/Caucasian (European)/women/id00234/00063_id00330_zCFFgGSIZ_s_id00569_wavtolip.mp4
+id2342,A,train,RealVideo-RealAudio/African/men/id02342/00191.mp4
+id2342,B,train,RealVideo-FakeAudio/African/men/id02342/00191_fake.mp4
+id2342,C,train,FakeVideo-RealAudio/African/men/id02342/00191_id02005_7_Egh9mW5y4.mp4
+id2342,D,train,FakeVideo-FakeAudio/African/men/id02342/00191_id02005_7_Egh9mW5y4_faceswap_id01835_wavtolip.mp4
+id235,A,train,RealVideo-RealAudio/Asian (South)/women/id00235/00052.mp4
+id235,B,train,RealVideo-FakeAudio/Asian (South)/women/id00235/00052_fake.mp4
+id235,C,train,FakeVideo-RealAudio/Asian (South)/women/id00235/00052_id00461_wavtolip.mp4
+id235,D,train,FakeVideo-FakeAudio/Asian (South)/women/id00235/00052_id06343_wavtolip.mp4
+id2365,A,val,RealVideo-RealAudio/Asian (East)/men/id02365/00028.mp4
+id2365,B,val,RealVideo-FakeAudio/Asian (East)/men/id02365/00028_fake.mp4
+id2365,C,val,FakeVideo-RealAudio/Asian (East)/men/id02365/00028_id04691_wavtolip.mp4
+id2365,D,val,FakeVideo-FakeAudio/Asian (East)/men/id02365/00028_id06269_Jm9bEizIGBE_faceswap_id03965_wavtolip.mp4
+id241,A,train,RealVideo-RealAudio/Caucasian (European)/men/id00241/00015.mp4
+id241,B,train,RealVideo-FakeAudio/Caucasian (European)/men/id00241/00015_fake.mp4
+id241,C,train,FakeVideo-RealAudio/Caucasian (European)/men/id00241/00015_id00368_wavtolip.mp4
+id241,D,train,FakeVideo-FakeAudio/Caucasian (European)/men/id00241/00015_2_id00063_wavtolip.mp4
+id243,A,val,RealVideo-RealAudio/Caucasian (American)/men/id00243/00037.mp4
+id243,B,val,RealVideo-FakeAudio/Caucasian (American)/men/id00243/00037_fake.mp4
+id243,C,val,FakeVideo-RealAudio/Caucasian (American)/men/id00243/00037_id00179_wavtolip.mp4
+id243,D,val,FakeVideo-FakeAudio/Caucasian (American)/men/id00243/00037_id04073_wavtolip.mp4
+id2464,A,train,RealVideo-RealAudio/Caucasian (American)/women/id02464/00002.mp4
+id2464,B,train,RealVideo-FakeAudio/Caucasian (American)/women/id02464/00002_fake.mp4
+id2464,C,train,FakeVideo-RealAudio/Caucasian (American)/women/id02464/00002_id00272_VLY1boTtbRM.mp4
+id2464,D,train,FakeVideo-FakeAudio/Caucasian (American)/women/id02464/00002_id00383_n6i0VWqGcKI_id00616_wavtolip.mp4
+id2466,A,train,RealVideo-RealAudio/Caucasian (American)/women/id02466/00136.mp4
+id2466,B,train,RealVideo-FakeAudio/Caucasian (American)/women/id02466/00136_fake.mp4
+id2466,C,train,FakeVideo-RealAudio/Caucasian (American)/women/id02466/00136_id01004_867Wlj7Gw68.mp4
+id2466,D,train,FakeVideo-FakeAudio/Caucasian (American)/women/id02466/00136_id01248_2y-HnTO8WrQ_id00383_wavtolip.mp4
+id2493,A,train,RealVideo-RealAudio/Asian (East)/men/id02493/00073.mp4
+id2493,B,train,RealVideo-FakeAudio/Asian (East)/men/id02493/00073_fake.mp4
+id2493,C,train,FakeVideo-RealAudio/Asian (East)/men/id02493/00073_id06467_bN8jVda0Byw.mp4
+id2493,D,train,FakeVideo-FakeAudio/Asian (East)/men/id02493/00073_id06269_Jm9bEizIGBE_id06878_wavtolip.mp4
+id2494,A,train,RealVideo-RealAudio/African/men/id02494/00050.mp4
+id2494,B,train,RealVideo-FakeAudio/African/men/id02494/00050_fake.mp4
+id2494,C,train,FakeVideo-RealAudio/African/men/id02494/00050_id01779_wavtolip.mp4
+id2494,D,train,FakeVideo-FakeAudio/African/men/id02494/00050_id02268_irA9myDvW-I_id02494_wavtolip.mp4
+id25,A,train,RealVideo-RealAudio/Caucasian (American)/women/id00025/00025.mp4
+id25,B,train,RealVideo-FakeAudio/Caucasian (American)/women/id00025/00025_fake.mp4
+id25,C,train,FakeVideo-RealAudio/Caucasian (American)/women/id00025/00025_id00428_wavtolip.mp4
+id25,D,train,FakeVideo-FakeAudio/Caucasian (American)/women/id00025/00025_id01004_wavtolip.mp4
+id2508,A,train,RealVideo-RealAudio/African/women/id02508/00083.mp4
+id2508,B,train,RealVideo-FakeAudio/African/women/id02508/00083_fake.mp4
+id2508,C,train,FakeVideo-RealAudio/African/women/id02508/00083_id04376_p643JnOAGx8.mp4
+id2508,D,train,FakeVideo-FakeAudio/African/women/id02508/00083_id02721_rwNm8RKL47Y_id04820_wavtolip.mp4
+id253,A,train,RealVideo-RealAudio/Caucasian (European)/men/id00253/00021.mp4
+id253,B,train,RealVideo-FakeAudio/Caucasian (European)/men/id00253/00021_fake.mp4
+id253,C,train,FakeVideo-RealAudio/Caucasian (European)/men/id00253/00021_id00415_saYfEadFy_s.mp4
+id253,D,train,FakeVideo-FakeAudio/Caucasian (European)/men/id00253/00021_id00186_wavtolip.mp4
+id2553,A,train,RealVideo-RealAudio/Asian (East)/men/id02553/00043.mp4
+id2553,B,train,RealVideo-FakeAudio/Asian (East)/men/id02553/00043_fake.mp4
+id2553,C,train,FakeVideo-RealAudio/Asian (East)/men/id02553/00043_id04884_eq_wk7h1Gzo.mp4
+id2553,D,train,FakeVideo-FakeAudio/Asian (East)/men/id02553/00043_2_id02332_wavtolip.mp4
+id2561,A,train,RealVideo-RealAudio/Asian (East)/men/id02561/02561.mp4
+id2561,B,train,RealVideo-FakeAudio/Asian (East)/men/id02561/02561_fake.mp4
+id2561,C,train,FakeVideo-RealAudio/Asian (East)/men/id02561/02561_0.mp4
+id2561,D,train,FakeVideo-FakeAudio/Asian (East)/men/id02561/02561_id06152_wavtolip.mp4
+id2567,A,train,RealVideo-RealAudio/Caucasian (European)/men/id02567/00040.mp4
+id2567,B,train,RealVideo-FakeAudio/Caucasian (European)/men/id02567/00040_fake.mp4
+id2567,C,train,FakeVideo-RealAudio/Caucasian (European)/men/id02567/00040_id01098_wavtolip.mp4
+id2567,D,train,FakeVideo-FakeAudio/Caucasian (European)/men/id02567/00040_id00063_cVZBXC2rjPM_id00225_wavtolip.mp4
+id2586,A,train,RealVideo-RealAudio/African/women/id02586/00042.mp4
+id2586,B,train,RealVideo-FakeAudio/African/women/id02586/00042_fake.mp4
+id2586,C,train,FakeVideo-RealAudio/African/women/id02586/00042_id04437_2csrqaF55pk.mp4
+id2586,D,train,FakeVideo-FakeAudio/African/women/id02586/00042_id04055_0qrzF4HLXHY_id02301_wavtolip.mp4
+id2587,A,train,RealVideo-RealAudio/Asian (East)/women/id02587/00020.mp4
+id2587,B,train,RealVideo-FakeAudio/Asian (East)/women/id02587/00020_fake.mp4
+id2587,C,train,FakeVideo-RealAudio/Asian (East)/women/id02587/00020_id00566_V3Hg_HMhuwQ_faceswap.mp4
+id2587,D,train,FakeVideo-FakeAudio/Asian (East)/women/id02587/00020_id00579_yc8eTBM4N3c_id06462_wavtolip.mp4
+id261,A,train,RealVideo-RealAudio/Caucasian (American)/women/id00261/00048.mp4
+id261,B,train,RealVideo-FakeAudio/Caucasian (American)/women/id00261/00048_fake.mp4
+id261,C,train,FakeVideo-RealAudio/Caucasian (American)/women/id00261/00048_id00100_sZ0Ex4WUEgM.mp4
+id261,D,train,FakeVideo-FakeAudio/Caucasian (American)/women/id00261/00048_id00100_sZ0Ex4WUEgM_id01231_wavtolip.mp4
+id2617,A,train,RealVideo-RealAudio/African/women/id02617/00028.mp4
+id2617,B,train,RealVideo-FakeAudio/African/women/id02617/00028_fake.mp4
+id2617,C,train,FakeVideo-RealAudio/African/women/id02617/00028_id05231_wavtolip.mp4
+id2617,D,train,FakeVideo-FakeAudio/African/women/id02617/00028_id01532_wavtolip.mp4
+id2619,A,train,RealVideo-RealAudio/Asian (South)/women/id02619/00015.mp4
+id2619,B,train,RealVideo-FakeAudio/Asian (South)/women/id02619/00015_fake.mp4
+id2619,C,train,FakeVideo-RealAudio/Asian (South)/women/id02619/00015_id00417_GhIZam3v09g.mp4
+id2619,D,train,FakeVideo-FakeAudio/Asian (South)/women/id02619/00015_id05434_wavtolip.mp4
+id262,A,train,RealVideo-RealAudio/Caucasian (European)/women/id00262/00028.mp4
+id262,B,train,RealVideo-FakeAudio/Caucasian (European)/women/id00262/00028_fake.mp4
+id262,C,train,FakeVideo-RealAudio/Caucasian (European)/women/id00262/00028_id00287_2NpfYjyMsPM_faceswap.mp4
+id262,D,train,FakeVideo-FakeAudio/Caucasian (European)/women/id00262/00028_id00270_hoEQ70-sDME_id03651_wavtolip.mp4
+id264,A,train,RealVideo-RealAudio/Caucasian (American)/men/id00264/00257.mp4
+id264,B,train,RealVideo-FakeAudio/Caucasian (American)/men/id00264/00257_fake.mp4
+id264,C,train,FakeVideo-RealAudio/Caucasian (American)/men/id00264/00257_id01163_wavtolip.mp4
+id264,D,train,FakeVideo-FakeAudio/Caucasian (American)/men/id00264/00257_0_id00943_wavtolip.mp4
+id265,A,train,RealVideo-RealAudio/Caucasian (European)/men/id00265/00130.mp4
+id265,B,train,RealVideo-FakeAudio/Caucasian (European)/men/id00265/00130_fake.mp4
+id265,C,train,FakeVideo-RealAudio/Caucasian (European)/men/id00265/00130_id00520_dOAxKi1t6GI.mp4
+id265,D,train,FakeVideo-FakeAudio/Caucasian (European)/men/id00265/00130_id00559_Y7ovoKuvL78_faceswap_id03205_wavtolip.mp4
+id266,A,val,RealVideo-RealAudio/Caucasian (European)/men/id00266/00470.mp4
+id266,B,val,RealVideo-FakeAudio/Caucasian (European)/men/id00266/00470_fake.mp4
+id266,C,val,FakeVideo-RealAudio/Caucasian (European)/men/id00266/00470_id00368_wavtolip.mp4
+id266,D,val,FakeVideo-FakeAudio/Caucasian (European)/men/id00266/00470_id00594_2WHHoksbeVw_id01052_wavtolip.mp4
+id270,A,train,RealVideo-RealAudio/Caucasian (European)/women/id00270/00088.mp4
+id270,B,train,RealVideo-FakeAudio/Caucasian (European)/women/id00270/00088_fake.mp4
+id270,C,train,FakeVideo-RealAudio/Caucasian (European)/women/id00270/00088_id00262_3p7sRWAAh1Q.mp4
+id270,D,train,FakeVideo-FakeAudio/Caucasian (European)/women/id00270/00088_id00633_UXrTMta1EDM_faceswap_id00434_wavtolip.mp4
+id271,A,val,RealVideo-RealAudio/Caucasian (European)/women/id00271/00028.mp4
+id271,B,val,RealVideo-FakeAudio/Caucasian (European)/women/id00271/00028_fake.mp4
+id271,C,val,FakeVideo-RealAudio/Caucasian (European)/women/id00271/00028_id00188_wavtolip.mp4
+id271,D,val,FakeVideo-FakeAudio/Caucasian (European)/women/id00271/00028_id00484_u7YTz8eFZv0_id00591_wavtolip.mp4
+id272,A,val,RealVideo-RealAudio/Caucasian (American)/women/id00272/00195.mp4
+id272,B,val,RealVideo-FakeAudio/Caucasian (American)/women/id00272/00195_fake.mp4
+id272,C,val,FakeVideo-RealAudio/Caucasian (American)/women/id00272/00195_id00835_zWTp4szbb5k.mp4
+id272,D,val,FakeVideo-FakeAudio/Caucasian (American)/women/id00272/00195_id01223_wavtolip.mp4
+id2721,A,train,RealVideo-RealAudio/African/women/id02721/00424.mp4
+id2721,B,train,RealVideo-FakeAudio/African/women/id02721/00424_fake.mp4
+id2721,C,train,FakeVideo-RealAudio/African/women/id02721/00424_id02586_dEYzYDsbAeo.mp4
+id2721,D,train,FakeVideo-FakeAudio/African/women/id02721/00424_id03658_wavtolip.mp4
+id2807,A,train,RealVideo-RealAudio/Asian (East)/women/id02807/00032.mp4
+id2807,B,train,RealVideo-FakeAudio/Asian (East)/women/id02807/00032_fake.mp4
+id2807,C,train,FakeVideo-RealAudio/Asian (East)/women/id02807/00032_id05844_wavtolip.mp4
+id2807,D,train,FakeVideo-FakeAudio/Asian (East)/women/id02807/00032_id06462_wavtolip.mp4
+id2808,A,train,RealVideo-RealAudio/African/women/id02808/00056.mp4
+id2808,B,train,RealVideo-FakeAudio/African/women/id02808/00056_fake.mp4
+id2808,C,train,FakeVideo-RealAudio/African/women/id02808/00056_id02808_wavtolip.mp4
+id2808,D,train,FakeVideo-FakeAudio/African/women/id02808/00056_id03103_wiCYm3THQPw_faceswap_id05252_wavtolip.mp4
+id282,A,train,RealVideo-RealAudio/Caucasian (European)/men/id00282/00268.mp4
+id282,B,train,RealVideo-FakeAudio/Caucasian (European)/men/id00282/00268_fake.mp4
+id282,C,train,FakeVideo-RealAudio/Caucasian (European)/men/id00282/00268_id00292_qELK8N_DykA.mp4
+id282,D,train,FakeVideo-FakeAudio/Caucasian (European)/men/id00282/00268_id00909_nEQbKqo1XCs_id02567_wavtolip.mp4
+id2824,A,train,RealVideo-RealAudio/African/women/id02824/00130.mp4
+id2824,B,train,RealVideo-FakeAudio/African/women/id02824/00130_fake.mp4
+id2824,C,train,FakeVideo-RealAudio/African/women/id02824/00130_id00707_wavtolip.mp4
+id2824,D,train,FakeVideo-FakeAudio/African/women/id02824/00130_id03747_wQOOhZvnrq4_faceswap_id01783_wavtolip.mp4
+id2838,A,train,RealVideo-RealAudio/African/women/id02838/00080.mp4
+id2838,B,train,RealVideo-FakeAudio/African/women/id02838/00080_fake.mp4
+id2838,C,train,FakeVideo-RealAudio/African/women/id02838/00080_id05235_wavtolip.mp4
+id2838,D,train,FakeVideo-FakeAudio/African/women/id02838/00080_id05251_wavtolip.mp4
+id287,A,train,RealVideo-RealAudio/Caucasian (European)/women/id00287/00005.mp4
+id287,B,train,RealVideo-FakeAudio/Caucasian (European)/women/id00287/00005_fake.mp4
+id287,C,train,FakeVideo-RealAudio/Caucasian (European)/women/id00287/00005_id00068_wavtolip.mp4
+id287,D,train,FakeVideo-FakeAudio/Caucasian (European)/women/id00287/00005_id01002_wavtolip.mp4
+id29,A,test,RealVideo-RealAudio/Caucasian (American)/men/id00029/00288.mp4
+id29,B,test,RealVideo-FakeAudio/Caucasian (American)/men/id00029/00288_fake.mp4
+id29,C,test,FakeVideo-RealAudio/Caucasian (American)/men/id00029/00288_id01239_gJvquKo7kbA.mp4
+id29,D,test,FakeVideo-FakeAudio/Caucasian (American)/men/id00029/00288_id01044_wavtolip.mp4
+id291,A,train,RealVideo-RealAudio/Caucasian (American)/women/id00291/00052.mp4
+id291,B,train,RealVideo-FakeAudio/Caucasian (American)/women/id00291/00052_fake.mp4
+id291,C,train,FakeVideo-RealAudio/Caucasian (American)/women/id00291/00052_id00680_NPT6JF_2F4M.mp4
+id291,D,train,FakeVideo-FakeAudio/Caucasian (American)/women/id00291/00052_id03556_wavtolip.mp4
+id292,A,val,RealVideo-RealAudio/Caucasian (European)/men/id00292/00072.mp4
+id292,B,val,RealVideo-FakeAudio/Caucasian (European)/men/id00292/00072_fake.mp4
+id292,C,val,FakeVideo-RealAudio/Caucasian (European)/men/id00292/00072_id01156_wavtolip.mp4
+id292,D,val,FakeVideo-FakeAudio/Caucasian (European)/men/id00292/00072_id00192_By3wxX0dyDw_faceswap_id00919_wavtolip.mp4
+id2948,A,val,RealVideo-RealAudio/African/women/id02948/00298.mp4
+id2948,B,val,RealVideo-FakeAudio/African/women/id02948/00298_fake.mp4
+id2948,C,val,FakeVideo-RealAudio/African/women/id02948/00298_id05252_CMxIX3absYM.mp4
+id2948,D,val,FakeVideo-FakeAudio/African/women/id02948/00298_id04820_64ybrA1atlM_faceswap_id02721_wavtolip.mp4
+id3028,A,train,RealVideo-RealAudio/Asian (East)/men/id03028/00466.mp4
+id3028,B,train,RealVideo-FakeAudio/Asian (East)/men/id03028/00466_fake.mp4
+id3028,C,train,FakeVideo-RealAudio/Asian (East)/men/id03028/00466_id04687_cSxCV6zdmwo.mp4
+id3028,D,train,FakeVideo-FakeAudio/Asian (East)/men/id03028/00466_id00560_wavtolip.mp4
+id305,A,val,RealVideo-RealAudio/Caucasian (European)/men/id00305/00113.mp4
+id305,B,val,RealVideo-FakeAudio/Caucasian (European)/men/id00305/00113_fake.mp4
+id305,C,val,FakeVideo-RealAudio/Caucasian (European)/men/id00305/00113_id01052_Kf4nlIEHfaU.mp4
+id305,D,val,FakeVideo-FakeAudio/Caucasian (European)/men/id00305/00113_id00055_XzCF6sJ8Axc_id00694_wavtolip.mp4
+id306,A,val,RealVideo-RealAudio/Caucasian (European)/men/id00306/00015.mp4
+id306,B,val,RealVideo-FakeAudio/Caucasian (European)/men/id00306/00015_fake.mp4
+id306,C,val,FakeVideo-RealAudio/Caucasian (European)/men/id00306/00015_id01058_wavtolip.mp4
+id306,D,val,FakeVideo-FakeAudio/Caucasian (European)/men/id00306/00015_id01058_2DKbOjf3Wyo_faceswap_id01157_wavtolip.mp4
+id3103,A,train,RealVideo-RealAudio/African/women/id03103/00130.mp4
+id3103,B,train,RealVideo-FakeAudio/African/women/id03103/00130_fake.mp4
+id3103,C,train,FakeVideo-RealAudio/African/women/id03103/00130_id02508_wavtolip.mp4
+id3103,D,train,FakeVideo-FakeAudio/African/women/id03103/00130_id05252_wavtolip.mp4
+id3168,A,train,RealVideo-RealAudio/Asian (East)/men/id03168/03168.mp4
+id3168,B,train,RealVideo-FakeAudio/Asian (East)/men/id03168/03168_fake.mp4
+id3168,C,train,FakeVideo-RealAudio/Asian (East)/men/id03168/03168_id04687_wavtolip.mp4
+id3168,D,train,FakeVideo-FakeAudio/Asian (East)/men/id03168/03168_3_id05743_wavtolip.mp4
+id3180,A,test,RealVideo-RealAudio/Asian (South)/men/id03180/00039.mp4
+id3180,B,test,RealVideo-FakeAudio/Asian (South)/men/id03180/00039_fake.mp4
+id3180,C,test,FakeVideo-RealAudio/Asian (South)/men/id03180/00039_id00769_wavtolip.mp4
+id3180,D,test,FakeVideo-FakeAudio/Asian (South)/men/id03180/00039_id08313_wavtolip.mp4
+id32,A,train,RealVideo-RealAudio/Asian (South)/men/id00032/00028.mp4
+id32,B,train,RealVideo-FakeAudio/Asian (South)/men/id00032/00028_fake.mp4
+id32,C,train,FakeVideo-RealAudio/Asian (South)/men/id00032/00028_id07194_NDJaiff98Fo.mp4
+id32,D,train,FakeVideo-FakeAudio/Asian (South)/men/id00032/00028_id00769_BqHVSZdoVpM_id00732_wavtolip.mp4
+id3205,A,train,RealVideo-RealAudio/Caucasian (European)/men/id03205/00150.mp4
+id3205,B,train,RealVideo-FakeAudio/Caucasian (European)/men/id03205/00150_fake.mp4
+id3205,C,train,FakeVideo-RealAudio/Caucasian (European)/men/id03205/00150_id01123_wavtolip.mp4
+id3205,D,train,FakeVideo-FakeAudio/Caucasian (European)/men/id03205/00150_id00171_wavtolip.mp4
+id3211,A,train,RealVideo-RealAudio/Asian (East)/women/id03211/00032.mp4
+id3211,B,train,RealVideo-FakeAudio/Asian (East)/women/id03211/00032_fake.mp4
+id3211,C,train,FakeVideo-RealAudio/Asian (East)/women/id03211/00032_id06225_AERbd8rJHDw.mp4
+id3211,D,train,FakeVideo-FakeAudio/Asian (East)/women/id03211/00032_id04414_0sJN-9GIO-M_id05620_wavtolip.mp4
+id325,A,train,RealVideo-RealAudio/Caucasian (European)/women/id00325/00015.mp4
+id325,B,train,RealVideo-FakeAudio/Caucasian (European)/women/id00325/00015_fake.mp4
+id325,C,train,FakeVideo-RealAudio/Caucasian (European)/women/id00325/00015_id00897_0ayFw8JhoyI.mp4
+id325,D,train,FakeVideo-FakeAudio/Caucasian (European)/women/id00325/00015_id00823_wavtolip.mp4
+id328,A,train,RealVideo-RealAudio/Caucasian (European)/women/id00328/00092.mp4
+id328,B,train,RealVideo-FakeAudio/Caucasian (European)/women/id00328/00092_fake.mp4
+id328,C,train,FakeVideo-RealAudio/Caucasian (European)/women/id00328/00092_id00373_5NXv3Dxkd6E.mp4
+id328,D,train,FakeVideo-FakeAudio/Caucasian (European)/women/id00328/00092_id00484_u7YTz8eFZv0_faceswap_id00287_wavtolip.mp4
+id33,A,test,RealVideo-RealAudio/Asian (South)/men/id00033/00276.mp4
+id33,B,test,RealVideo-FakeAudio/Asian (South)/men/id00033/00276_fake.mp4
+id33,C,test,FakeVideo-RealAudio/Asian (South)/men/id00033/00276_id00082_wavtolip.mp4
+id33,D,test,FakeVideo-FakeAudio/Asian (South)/men/id00033/00276_id07200_wavtolip.mp4
+id330,A,test,RealVideo-RealAudio/Caucasian (European)/women/id00330/00118.mp4
+id330,B,test,RealVideo-FakeAudio/Caucasian (European)/women/id00330/00118_fake.mp4
+id330,C,test,FakeVideo-RealAudio/Caucasian (European)/women/id00330/00118_id00365_XV-imLNJvfk.mp4
+id330,D,test,FakeVideo-FakeAudio/Caucasian (European)/women/id00330/00118_id00332__zNddcZV1EU_id00328_wavtolip.mp4
+id332,A,train,RealVideo-RealAudio/Caucasian (European)/women/id00332/00293.mp4
+id332,B,train,RealVideo-FakeAudio/Caucasian (European)/women/id00332/00293_fake.mp4
+id332,C,train,FakeVideo-RealAudio/Caucasian (European)/women/id00332/00293_id03858_uKVqPfRf-ac.mp4
+id332,D,train,FakeVideo-FakeAudio/Caucasian (European)/women/id00332/00293_id03858_uKVqPfRf-ac_id00569_wavtolip.mp4
+id3344,A,train,RealVideo-RealAudio/Asian (South)/men/id03344/00114.mp4
+id3344,B,train,RealVideo-FakeAudio/Asian (South)/men/id03344/00114_fake.mp4
+id3344,C,train,FakeVideo-RealAudio/Asian (South)/men/id03344/00114_id00103_qpTVaP4y5DQ.mp4
+id3344,D,train,FakeVideo-FakeAudio/Asian (South)/men/id03344/00114_id04601_x4Apx8z6nOg_id07108_wavtolip.mp4
+id3371,A,train,RealVideo-RealAudio/Caucasian (European)/women/id03371/00430.mp4
+id3371,B,train,RealVideo-FakeAudio/Caucasian (European)/women/id03371/00430_fake.mp4
+id3371,C,train,FakeVideo-RealAudio/Caucasian (European)/women/id03371/00430_id00332_wavtolip.mp4
+id3371,D,train,FakeVideo-FakeAudio/Caucasian (European)/women/id03371/00430_id03649_wavtolip.mp4
+id3379,A,val,RealVideo-RealAudio/Asian (East)/women/id03379/00032.mp4
+id3379,B,val,RealVideo-FakeAudio/Asian (East)/women/id03379/00032_fake.mp4
+id3379,C,val,FakeVideo-RealAudio/Asian (East)/women/id03379/00032_id01281_wavtolip.mp4
+id3379,D,val,FakeVideo-FakeAudio/Asian (East)/women/id03379/00032_id03940_axeR0CLu96U_id06054_wavtolip.mp4
+id345,A,val,RealVideo-RealAudio/Caucasian (American)/men/id00345/00243.mp4
+id345,B,val,RealVideo-FakeAudio/Caucasian (American)/men/id00345/00243_fake.mp4
+id345,C,val,FakeVideo-RealAudio/Caucasian (American)/men/id00345/00243_id03668_wavtolip.mp4
+id345,D,val,FakeVideo-FakeAudio/Caucasian (American)/men/id00345/00243_id00179_Ux9OYyipQi8_faceswap_id00945_wavtolip.mp4
+id350,A,test,RealVideo-RealAudio/Asian (South)/men/id00350/00015.mp4
+id350,B,test,RealVideo-FakeAudio/Asian (South)/men/id00350/00015_fake.mp4
+id350,C,test,FakeVideo-RealAudio/Asian (South)/men/id00350/00015_id07210_0160kET2rUM.mp4
+id350,D,test,FakeVideo-FakeAudio/Asian (South)/men/id00350/00015_id00816_wavtolip.mp4
+id3525,A,train,RealVideo-RealAudio/Caucasian (American)/men/id03525/00048.mp4
+id3525,B,train,RealVideo-FakeAudio/Caucasian (American)/men/id03525/00048_fake.mp4
+id3525,C,train,FakeVideo-RealAudio/Caucasian (American)/men/id03525/00048_id00062_bctnrIvZHTs.mp4
+id3525,D,train,FakeVideo-FakeAudio/Caucasian (American)/men/id03525/00048_2_id04219_wavtolip.mp4
+id3556,A,train,RealVideo-RealAudio/Caucasian (American)/women/id03556/00043.mp4
+id3556,B,train,RealVideo-FakeAudio/Caucasian (American)/women/id03556/00043_fake.mp4
+id3556,C,train,FakeVideo-RealAudio/Caucasian (American)/women/id03556/00043_id00272_VLY1boTtbRM.mp4
+id3556,D,train,FakeVideo-FakeAudio/Caucasian (American)/women/id03556/00043_id02466_VOgaA7O5yWY_id00431_wavtolip.mp4
+id3559,A,test,RealVideo-RealAudio/Asian (South)/women/id03559/00023.mp4
+id3559,B,test,RealVideo-FakeAudio/Asian (South)/women/id03559/00023_fake.mp4
+id3559,C,test,FakeVideo-RealAudio/Asian (South)/women/id03559/00023_id00043_wavtolip.mp4
+id3559,D,test,FakeVideo-FakeAudio/Asian (South)/women/id03559/00023_id00043_wavtolip.mp4
+id3569,A,train,RealVideo-RealAudio/African/women/id03569/00065.mp4
+id3569,B,train,RealVideo-FakeAudio/African/women/id03569/00065_fake.mp4
+id3569,C,train,FakeVideo-RealAudio/African/women/id03569/00065_id05231_wavtolip.mp4
+id3569,D,train,FakeVideo-FakeAudio/African/women/id03569/00065_id00371_t20i0HtPwW0_id01661_wavtolip.mp4
+id358,A,train,RealVideo-RealAudio/Caucasian (European)/men/id00358/00217.mp4
+id358,B,train,RealVideo-FakeAudio/Caucasian (European)/men/id00358/00217_fake.mp4
+id358,C,train,FakeVideo-RealAudio/Caucasian (European)/men/id00358/00217_id01157_yDgqfOWVKko.mp4
+id358,D,train,FakeVideo-FakeAudio/Caucasian (European)/men/id00358/00217_id00946_wavtolip.mp4
+id3589,A,test,RealVideo-RealAudio/Caucasian (European)/women/id03589/00002.mp4
+id3589,B,test,RealVideo-FakeAudio/Caucasian (European)/women/id03589/00002_fake.mp4
+id3589,C,test,FakeVideo-RealAudio/Caucasian (European)/women/id03589/00002_id00589_wavtolip.mp4
+id3589,D,test,FakeVideo-FakeAudio/Caucasian (European)/women/id03589/00002_id00270_wavtolip.mp4
+id359,A,train,RealVideo-RealAudio/African/women/id00359/00053.mp4
+id359,B,train,RealVideo-FakeAudio/African/women/id00359/00053_fake.mp4
+id359,C,train,FakeVideo-RealAudio/African/women/id00359/00053_id02838_wavtolip.mp4
+id359,D,train,FakeVideo-FakeAudio/African/women/id00359/00053_id01178_wavtolip.mp4
+id3599,A,test,RealVideo-RealAudio/Asian (South)/men/id03599/00072.mp4
+id3599,B,test,RealVideo-FakeAudio/Asian (South)/men/id03599/00072_fake.mp4
+id3599,C,test,FakeVideo-RealAudio/Asian (South)/men/id03599/00072_id00857_yJ7bbvwL4kU.mp4
+id3599,D,test,FakeVideo-FakeAudio/Asian (South)/men/id03599/00072_id08313_t6WZ9KCaXBM_faceswap_id04601_wavtolip.mp4
+id3605,A,train,RealVideo-RealAudio/Caucasian (American)/women/id03605/00048.mp4
+id3605,B,train,RealVideo-FakeAudio/Caucasian (American)/women/id03605/00048_fake.mp4
+id3605,C,train,FakeVideo-RealAudio/Caucasian (American)/women/id03605/00048_id01248_2y-HnTO8WrQ.mp4
+id3605,D,train,FakeVideo-FakeAudio/Caucasian (American)/women/id03605/00048_0_id01245_wavtolip.mp4
+id3620,A,val,RealVideo-RealAudio/Caucasian (European)/women/id03620/00081.mp4
+id3620,B,val,RealVideo-FakeAudio/Caucasian (European)/women/id03620/00081_fake.mp4
+id3620,C,val,FakeVideo-RealAudio/Caucasian (European)/women/id03620/00081_id00287_2NpfYjyMsPM.mp4
+id3620,D,val,FakeVideo-FakeAudio/Caucasian (European)/women/id03620/00081_id00373_5NXv3Dxkd6E_id00484_wavtolip.mp4
+id363,A,test,RealVideo-RealAudio/Asian (East)/women/id00363/00014.mp4
+id363,B,test,RealVideo-FakeAudio/Asian (East)/women/id00363/00014_fake.mp4
+id363,C,test,FakeVideo-RealAudio/Asian (East)/women/id00363/00014_id06060_wavtolip.mp4
+id363,D,test,FakeVideo-FakeAudio/Asian (East)/women/id00363/00014_id08819_wavtolip.mp4
+id3649,A,train,RealVideo-RealAudio/Caucasian (European)/women/id03649/00001.mp4
+id3649,B,train,RealVideo-FakeAudio/Caucasian (European)/women/id03649/00001_fake.mp4
+id3649,C,train,FakeVideo-RealAudio/Caucasian (European)/women/id03649/00001_id00581_wavtolip.mp4
+id3649,D,train,FakeVideo-FakeAudio/Caucasian (European)/women/id03649/00001_id03649_wavtolip.mp4
+id365,A,val,RealVideo-RealAudio/Caucasian (European)/women/id00365/00078.mp4
+id365,B,val,RealVideo-FakeAudio/Caucasian (European)/women/id00365/00078_fake.mp4
+id365,C,val,FakeVideo-RealAudio/Caucasian (European)/women/id00365/00078_id00823_wavtolip.mp4
+id365,D,val,FakeVideo-FakeAudio/Caucasian (European)/women/id00365/00078_id00897_wavtolip.mp4
+id3651,A,train,RealVideo-RealAudio/Caucasian (European)/women/id03651/00092.mp4
+id3651,B,train,RealVideo-FakeAudio/Caucasian (European)/women/id03651/00092_fake.mp4
+id3651,C,train,FakeVideo-RealAudio/Caucasian (European)/women/id03651/00092_id00633_wavtolip.mp4
+id3651,D,train,FakeVideo-FakeAudio/Caucasian (European)/women/id03651/00092_id03649_389qfFqUddI_id03651_wavtolip.mp4
+id3656,A,train,RealVideo-RealAudio/African/women/id03656/00052.mp4
+id3656,B,train,RealVideo-FakeAudio/African/women/id03656/00052_fake.mp4
+id3656,C,train,FakeVideo-RealAudio/African/women/id03656/00052_id04374_SWltOOZmlWM.mp4
+id3656,D,train,FakeVideo-FakeAudio/African/women/id03656/00052_id02838_wavtolip.mp4
+id3658,A,train,RealVideo-RealAudio/African/women/id03658/00077.mp4
+id3658,B,train,RealVideo-FakeAudio/African/women/id03658/00077_fake.mp4
+id3658,C,train,FakeVideo-RealAudio/African/women/id03658/00077_id00460_wavtolip.mp4
+id3658,D,train,FakeVideo-FakeAudio/African/women/id03658/00077_id00371_t20i0HtPwW0_faceswap_id04705_wavtolip.mp4
+id366,A,val,RealVideo-RealAudio/African/men/id00366/00118.mp4
+id366,B,val,RealVideo-FakeAudio/African/men/id00366/00118_fake.mp4
+id366,C,val,FakeVideo-RealAudio/African/men/id00366/00118_id00076_wavtolip.mp4
+id366,D,val,FakeVideo-FakeAudio/African/men/id00366/00118_id01528_wavtolip.mp4
+id3668,A,train,RealVideo-RealAudio/Caucasian (American)/men/id03668/00143.mp4
+id3668,B,train,RealVideo-FakeAudio/Caucasian (American)/men/id03668/00143_fake.mp4
+id3668,C,train,FakeVideo-RealAudio/Caucasian (American)/men/id03668/00143_id00049_S_EHTUF-mQY.mp4
+id3668,D,train,FakeVideo-FakeAudio/Caucasian (American)/men/id03668/00143_id00243_oWwEIXM3oZQ_id01096_wavtolip.mp4
+id3678,A,train,RealVideo-RealAudio/Caucasian (American)/men/id03678/00078.mp4
+id3678,B,train,RealVideo-FakeAudio/Caucasian (American)/men/id03678/00078_fake.mp4
+id3678,C,train,FakeVideo-RealAudio/Caucasian (American)/men/id03678/00078_id00345_wavtolip.mp4
+id3678,D,train,FakeVideo-FakeAudio/Caucasian (American)/men/id03678/00078_id00529_wavtolip.mp4
+id368,A,test,RealVideo-RealAudio/Caucasian (European)/men/id00368/00078.mp4
+id368,B,test,RealVideo-FakeAudio/Caucasian (European)/men/id00368/00078_fake.mp4
+id368,C,test,FakeVideo-RealAudio/Caucasian (European)/men/id00368/00078_id00909_nEQbKqo1XCs.mp4
+id368,D,test,FakeVideo-FakeAudio/Caucasian (European)/men/id00368/00078_id01156_wavtolip.mp4
+id3696,A,test,RealVideo-RealAudio/Caucasian (American)/women/id03696/00160.mp4
+id3696,B,test,RealVideo-FakeAudio/Caucasian (American)/women/id03696/00160_fake.mp4
+id3696,C,test,FakeVideo-RealAudio/Caucasian (American)/women/id03696/00160_id00842__jwlpdZvqus.mp4
+id3696,D,test,FakeVideo-FakeAudio/Caucasian (American)/women/id03696/00160_id00680_wavtolip.mp4
+id3707,A,train,RealVideo-RealAudio/Caucasian (American)/women/id03707/00055.mp4
+id3707,B,train,RealVideo-FakeAudio/Caucasian (American)/women/id03707/00055_fake.mp4
+id3707,C,train,FakeVideo-RealAudio/Caucasian (American)/women/id03707/00055_id02466_VOgaA7O5yWY.mp4
+id3707,D,train,FakeVideo-FakeAudio/Caucasian (American)/women/id03707/00055_id01091_wavtolip.mp4
+id371,A,train,RealVideo-RealAudio/African/women/id00371/00099.mp4
+id371,B,train,RealVideo-FakeAudio/African/women/id00371/00099_fake.mp4
+id371,C,train,FakeVideo-RealAudio/African/women/id00371/00099_id00832_wavtolip.mp4
+id371,D,train,FakeVideo-FakeAudio/African/women/id00371/00099_id04705_wavtolip.mp4
+id3713,A,train,RealVideo-RealAudio/African/women/id03713/00249.mp4
+id3713,B,train,RealVideo-FakeAudio/African/women/id03713/00249_fake.mp4
+id3713,C,train,FakeVideo-RealAudio/African/women/id03713/00249_id04547_wavtolip.mp4
+id3713,D,train,FakeVideo-FakeAudio/African/women/id03713/00249_id02586_wavtolip.mp4
+id3716,A,val,RealVideo-RealAudio/Caucasian (European)/women/id03716/00040.mp4
+id3716,B,val,RealVideo-FakeAudio/Caucasian (European)/women/id03716/00040_fake.mp4
+id3716,C,val,FakeVideo-RealAudio/Caucasian (European)/women/id03716/00040_id00813_wavtolip.mp4
+id3716,D,val,FakeVideo-FakeAudio/Caucasian (European)/women/id03716/00040_id03651_EjcoRkL6loI_faceswap_id00234_wavtolip.mp4
+id373,A,test,RealVideo-RealAudio/Caucasian (European)/women/id00373/00028.mp4
+id373,B,test,RealVideo-FakeAudio/Caucasian (European)/women/id00373/00028_fake.mp4
+id373,C,test,FakeVideo-RealAudio/Caucasian (European)/women/id00373/00028_id00897_0ayFw8JhoyI.mp4
+id373,D,test,FakeVideo-FakeAudio/Caucasian (European)/women/id00373/00028_id00232_wavtolip.mp4
+id374,A,train,RealVideo-RealAudio/Caucasian (European)/women/id00374/00311.mp4
+id374,B,train,RealVideo-FakeAudio/Caucasian (European)/women/id00374/00311_fake.mp4
+id374,C,train,FakeVideo-RealAudio/Caucasian (European)/women/id00374/00311_id00325_wavtolip.mp4
+id374,D,train,FakeVideo-FakeAudio/Caucasian (European)/women/id00374/00311_id00188_e-vm5FB3idA_id00735_wavtolip.mp4
+id3747,A,train,RealVideo-RealAudio/African/women/id03747/00273.mp4
+id3747,B,train,RealVideo-FakeAudio/African/women/id03747/00273_fake.mp4
+id3747,C,train,FakeVideo-RealAudio/African/women/id03747/00273_id04055_wavtolip.mp4
+id3747,D,train,FakeVideo-FakeAudio/African/women/id03747/00273_id04374_SWltOOZmlWM_id05252_wavtolip.mp4
+id3757,A,train,RealVideo-RealAudio/Caucasian (American)/men/id03757/00149.mp4
+id3757,B,train,RealVideo-FakeAudio/Caucasian (American)/men/id03757/00149_fake.mp4
+id3757,C,train,FakeVideo-RealAudio/Caucasian (American)/men/id03757/00149_id00049_wavtolip.mp4
+id3757,D,train,FakeVideo-FakeAudio/Caucasian (American)/men/id03757/00149_3_id01172_wavtolip.mp4
+id3781,A,train,RealVideo-RealAudio/Caucasian (American)/women/id03781/00113.mp4
+id3781,B,train,RealVideo-FakeAudio/Caucasian (American)/women/id03781/00113_fake.mp4
+id3781,C,train,FakeVideo-RealAudio/Caucasian (American)/women/id03781/00113_id00458_wavtolip.mp4
+id3781,D,train,FakeVideo-FakeAudio/Caucasian (American)/women/id03781/00113_id02466_VOgaA7O5yWY_id01245_wavtolip.mp4
+id379,A,train,RealVideo-RealAudio/Caucasian (European)/women/id00379/00043.mp4
+id379,B,train,RealVideo-FakeAudio/Caucasian (European)/women/id00379/00043_fake.mp4
+id379,C,train,FakeVideo-RealAudio/Caucasian (European)/women/id00379/00043_id00633_UXrTMta1EDM.mp4
+id379,D,train,FakeVideo-FakeAudio/Caucasian (European)/women/id00379/00043_id00806_0sk9s9lFIAk_id00581_wavtolip.mp4
+id381,A,train,RealVideo-RealAudio/Caucasian (American)/women/id00381/00030.mp4
+id381,B,train,RealVideo-FakeAudio/Caucasian (American)/women/id00381/00030_fake.mp4
+id381,C,train,FakeVideo-RealAudio/Caucasian (American)/women/id00381/00030_0.mp4
+id381,D,train,FakeVideo-FakeAudio/Caucasian (American)/women/id00381/00030_id00100_sZ0Ex4WUEgM_id03556_wavtolip.mp4
+id3815,A,train,RealVideo-RealAudio/Asian (South)/women/id03815/00118.mp4
+id3815,B,train,RealVideo-FakeAudio/Asian (South)/women/id03815/00118_fake.mp4
+id3815,C,train,FakeVideo-RealAudio/Asian (South)/women/id03815/00118_id01026_rM4ZERt7oM0.mp4
+id3815,D,train,FakeVideo-FakeAudio/Asian (South)/women/id03815/00118_id03985_wavtolip.mp4
+id3816,A,val,RealVideo-RealAudio/Caucasian (European)/women/id03816/00093.mp4
+id3816,B,val,RealVideo-FakeAudio/Caucasian (European)/women/id03816/00093_fake.mp4
+id3816,C,val,FakeVideo-RealAudio/Caucasian (European)/women/id03816/00093_id00395_wM5kGJfTtEM.mp4
+id3816,D,val,FakeVideo-FakeAudio/Caucasian (European)/women/id03816/00093_id03941_SsYtP8Ze88Q_faceswap_id00813_wavtolip.mp4
+id383,A,train,RealVideo-RealAudio/Caucasian (American)/women/id00383/00171.mp4
+id383,B,train,RealVideo-FakeAudio/Caucasian (American)/women/id00383/00171_fake.mp4
+id383,C,train,FakeVideo-RealAudio/Caucasian (American)/women/id00383/00171_id00231_Pi8vVHrPQMU.mp4
+id383,D,train,FakeVideo-FakeAudio/Caucasian (American)/women/id00383/00171_id00291_wavtolip.mp4
+id3844,A,train,RealVideo-RealAudio/Caucasian (European)/women/id03844/00028.mp4
+id3844,B,train,RealVideo-FakeAudio/Caucasian (European)/women/id03844/00028_fake.mp4
+id3844,C,train,FakeVideo-RealAudio/Caucasian (European)/women/id03844/00028_id00330_zCFFgGSIZ_s.mp4
+id3844,D,train,FakeVideo-FakeAudio/Caucasian (European)/women/id03844/00028_id00484_u7YTz8eFZv0_faceswap_id00591_wavtolip.mp4
+id385,A,test,RealVideo-RealAudio/Caucasian (American)/women/id00385/00439.mp4
+id385,B,test,RealVideo-FakeAudio/Caucasian (American)/women/id00385/00439_fake.mp4
+id385,C,test,FakeVideo-RealAudio/Caucasian (American)/women/id00385/00439_id00841_wavtolip.mp4
+id385,D,test,FakeVideo-FakeAudio/Caucasian (American)/women/id00385/00439_id00418_KSTOz7H0OuQ_id02464_wavtolip.mp4
+id3858,A,val,RealVideo-RealAudio/Caucasian (European)/women/id03858/00092.mp4
+id3858,B,val,RealVideo-FakeAudio/Caucasian (European)/women/id03858/00092_fake.mp4
+id3858,C,val,FakeVideo-RealAudio/Caucasian (European)/women/id03858/00092_id00591_wavtolip.mp4
+id3858,D,val,FakeVideo-FakeAudio/Caucasian (European)/women/id03858/00092_id00188_wavtolip.mp4
+id3889,A,train,RealVideo-RealAudio/Asian (East)/men/id03889/00052.mp4
+id3889,B,train,RealVideo-FakeAudio/Asian (East)/men/id03889/00052_fake.mp4
+id3889,C,train,FakeVideo-RealAudio/Asian (East)/men/id03889/00052_id04774_k3yOcTA95dg.mp4
+id3889,D,train,FakeVideo-FakeAudio/Asian (East)/men/id03889/00052_id00740_wavtolip.mp4
+id3897,A,train,RealVideo-RealAudio/Asian (South)/women/id03897/00021.mp4
+id3897,B,train,RealVideo-FakeAudio/Asian (South)/women/id03897/00021_fake.mp4
+id3897,C,train,FakeVideo-RealAudio/Asian (South)/women/id03897/00021_id07236_wavtolip.mp4
+id3897,D,train,FakeVideo-FakeAudio/Asian (South)/women/id03897/00021_id03897_wavtolip.mp4
+id391,A,test,RealVideo-RealAudio/African/men/id00391/00052.mp4
+id391,B,test,RealVideo-FakeAudio/African/men/id00391/00052_fake.mp4
+id391,C,test,FakeVideo-RealAudio/African/men/id00391/00052_id02342_RJPBPhJB8TA.mp4
+id391,D,test,FakeVideo-FakeAudio/African/men/id00391/00052_id02342_RJPBPhJB8TA_id01779_wavtolip.mp4
+id3940,A,train,RealVideo-RealAudio/Asian (East)/women/id03940/00025.mp4
+id3940,B,train,RealVideo-FakeAudio/Asian (East)/women/id03940/00025_fake.mp4
+id3940,C,train,FakeVideo-RealAudio/Asian (East)/women/id03940/00025_id01281_wavtolip.mp4
+id3940,D,train,FakeVideo-FakeAudio/Asian (East)/women/id03940/00025_id06427_dBBAKe2EA_o_faceswap_id05620_wavtolip.mp4
+id3941,A,train,RealVideo-RealAudio/Caucasian (European)/women/id03941/00021.mp4
+id3941,B,train,RealVideo-FakeAudio/Caucasian (European)/women/id03941/00021_fake.mp4
+id3941,C,train,FakeVideo-RealAudio/Caucasian (European)/women/id03941/00021_id00262_wavtolip.mp4
+id3941,D,train,FakeVideo-FakeAudio/Caucasian (European)/women/id03941/00021_id03816_XXD0yTNei50_id01002_wavtolip.mp4
+id3945,A,val,RealVideo-RealAudio/Asian (South)/men/id03945/00063.mp4
+id3945,B,val,RealVideo-FakeAudio/Asian (South)/men/id03945/00063_fake.mp4
+id3945,C,val,FakeVideo-RealAudio/Asian (South)/men/id03945/00063_id07194_NDJaiff98Fo.mp4
+id3945,D,val,FakeVideo-FakeAudio/Asian (South)/men/id03945/00063_id08313_t6WZ9KCaXBM_faceswap_id04560_wavtolip.mp4
+id395,A,train,RealVideo-RealAudio/Caucasian (European)/women/id00395/00420.mp4
+id395,B,train,RealVideo-FakeAudio/Caucasian (European)/women/id00395/00420_fake.mp4
+id395,C,train,FakeVideo-RealAudio/Caucasian (European)/women/id00395/00420_id00581_7AxvP19LGKg.mp4
+id395,D,train,FakeVideo-FakeAudio/Caucasian (European)/women/id00395/00420_id03941_wavtolip.mp4
+id3965,A,val,RealVideo-RealAudio/Asian (East)/men/id03965/00051.mp4
+id3965,B,val,RealVideo-FakeAudio/Asian (East)/men/id03965/00051_fake.mp4
+id3965,C,val,FakeVideo-RealAudio/Asian (East)/men/id03965/00051_id04789_wavtolip.mp4
+id3965,D,val,FakeVideo-FakeAudio/Asian (East)/men/id03965/00051_id04111_wavtolip.mp4
+id398,A,train,RealVideo-RealAudio/Caucasian (American)/women/id00398/00016.mp4
+id398,B,train,RealVideo-FakeAudio/Caucasian (American)/women/id00398/00016_fake.mp4
+id398,C,train,FakeVideo-RealAudio/Caucasian (American)/women/id00398/00016_id00835_zWTp4szbb5k.mp4
+id398,D,train,FakeVideo-FakeAudio/Caucasian (American)/women/id00398/00016_id00431_wavtolip.mp4
+id3985,A,test,RealVideo-RealAudio/Asian (South)/women/id03985/00005.mp4
+id3985,B,test,RealVideo-FakeAudio/Asian (South)/women/id03985/00005_fake.mp4
+id3985,C,test,FakeVideo-RealAudio/Asian (South)/women/id03985/00005_id00149_wavtolip.mp4
+id3985,D,test,FakeVideo-FakeAudio/Asian (South)/women/id03985/00005_id00149_s2evR-nUhVY_id06438_wavtolip.mp4
+id403,A,train,RealVideo-RealAudio/Caucasian (European)/women/id00403/00052.mp4
+id403,B,train,RealVideo-FakeAudio/Caucasian (European)/women/id00403/00052_fake.mp4
+id403,C,train,FakeVideo-RealAudio/Caucasian (European)/women/id00403/00052_id00434_wavtolip.mp4
+id403,D,train,FakeVideo-FakeAudio/Caucasian (European)/women/id00403/00052_id03716_wavtolip.mp4
+id4034,A,train,RealVideo-RealAudio/Caucasian (American)/men/id04034/00009.mp4
+id4034,B,train,RealVideo-FakeAudio/Caucasian (American)/men/id04034/00009_fake.mp4
+id4034,C,train,FakeVideo-RealAudio/Caucasian (American)/men/id04034/00009_id04219_9llHvP-jYDg.mp4
+id4034,D,train,FakeVideo-FakeAudio/Caucasian (American)/men/id04034/00009_id04073_KT7B07WFWyM_id03525_wavtolip.mp4
+id4055,A,train,RealVideo-RealAudio/African/women/id04055/00001.mp4
+id4055,B,train,RealVideo-FakeAudio/African/women/id04055/00001_fake.mp4
+id4055,C,train,FakeVideo-RealAudio/African/women/id04055/00001_id03658_wavtolip.mp4
+id4055,D,train,FakeVideo-FakeAudio/African/women/id04055/00001_id04939_i4v2cXo9HIQ_id05980_wavtolip.mp4
+id4057,A,train,RealVideo-RealAudio/Asian (East)/women/id04057/00015.mp4
+id4057,B,train,RealVideo-FakeAudio/Asian (East)/women/id04057/00015_fake.mp4
+id4057,C,train,FakeVideo-RealAudio/Asian (East)/women/id04057/00015_id09171_B-JRLp6chC0.mp4
+id4057,D,train,FakeVideo-FakeAudio/Asian (East)/women/id04057/00015_id09171_B-JRLp6chC0_id00137_wavtolip.mp4
+id4066,A,train,RealVideo-RealAudio/Asian (East)/women/id04066/00013.mp4
+id4066,B,train,RealVideo-FakeAudio/Asian (East)/women/id04066/00013_fake.mp4
+id4066,C,train,FakeVideo-RealAudio/Asian (East)/women/id04066/00013_id05631_xXRQCFAdR-0.mp4
+id4066,D,train,FakeVideo-FakeAudio/Asian (East)/women/id04066/00013_id02807_eFC0STvhou4_id00363_wavtolip.mp4
+id4070,A,train,RealVideo-RealAudio/Asian (South)/women/id04070/00072.mp4
+id4070,B,train,RealVideo-FakeAudio/Asian (South)/women/id04070/00072_fake.mp4
+id4070,C,train,FakeVideo-RealAudio/Asian (South)/women/id04070/00072_id06343__Tf30YR4M3w.mp4
+id4070,D,train,FakeVideo-FakeAudio/Asian (South)/women/id04070/00072_id07078_sLVbTD3Dtgw_id06343_wavtolip.mp4
+id4073,A,train,RealVideo-RealAudio/Caucasian (American)/men/id04073/00021.mp4
+id4073,B,train,RealVideo-FakeAudio/Caucasian (American)/men/id04073/00021_fake.mp4
+id4073,C,train,FakeVideo-RealAudio/Caucasian (American)/men/id04073/00021_id00529_xtx2GeQN-DQ.mp4
+id4073,D,train,FakeVideo-FakeAudio/Caucasian (American)/men/id04073/00021_3_id01105_wavtolip.mp4
+id4111,A,val,RealVideo-RealAudio/Asian (East)/men/id04111/00015.mp4
+id4111,B,val,RealVideo-FakeAudio/Asian (East)/men/id04111/00015_fake.mp4
+id4111,C,val,FakeVideo-RealAudio/Asian (East)/men/id04111/00015_id00597_wavtolip.mp4
+id4111,D,val,FakeVideo-FakeAudio/Asian (East)/men/id04111/00015_id02553_QTahH2rc8go_id06591_wavtolip.mp4
+id414,A,train,RealVideo-RealAudio/Asian (South)/men/id00414/00052.mp4
+id414,B,train,RealVideo-FakeAudio/Asian (South)/men/id00414/00052_fake.mp4
+id414,C,train,FakeVideo-RealAudio/Asian (South)/men/id00414/00052_id04537_G1e1UFopjfI_faceswap.mp4
+id414,D,train,FakeVideo-FakeAudio/Asian (South)/men/id00414/00052_id03180_6wNTK7NkOd8_id04928_wavtolip.mp4
+id4144,A,train,RealVideo-RealAudio/Asian (East)/women/id04144/00028.mp4
+id4144,B,train,RealVideo-FakeAudio/Asian (East)/women/id04144/00028_fake.mp4
+id4144,C,train,FakeVideo-RealAudio/Asian (East)/women/id04144/00028_id06388_wavtolip.mp4
+id4144,D,train,FakeVideo-FakeAudio/Asian (East)/women/id04144/00028_id00582_9gvF6IohoUI_id05620_wavtolip.mp4
+id415,A,val,RealVideo-RealAudio/Caucasian (European)/men/id00415/00017.mp4
+id415,B,val,RealVideo-FakeAudio/Caucasian (European)/men/id00415/00017_fake.mp4
+id415,C,val,FakeVideo-RealAudio/Caucasian (European)/men/id00415/00017_id00520_wavtolip.mp4
+id415,D,val,FakeVideo-FakeAudio/Caucasian (European)/men/id00415/00017_id01123_wavtolip.mp4
+id417,A,train,RealVideo-RealAudio/Asian (South)/women/id00417/00069.mp4
+id417,B,train,RealVideo-FakeAudio/Asian (South)/women/id00417/00069_fake.mp4
+id417,C,train,FakeVideo-RealAudio/Asian (South)/women/id00417/00069_id04530_W5-PTTL9HzU.mp4
+id417,D,train,FakeVideo-FakeAudio/Asian (South)/women/id00417/00069_id00739_CT-6UmfLiU0_faceswap_id05435_wavtolip.mp4
+id418,A,train,RealVideo-RealAudio/Caucasian (American)/women/id00418/00052.mp4
+id418,B,train,RealVideo-FakeAudio/Caucasian (American)/women/id00418/00052_fake.mp4
+id418,C,train,FakeVideo-RealAudio/Caucasian (American)/women/id00418/00052_id00190_oZUSqqG9wu4.mp4
+id418,D,train,FakeVideo-FakeAudio/Caucasian (American)/women/id00418/00052_id00835_zWTp4szbb5k_faceswap_id03781_wavtolip.mp4
+id42,A,val,RealVideo-RealAudio/Caucasian (European)/women/id00042/00028.mp4
+id42,B,val,RealVideo-FakeAudio/Caucasian (European)/women/id00042/00028_fake.mp4
+id42,C,val,FakeVideo-RealAudio/Caucasian (European)/women/id00042/00028_id01002_eQTviHjyISo.mp4
+id42,D,val,FakeVideo-FakeAudio/Caucasian (European)/women/id00042/00028_id00188_wavtolip.mp4
+id4216,A,val,RealVideo-RealAudio/Caucasian (American)/men/id04216/00470.mp4
+id4216,B,val,RealVideo-FakeAudio/Caucasian (American)/men/id04216/00470_fake.mp4
+id4216,C,val,FakeVideo-RealAudio/Caucasian (American)/men/id04216/00470_id00018_wavtolip.mp4
+id4216,D,val,FakeVideo-FakeAudio/Caucasian (American)/men/id04216/00470_id01175_wavtolip.mp4
+id4219,A,train,RealVideo-RealAudio/Caucasian (American)/men/id04219/00130.mp4
+id4219,B,train,RealVideo-FakeAudio/Caucasian (American)/men/id04219/00130_fake.mp4
+id4219,C,train,FakeVideo-RealAudio/Caucasian (American)/men/id04219/00130_id00052_wavtolip.mp4
+id4219,D,train,FakeVideo-FakeAudio/Caucasian (American)/men/id04219/00130_id01211_ALJX69-RDG8_id03678_wavtolip.mp4
+id4221,A,train,RealVideo-RealAudio/Caucasian (American)/men/id04221/00053.mp4
+id4221,B,train,RealVideo-FakeAudio/Caucasian (American)/men/id04221/00053_fake.mp4
+id4221,C,train,FakeVideo-RealAudio/Caucasian (American)/men/id04221/00053_id00169_wavtolip.mp4
+id4221,D,train,FakeVideo-FakeAudio/Caucasian (American)/men/id04221/00053_id00062_bctnrIvZHTs_id01239_wavtolip.mp4
+id4222,A,val,RealVideo-RealAudio/Asian (East)/men/id04222/00078.mp4
+id4222,B,val,RealVideo-FakeAudio/Asian (East)/men/id04222/00078_fake.mp4
+id4222,C,val,FakeVideo-RealAudio/Asian (East)/men/id04222/00078_id06878_wavtolip.mp4
+id4222,D,val,FakeVideo-FakeAudio/Asian (East)/men/id04222/00078_id02332_hlo8q3-L9vI_faceswap_id06470_wavtolip.mp4
+id4245,A,val,RealVideo-RealAudio/African/women/id04245/00072.mp4
+id4245,B,val,RealVideo-FakeAudio/African/women/id04245/00072_fake.mp4
+id4245,C,val,FakeVideo-RealAudio/African/women/id04245/00072_id04437_2csrqaF55pk.mp4
+id4245,D,val,FakeVideo-FakeAudio/African/women/id04245/00072_id03713_wavtolip.mp4
+id428,A,train,RealVideo-RealAudio/Caucasian (American)/women/id00428/00017.mp4
+id428,B,train,RealVideo-FakeAudio/Caucasian (American)/women/id00428/00017_fake.mp4
+id428,C,train,FakeVideo-RealAudio/Caucasian (American)/women/id00428/00017_id00385_oqf8cNi7lOI.mp4
+id428,D,train,FakeVideo-FakeAudio/Caucasian (American)/women/id00428/00017_id00291_L_SLT-j82Ms_id00848_wavtolip.mp4
+id43,A,train,RealVideo-RealAudio/Asian (South)/women/id00043/00135.mp4
+id43,B,train,RealVideo-FakeAudio/Asian (South)/women/id00043/00135_fake.mp4
+id43,C,train,FakeVideo-RealAudio/Asian (South)/women/id00043/00135_id06445_wavtolip.mp4
+id43,D,train,FakeVideo-FakeAudio/Asian (South)/women/id00043/00135_id00417_GhIZam3v09g_faceswap_id07689_wavtolip.mp4
+id430,A,test,RealVideo-RealAudio/Asian (East)/women/id00430/00209.mp4
+id430,B,test,RealVideo-FakeAudio/Asian (East)/women/id00430/00209_fake.mp4
+id430,C,test,FakeVideo-RealAudio/Asian (East)/women/id00430/00209_id04701_wavtolip.mp4
+id430,D,test,FakeVideo-FakeAudio/Asian (East)/women/id00430/00209_id09116_EahYpHnFjzw_faceswap_id00430_wavtolip.mp4
+id431,A,train,RealVideo-RealAudio/Caucasian (American)/women/id00431/00039.mp4
+id431,B,train,RealVideo-FakeAudio/Caucasian (American)/women/id00431/00039_fake.mp4
+id431,C,train,FakeVideo-RealAudio/Caucasian (American)/women/id00431/00039_id00462_wavtolip.mp4
+id431,D,train,FakeVideo-FakeAudio/Caucasian (American)/women/id00431/00039_id00418_KSTOz7H0OuQ_id03556_wavtolip.mp4
+id434,A,test,RealVideo-RealAudio/Caucasian (European)/women/id00434/00046.mp4
+id434,B,test,RealVideo-FakeAudio/Caucasian (European)/women/id00434/00046_fake.mp4
+id434,C,test,FakeVideo-RealAudio/Caucasian (European)/women/id00434/00046_id00330_zCFFgGSIZ_s_faceswap.mp4
+id434,D,test,FakeVideo-FakeAudio/Caucasian (European)/women/id00434/00046_id00897_wavtolip.mp4
+id4374,A,train,RealVideo-RealAudio/African/women/id04374/00032.mp4
+id4374,B,train,RealVideo-FakeAudio/African/women/id04374/00032_fake.mp4
+id4374,C,train,FakeVideo-RealAudio/African/women/id04374/00032_id05231_wfbM5puT6eQ.mp4
+id4374,D,train,FakeVideo-FakeAudio/African/women/id04374/00032_id04689_0YqK1ksKjLg_faceswap_id04689_wavtolip.mp4
+id4376,A,train,RealVideo-RealAudio/African/women/id04376/00181.mp4
+id4376,B,train,RealVideo-FakeAudio/African/women/id04376/00181_fake.mp4
+id4376,C,train,FakeVideo-RealAudio/African/women/id04376/00181_id04689_wavtolip.mp4
+id4376,D,train,FakeVideo-FakeAudio/African/women/id04376/00181_id04437_2csrqaF55pk_faceswap_id00577_wavtolip.mp4
+id4414,A,train,RealVideo-RealAudio/Asian (East)/women/id04414/00001.mp4
+id4414,B,train,RealVideo-FakeAudio/Asian (East)/women/id04414/00001_fake.mp4
+id4414,C,train,FakeVideo-RealAudio/Asian (East)/women/id04414/00001_id05576_wavtolip.mp4
+id4414,D,train,FakeVideo-FakeAudio/Asian (East)/women/id04414/00001_id01451_VdiJbjp23Fc_id05844_wavtolip.mp4
+id4437,A,train,RealVideo-RealAudio/African/women/id04437/00002.mp4
+id4437,B,train,RealVideo-FakeAudio/African/women/id04437/00002_fake.mp4
+id4437,C,train,FakeVideo-RealAudio/African/women/id04437/00002_id04055_wavtolip.mp4
+id4437,D,train,FakeVideo-FakeAudio/African/women/id04437/00002_id00707_wavtolip.mp4
+id4490,A,train,RealVideo-RealAudio/Asian (South)/women/id04490/00054.mp4
+id4490,B,train,RealVideo-FakeAudio/Asian (South)/women/id04490/00054_fake.mp4
+id4490,C,train,FakeVideo-RealAudio/Asian (South)/women/id04490/00054_id04530_wavtolip.mp4
+id4490,D,train,FakeVideo-FakeAudio/Asian (South)/women/id04490/00054_id03897_bOGItcSqK1s_faceswap_id03985_wavtolip.mp4
+id4526,A,train,RealVideo-RealAudio/Asian (South)/men/id04526/00317.mp4
+id4526,B,train,RealVideo-FakeAudio/Asian (South)/men/id04526/00317_fake.mp4
+id4526,C,train,FakeVideo-RealAudio/Asian (South)/men/id04526/00317_id07165_oJ_iy16IBTM.mp4
+id4526,D,train,FakeVideo-FakeAudio/Asian (South)/men/id04526/00317_2_id03945_wavtolip.mp4
+id4529,A,train,RealVideo-RealAudio/Asian (South)/women/id04529/00186.mp4
+id4529,B,train,RealVideo-FakeAudio/Asian (South)/women/id04529/00186_fake.mp4
+id4529,C,train,FakeVideo-RealAudio/Asian (South)/women/id04529/00186_id06232_wavtolip.mp4
+id4529,D,train,FakeVideo-FakeAudio/Asian (South)/women/id04529/00186_id07236_wavtolip.mp4
+id4530,A,train,RealVideo-RealAudio/Asian (South)/women/id04530/00231.mp4
+id4530,B,train,RealVideo-FakeAudio/Asian (South)/women/id04530/00231_fake.mp4
+id4530,C,train,FakeVideo-RealAudio/Asian (South)/women/id04530/00231_id04529_S92uo-UShxE.mp4
+id4530,D,train,FakeVideo-FakeAudio/Asian (South)/women/id04530/00231_id07689_wavtolip.mp4
+id4537,A,test,RealVideo-RealAudio/Asian (South)/men/id04537/00083.mp4
+id4537,B,test,RealVideo-FakeAudio/Asian (South)/men/id04537/00083_fake.mp4
+id4537,C,test,FakeVideo-RealAudio/Asian (South)/men/id04537/00083_id07210_wavtolip.mp4
+id4537,D,test,FakeVideo-FakeAudio/Asian (South)/men/id04537/00083_0_id07163_wavtolip.mp4
+id4540,A,train,RealVideo-RealAudio/African/women/id04540/00078.mp4
+id4540,B,train,RealVideo-FakeAudio/African/women/id04540/00078_fake.mp4
+id4540,C,train,FakeVideo-RealAudio/African/women/id04540/00078_id04547_wavtolip.mp4
+id4540,D,train,FakeVideo-FakeAudio/African/women/id04540/00078_id05106_wavtolip.mp4
+id4547,A,train,RealVideo-RealAudio/African/women/id04547/00052.mp4
+id4547,B,train,RealVideo-FakeAudio/African/women/id04547/00052_fake.mp4
+id4547,C,train,FakeVideo-RealAudio/African/women/id04547/00052_id02071_wavtolip.mp4
+id4547,D,train,FakeVideo-FakeAudio/African/women/id04547/00052_id04540_wavtolip.mp4
+id4554,A,train,RealVideo-RealAudio/Asian (South)/men/id04554/00118.mp4
+id4554,B,train,RealVideo-FakeAudio/Asian (South)/men/id04554/00118_fake.mp4
+id4554,C,train,FakeVideo-RealAudio/Asian (South)/men/id04554/00118_id08313_wavtolip.mp4
+id4554,D,train,FakeVideo-FakeAudio/Asian (South)/men/id04554/00118_id06753_wavtolip.mp4
+id4560,A,test,RealVideo-RealAudio/Asian (South)/men/id04560/00195.mp4
+id4560,B,test,RealVideo-FakeAudio/Asian (South)/men/id04560/00195_fake.mp4
+id4560,C,test,FakeVideo-RealAudio/Asian (South)/men/id04560/00195_id04601_x4Apx8z6nOg_faceswap.mp4
+id4560,D,test,FakeVideo-FakeAudio/Asian (South)/men/id04560/00195_id04601_x4Apx8z6nOg_faceswap_id04601_wavtolip.mp4
+id4561,A,val,RealVideo-RealAudio/Asian (South)/men/id04561/00248.mp4
+id4561,B,val,RealVideo-FakeAudio/Asian (South)/men/id04561/00248_fake.mp4
+id4561,C,val,FakeVideo-RealAudio/Asian (South)/men/id04561/00248_id07463_wavtolip.mp4
+id4561,D,val,FakeVideo-FakeAudio/Asian (South)/men/id04561/00248_id00857_yJ7bbvwL4kU_id07768_wavtolip.mp4
+id4562,A,train,RealVideo-RealAudio/Asian (South)/men/id04562/00221.mp4
+id4562,B,train,RealVideo-FakeAudio/Asian (South)/men/id04562/00221_fake.mp4
+id4562,C,train,FakeVideo-RealAudio/Asian (South)/men/id04562/00221_id07194_NDJaiff98Fo.mp4
+id4562,D,train,FakeVideo-FakeAudio/Asian (South)/men/id04562/00221_id04562_wavtolip.mp4
+id4564,A,test,RealVideo-RealAudio/Asian (South)/women/id04564/00417.mp4
+id4564,B,test,RealVideo-FakeAudio/Asian (South)/women/id04564/00417_fake.mp4
+id4564,C,test,FakeVideo-RealAudio/Asian (South)/women/id04564/00417_id02089_wavtolip.mp4
+id4564,D,test,FakeVideo-FakeAudio/Asian (South)/women/id04564/00417_0_id04490_wavtolip.mp4
+id458,A,test,RealVideo-RealAudio/Caucasian (American)/women/id00458/00072.mp4
+id458,B,test,RealVideo-FakeAudio/Caucasian (American)/women/id00458/00072_fake.mp4
+id458,C,test,FakeVideo-RealAudio/Caucasian (American)/women/id00458/00072_id03556_wavtolip.mp4
+id458,D,test,FakeVideo-FakeAudio/Caucasian (American)/women/id00458/00072_id01216_wavtolip.mp4
+id4582,A,test,RealVideo-RealAudio/Asian (South)/women/id04582/00180.mp4
+id4582,B,test,RealVideo-FakeAudio/Asian (South)/women/id04582/00180_fake.mp4
+id4582,C,test,FakeVideo-RealAudio/Asian (South)/women/id04582/00180_id00149_wavtolip.mp4
+id4582,D,test,FakeVideo-FakeAudio/Asian (South)/women/id04582/00180_id00417_wavtolip.mp4
+id4583,A,train,RealVideo-RealAudio/Asian (South)/women/id04583/00077.mp4
+id4583,B,train,RealVideo-FakeAudio/Asian (South)/women/id04583/00077_fake.mp4
+id4583,C,train,FakeVideo-RealAudio/Asian (South)/women/id04583/00077_id05845_XfMHm6CEwPw.mp4
+id4583,D,train,FakeVideo-FakeAudio/Asian (South)/women/id04583/00077_id05845_wavtolip.mp4
+id459,A,test,RealVideo-RealAudio/Asian (South)/men/id00459/00382.mp4
+id459,B,test,RealVideo-FakeAudio/Asian (South)/men/id00459/00382_fake.mp4
+id459,C,test,FakeVideo-RealAudio/Asian (South)/men/id00459/00382_id00769_wavtolip.mp4
+id459,D,test,FakeVideo-FakeAudio/Asian (South)/men/id00459/00382_id07165_oJ_iy16IBTM_id00459_wavtolip.mp4
+id4599,A,train,RealVideo-RealAudio/Asian (South)/men/id04599/00111.mp4
+id4599,B,train,RealVideo-FakeAudio/Asian (South)/men/id04599/00111_fake.mp4
+id4599,C,train,FakeVideo-RealAudio/Asian (South)/men/id04599/00111_id06354_PmWLmcJNUhM_faceswap.mp4
+id4599,D,train,FakeVideo-FakeAudio/Asian (South)/men/id04599/00111_id07194_NDJaiff98Fo_id00745_wavtolip.mp4
+id460,A,train,RealVideo-RealAudio/African/women/id00460/00005.mp4
+id460,B,train,RealVideo-FakeAudio/African/women/id00460/00005_fake.mp4
+id460,C,train,FakeVideo-RealAudio/African/women/id00460/00005_id04820_wavtolip.mp4
+id460,D,train,FakeVideo-FakeAudio/African/women/id00460/00005_id00577_3_2j9zcpg18_id04547_wavtolip.mp4
+id4601,A,train,RealVideo-RealAudio/Asian (South)/men/id04601/00118.mp4
+id4601,B,train,RealVideo-FakeAudio/Asian (South)/men/id04601/00118_fake.mp4
+id4601,C,train,FakeVideo-RealAudio/Asian (South)/men/id04601/00118_id00857_yJ7bbvwL4kU.mp4
+id4601,D,train,FakeVideo-FakeAudio/Asian (South)/men/id04601/00118_id00685_wavtolip.mp4
+id461,A,train,RealVideo-RealAudio/Asian (South)/women/id00461/00043.mp4
+id461,B,train,RealVideo-FakeAudio/Asian (South)/women/id00461/00043_fake.mp4
+id461,C,train,FakeVideo-RealAudio/Asian (South)/women/id00461/00043_id07049_wavtolip.mp4
+id461,D,train,FakeVideo-FakeAudio/Asian (South)/women/id00461/00043_id01026_rM4ZERt7oM0_id05920_wavtolip.mp4
+id462,A,test,RealVideo-RealAudio/Caucasian (American)/women/id00462/00143.mp4
+id462,B,test,RealVideo-FakeAudio/Caucasian (American)/women/id00462/00143_fake.mp4
+id462,C,test,FakeVideo-RealAudio/Caucasian (American)/women/id00462/00143_id01223_TO3ym8Gwp7k.mp4
+id462,D,test,FakeVideo-FakeAudio/Caucasian (American)/women/id00462/00143_id01227_eNr-P3gIrgo_id00616_wavtolip.mp4
+id4687,A,train,RealVideo-RealAudio/Asian (East)/men/id04687/00066.mp4
+id4687,B,train,RealVideo-FakeAudio/Asian (East)/men/id04687/00066_fake.mp4
+id4687,C,train,FakeVideo-RealAudio/Asian (East)/men/id04687/00066_id02553_QTahH2rc8go.mp4
+id4687,D,train,FakeVideo-FakeAudio/Asian (East)/men/id04687/00066_id01589_ZCwF6XVRiAU_id00597_wavtolip.mp4
+id4689,A,val,RealVideo-RealAudio/African/women/id04689/00005.mp4
+id4689,B,val,RealVideo-FakeAudio/African/women/id04689/00005_fake.mp4
+id4689,C,val,FakeVideo-RealAudio/African/women/id04689/00005_id01907_wavtolip.mp4
+id4689,D,val,FakeVideo-FakeAudio/African/women/id04689/00005_id02617_wavtolip.mp4
+id4691,A,train,RealVideo-RealAudio/Asian (East)/men/id04691/1.mp4
+id4691,B,train,RealVideo-FakeAudio/Asian (East)/men/id04691/1_fake.mp4
+id4691,C,train,FakeVideo-RealAudio/Asian (East)/men/id04691/1_id06807_wavtolip.mp4
+id4691,D,train,FakeVideo-FakeAudio/Asian (East)/men/id04691/1_1_id07102_wavtolip.mp4
+id4701,A,train,RealVideo-RealAudio/Asian (East)/women/id04701/00017.mp4
+id4701,B,train,RealVideo-FakeAudio/Asian (East)/women/id04701/00017_fake.mp4
+id4701,C,train,FakeVideo-RealAudio/Asian (East)/women/id04701/00017_id05631_wavtolip.mp4
+id4701,D,train,FakeVideo-FakeAudio/Asian (East)/women/id04701/00017_id09175_YWe7UOnEyHU_id00579_wavtolip.mp4
+id4705,A,train,RealVideo-RealAudio/African/women/id04705/00408.mp4
+id4705,B,train,RealVideo-FakeAudio/African/women/id04705/00408_fake.mp4
+id4705,C,train,FakeVideo-RealAudio/African/women/id04705/00408_id02824_wavtolip.mp4
+id4705,D,train,FakeVideo-FakeAudio/African/women/id04705/00408_id05252_CMxIX3absYM_faceswap_id03747_wavtolip.mp4
+id4726,A,train,RealVideo-RealAudio/Asian (East)/men/id04726/00245.mp4
+id4726,B,train,RealVideo-FakeAudio/Asian (East)/men/id04726/00245_fake.mp4
+id4726,C,train,FakeVideo-RealAudio/Asian (East)/men/id04726/00245_id00740_wavtolip.mp4
+id4726,D,train,FakeVideo-FakeAudio/Asian (East)/men/id04726/00245_id08299_wavtolip.mp4
+id4727,A,train,RealVideo-RealAudio/African/men/id04727/00007.mp4
+id4727,B,train,RealVideo-FakeAudio/African/men/id04727/00007_fake.mp4
+id4727,C,train,FakeVideo-RealAudio/African/men/id04727/00007_id00830_wavtolip.mp4
+id4727,D,train,FakeVideo-FakeAudio/African/men/id04727/00007_id01717_JDW6p8yU13A_id01597_wavtolip.mp4
+id4736,A,train,RealVideo-RealAudio/African/women/id04736/00083.mp4
+id4736,B,train,RealVideo-FakeAudio/African/women/id04736/00083_fake.mp4
+id4736,C,train,FakeVideo-RealAudio/African/women/id04736/00083_id01178_wavtolip.mp4
+id4736,D,train,FakeVideo-FakeAudio/African/women/id04736/00083_id05235_ASy8lP3SRtw_faceswap_id00592_wavtolip.mp4
+id475,A,val,RealVideo-RealAudio/African/men/id00475/00099.mp4
+id475,B,val,RealVideo-FakeAudio/African/men/id00475/00099_fake.mp4
+id475,C,val,FakeVideo-RealAudio/African/men/id00475/00099_id01835_wavtolip.mp4
+id475,D,val,FakeVideo-FakeAudio/African/men/id00475/00099_0_id04727_wavtolip.mp4
+id476,A,train,RealVideo-RealAudio/African/men/id00476/00109.mp4
+id476,B,train,RealVideo-FakeAudio/African/men/id00476/00109_fake.mp4
+id476,C,train,FakeVideo-RealAudio/African/men/id00476/00109_id00173_UHoMXLSjlDo.mp4
+id476,D,train,FakeVideo-FakeAudio/African/men/id00476/00109_id00781_fvsSae9yc0A_faceswap_id00944_wavtolip.mp4
+id4774,A,train,RealVideo-RealAudio/Asian (East)/men/id04774/00032.mp4
+id4774,B,train,RealVideo-FakeAudio/Asian (East)/men/id04774/00032_fake.mp4
+id4774,C,train,FakeVideo-RealAudio/Asian (East)/men/id04774/00032_id02493_wavtolip.mp4
+id4774,D,train,FakeVideo-FakeAudio/Asian (East)/men/id04774/00032_id06776_wavtolip.mp4
+id478,A,test,RealVideo-RealAudio/African/men/id00478/00206.mp4
+id478,B,test,RealVideo-FakeAudio/African/men/id00478/00206_fake.mp4
+id478,C,test,FakeVideo-RealAudio/African/men/id00478/00206_id01972_wavtolip.mp4
+id478,D,test,FakeVideo-FakeAudio/African/men/id00478/00206_id01171_wavtolip.mp4
+id4820,A,train,RealVideo-RealAudio/African/women/id04820/00015.mp4
+id4820,B,train,RealVideo-FakeAudio/African/women/id04820/00015_fake.mp4
+id4820,C,train,FakeVideo-RealAudio/African/women/id04820/00015_id03103_wavtolip.mp4
+id4820,D,train,FakeVideo-FakeAudio/African/women/id04820/00015_id02824_wavtolip.mp4
+id484,A,train,RealVideo-RealAudio/Caucasian (European)/women/id00484/00202.mp4
+id484,B,train,RealVideo-FakeAudio/Caucasian (European)/women/id00484/00202_fake.mp4
+id484,C,train,FakeVideo-RealAudio/Caucasian (European)/women/id00484/00202_id03651_wavtolip.mp4
+id484,D,train,FakeVideo-FakeAudio/Caucasian (European)/women/id00484/00202_id00581_7AxvP19LGKg_id03371_wavtolip.mp4
+id488,A,val,RealVideo-RealAudio/Asian (South)/women/id00488/00028.mp4
+id488,B,val,RealVideo-FakeAudio/Asian (South)/women/id00488/00028_fake.mp4
+id488,C,val,FakeVideo-RealAudio/Asian (South)/women/id00488/00028_id06438_wavtolip.mp4
+id488,D,val,FakeVideo-FakeAudio/Asian (South)/women/id00488/00028_id04490_G00MMIdUOTc_id00149_wavtolip.mp4
+id4884,A,train,RealVideo-RealAudio/Asian (East)/men/id04884/00028.mp4
+id4884,B,train,RealVideo-FakeAudio/Asian (East)/men/id04884/00028_fake.mp4
+id4884,C,train,FakeVideo-RealAudio/Asian (East)/men/id04884/00028_id04222_EAw7MSynKF8.mp4
+id4884,D,train,FakeVideo-FakeAudio/Asian (East)/men/id04884/00028_id04726_wavtolip.mp4
+id49,A,train,RealVideo-RealAudio/Caucasian (American)/men/id00049/00118.mp4
+id49,B,train,RealVideo-FakeAudio/Caucasian (American)/men/id00049/00118_fake.mp4
+id49,C,train,FakeVideo-RealAudio/Caucasian (American)/men/id00049/00118_id01192_wavtolip.mp4
+id49,D,train,FakeVideo-FakeAudio/Caucasian (American)/men/id00049/00118_id00943_LxSv2rnBGA8_id01124_wavtolip.mp4
+id491,A,test,RealVideo-RealAudio/Caucasian (European)/women/id00491/00122.mp4
+id491,B,test,RealVideo-FakeAudio/Caucasian (European)/women/id00491/00122_fake.mp4
+id491,C,test,FakeVideo-RealAudio/Caucasian (European)/women/id00491/00122_id00373_wavtolip.mp4
+id491,D,test,FakeVideo-FakeAudio/Caucasian (European)/women/id00491/00122_id00496_wavtolip.mp4
+id4927,A,train,RealVideo-RealAudio/Asian (South)/women/id04927/00013.mp4
+id4927,B,train,RealVideo-FakeAudio/Asian (South)/women/id04927/00013_fake.mp4
+id4927,C,train,FakeVideo-RealAudio/Asian (South)/women/id04927/00013_id03559_pgetxl1qbzM.mp4
+id4927,D,train,FakeVideo-FakeAudio/Asian (South)/women/id04927/00013_id05434_6p7kCmdOjDQ_id07051_wavtolip.mp4
+id4928,A,test,RealVideo-RealAudio/Asian (South)/men/id04928/00027.mp4
+id4928,B,test,RealVideo-FakeAudio/Asian (South)/men/id04928/00027_fake.mp4
+id4928,C,test,FakeVideo-RealAudio/Asian (South)/men/id04928/00027_id00769_wavtolip.mp4
+id4928,D,test,FakeVideo-FakeAudio/Asian (South)/men/id04928/00027_id04560_RlpdjaEmxXQ_id07194_wavtolip.mp4
+id4939,A,train,RealVideo-RealAudio/African/women/id04939/00174.mp4
+id4939,B,train,RealVideo-FakeAudio/African/women/id04939/00174_fake.mp4
+id4939,C,train,FakeVideo-RealAudio/African/women/id04939/00174_id01532_wavtolip.mp4
+id4939,D,train,FakeVideo-FakeAudio/African/women/id04939/00174_id02586_dEYzYDsbAeo_faceswap_id04939_wavtolip.mp4
+id495,A,train,RealVideo-RealAudio/Caucasian (European)/women/id00495/00027.mp4
+id495,B,train,RealVideo-FakeAudio/Caucasian (European)/women/id00495/00027_fake.mp4
+id495,C,train,FakeVideo-RealAudio/Caucasian (European)/women/id00495/00027_id00395_wM5kGJfTtEM_faceswap.mp4
+id495,D,train,FakeVideo-FakeAudio/Caucasian (European)/women/id00495/00027_id00581_7AxvP19LGKg_id00897_wavtolip.mp4
+id496,A,train,RealVideo-RealAudio/Caucasian (European)/women/id00496/00015.mp4
+id496,B,train,RealVideo-FakeAudio/Caucasian (European)/women/id00496/00015_fake.mp4
+id496,C,train,FakeVideo-RealAudio/Caucasian (European)/women/id00496/00015_id00634_wavtolip.mp4
+id496,D,train,FakeVideo-FakeAudio/Caucasian (European)/women/id00496/00015_id00813_dKs9CWJIkSI_id00897_wavtolip.mp4
+id498,A,train,RealVideo-RealAudio/Caucasian (European)/men/id00498/00014.mp4
+id498,B,train,RealVideo-FakeAudio/Caucasian (European)/men/id00498/00014_fake.mp4
+id498,C,train,FakeVideo-RealAudio/Caucasian (European)/men/id00498/00014_id03205_wavtolip.mp4
+id498,D,train,FakeVideo-FakeAudio/Caucasian (European)/men/id00498/00014_4_id01154_wavtolip.mp4
+id5106,A,train,RealVideo-RealAudio/African/women/id05106/00078.mp4
+id5106,B,train,RealVideo-FakeAudio/African/women/id05106/00078_fake.mp4
+id5106,C,train,FakeVideo-RealAudio/African/women/id05106/00078_id00829_wavtolip.mp4
+id5106,D,train,FakeVideo-FakeAudio/African/women/id05106/00078_id01532_wavtolip.mp4
+id518,A,val,RealVideo-RealAudio/African/men/id00518/00031.mp4
+id518,B,val,RealVideo-FakeAudio/African/men/id00518/00031_fake.mp4
+id518,C,val,FakeVideo-RealAudio/African/men/id00518/00031_id02316_yrrNcmZ-xmI.mp4
+id518,D,val,FakeVideo-FakeAudio/African/men/id00518/00031_3_id02268_wavtolip.mp4
+id519,A,train,RealVideo-RealAudio/Caucasian (European)/men/id00519/00028.mp4
+id519,B,train,RealVideo-FakeAudio/Caucasian (European)/men/id00519/00028_fake.mp4
+id519,C,train,FakeVideo-RealAudio/Caucasian (European)/men/id00519/00028_id00225_MHSgwpfHAXw.mp4
+id519,D,train,FakeVideo-FakeAudio/Caucasian (European)/men/id00519/00028_id00694_fIQsOJG81w4_id00498_wavtolip.mp4
+id52,A,train,RealVideo-RealAudio/Caucasian (American)/men/id00052/00015.mp4
+id52,B,train,RealVideo-FakeAudio/Caucasian (American)/men/id00052/00015_fake.mp4
+id52,C,train,FakeVideo-RealAudio/Caucasian (American)/men/id00052/00015_id00052_wavtolip.mp4
+id52,D,train,FakeVideo-FakeAudio/Caucasian (American)/men/id00052/00015_id00945_V-rSeF8o5pc_id03525_wavtolip.mp4
+id520,A,val,RealVideo-RealAudio/Caucasian (European)/men/id00520/00187.mp4
+id520,B,val,RealVideo-FakeAudio/Caucasian (European)/men/id00520/00187_fake.mp4
+id520,C,val,FakeVideo-RealAudio/Caucasian (European)/men/id00520/00187_id00183_z2DhZllPWUQ.mp4
+id520,D,val,FakeVideo-FakeAudio/Caucasian (European)/men/id00520/00187_2_id00559_wavtolip.mp4
+id5231,A,val,RealVideo-RealAudio/African/women/id05231/00149.mp4
+id5231,B,val,RealVideo-FakeAudio/African/women/id05231/00149_fake.mp4
+id5231,C,val,FakeVideo-RealAudio/African/women/id05231/00149_id01178_6XpgYMiKxhc.mp4
+id5231,D,val,FakeVideo-FakeAudio/African/women/id05231/00149_id01661_wavtolip.mp4
+id5235,A,train,RealVideo-RealAudio/African/women/id05235/00052.mp4
+id5235,B,train,RealVideo-FakeAudio/African/women/id05235/00052_fake.mp4
+id5235,C,train,FakeVideo-RealAudio/African/women/id05235/00052_id01783_wavtolip.mp4
+id5235,D,train,FakeVideo-FakeAudio/African/women/id05235/00052_id01838_wavtolip.mp4
+id5251,A,train,RealVideo-RealAudio/African/women/id05251/00033.mp4
+id5251,B,train,RealVideo-FakeAudio/African/women/id05251/00033_fake.mp4
+id5251,C,train,FakeVideo-RealAudio/African/women/id05251/00033_id02824_wavtolip.mp4
+id5251,D,train,FakeVideo-FakeAudio/African/women/id05251/00033_id05980_wavtolip.mp4
+id5252,A,train,RealVideo-RealAudio/African/women/id05252/00052.mp4
+id5252,B,train,RealVideo-FakeAudio/African/women/id05252/00052_fake.mp4
+id5252,C,train,FakeVideo-RealAudio/African/women/id05252/00052_id05251_wavtolip.mp4
+id5252,D,train,FakeVideo-FakeAudio/African/women/id05252/00052_id02824_wavtolip.mp4
+id5268,A,val,RealVideo-RealAudio/Asian (East)/men/id05268/00010.mp4
+id5268,B,val,RealVideo-FakeAudio/Asian (East)/men/id05268/00010_fake.mp4
+id5268,C,val,FakeVideo-RealAudio/Asian (East)/men/id05268/00010_id01204_wavtolip.mp4
+id5268,D,val,FakeVideo-FakeAudio/Asian (East)/men/id05268/00010_id06878_wavtolip.mp4
+id529,A,train,RealVideo-RealAudio/Caucasian (American)/men/id00529/00409.mp4
+id529,B,train,RealVideo-FakeAudio/Caucasian (American)/men/id00529/00409_fake.mp4
+id529,C,train,FakeVideo-RealAudio/Caucasian (American)/men/id00529/00409_id01124_wavtolip.mp4
+id529,D,train,FakeVideo-FakeAudio/Caucasian (American)/men/id00529/00409_id00018_sap-FjURHlc_id01124_wavtolip.mp4
+id5332,A,train,RealVideo-RealAudio/Asian (East)/men/id05332/00065.mp4
+id5332,B,train,RealVideo-FakeAudio/Asian (East)/men/id05332/00065_fake.mp4
+id5332,C,train,FakeVideo-RealAudio/Asian (East)/men/id05332/00065_id06470_wavtolip.mp4
+id5332,D,train,FakeVideo-FakeAudio/Asian (East)/men/id05332/00065_id03028_wavtolip.mp4
+id535,A,train,RealVideo-RealAudio/Caucasian (European)/men/id00535/00005.mp4
+id535,B,train,RealVideo-FakeAudio/Caucasian (European)/men/id00535/00005_fake.mp4
+id535,C,train,FakeVideo-RealAudio/Caucasian (European)/men/id00535/00005_id00709_Rh23ELMGsIQ.mp4
+id535,D,train,FakeVideo-FakeAudio/Caucasian (European)/men/id00535/00005_id00919_XDUn0Pskyrk_faceswap_id00368_wavtolip.mp4
+id5383,A,train,RealVideo-RealAudio/Asian (East)/men/id05383/00015.mp4
+id5383,B,train,RealVideo-FakeAudio/Asian (East)/men/id05383/00015_fake.mp4
+id5383,C,train,FakeVideo-RealAudio/Asian (East)/men/id05383/00015_id08299_wavtolip.mp4
+id5383,D,train,FakeVideo-FakeAudio/Asian (East)/men/id05383/00015_id03965_wavtolip.mp4
+id5434,A,test,RealVideo-RealAudio/Asian (South)/women/id05434/00052.mp4
+id5434,B,test,RealVideo-FakeAudio/Asian (South)/women/id05434/00052_fake.mp4
+id5434,C,test,FakeVideo-RealAudio/Asian (South)/women/id05434/00052_id00149_wavtolip.mp4
+id5434,D,test,FakeVideo-FakeAudio/Asian (South)/women/id05434/00052_id04583_wavtolip.mp4
+id5435,A,train,RealVideo-RealAudio/Asian (South)/women/id05435/00107.mp4
+id5435,B,train,RealVideo-FakeAudio/Asian (South)/women/id05435/00107_fake.mp4
+id5435,C,train,FakeVideo-RealAudio/Asian (South)/women/id05435/00107_id04530_W5-PTTL9HzU.mp4
+id5435,D,train,FakeVideo-FakeAudio/Asian (South)/women/id05435/00107_id00488_F3YxmZ9CYFw_faceswap_id03985_wavtolip.mp4
+id5478,A,train,RealVideo-RealAudio/Asian (South)/women/id05478/00135.mp4
+id5478,B,train,RealVideo-FakeAudio/Asian (South)/women/id05478/00135_fake.mp4
+id5478,C,train,FakeVideo-RealAudio/Asian (South)/women/id05478/00135_id05435_OvX-Jv_whcU.mp4
+id5478,D,train,FakeVideo-FakeAudio/Asian (South)/women/id05478/00135_id04927_8MD618FRyfA_id07236_wavtolip.mp4
+id5479,A,train,RealVideo-RealAudio/Asian (East)/men/id05479/05479.mp4
+id5479,B,train,RealVideo-FakeAudio/Asian (East)/men/id05479/05479_fake.mp4
+id5479,C,train,FakeVideo-RealAudio/Asian (East)/men/id05479/05479_id06807_wavtolip.mp4
+id5479,D,train,FakeVideo-FakeAudio/Asian (East)/men/id05479/05479_id02561_wavtolip.mp4
+id548,A,val,RealVideo-RealAudio/Caucasian (European)/men/id00548/00015.mp4
+id548,B,val,RealVideo-FakeAudio/Caucasian (European)/men/id00548/00015_fake.mp4
+id548,C,val,FakeVideo-RealAudio/Caucasian (European)/men/id00548/00015_id00266_wavtolip.mp4
+id548,D,val,FakeVideo-FakeAudio/Caucasian (European)/men/id00548/00015_id02567_4Ao5jgpSXdw_id01058_wavtolip.mp4
+id55,A,train,RealVideo-RealAudio/Caucasian (European)/men/id00055/00120.mp4
+id55,B,train,RealVideo-FakeAudio/Caucasian (European)/men/id00055/00120_fake.mp4
+id55,C,train,FakeVideo-RealAudio/Caucasian (European)/men/id00055/00120_id00358_wavtolip.mp4
+id55,D,train,FakeVideo-FakeAudio/Caucasian (European)/men/id00055/00120_id00183_z2DhZllPWUQ_faceswap_id00709_wavtolip.mp4
+id554,A,train,RealVideo-RealAudio/Caucasian (European)/men/id00554/00028.mp4
+id554,B,train,RealVideo-FakeAudio/Caucasian (European)/men/id00554/00028_fake.mp4
+id554,C,train,FakeVideo-RealAudio/Caucasian (European)/men/id00554/00028_id01051_wavtolip.mp4
+id554,D,train,FakeVideo-FakeAudio/Caucasian (European)/men/id00554/00028_id01123_Xid_-DpIHX4_id00559_wavtolip.mp4
+id555,A,train,RealVideo-RealAudio/Caucasian (American)/women/id00555/00005.mp4
+id555,B,train,RealVideo-FakeAudio/Caucasian (American)/women/id00555/00005_fake.mp4
+id555,C,train,FakeVideo-RealAudio/Caucasian (American)/women/id00555/00005_id01225_WuzuZoM84Ws.mp4
+id555,D,train,FakeVideo-FakeAudio/Caucasian (American)/women/id00555/00005_id00752_mqS1sUVFjhM_id01245_wavtolip.mp4
+id5576,A,train,RealVideo-RealAudio/Asian (East)/women/id05576/00368.mp4
+id5576,B,train,RealVideo-FakeAudio/Asian (East)/women/id05576/00368_fake.mp4
+id5576,C,train,FakeVideo-RealAudio/Asian (East)/women/id05576/00368_id09175_YWe7UOnEyHU.mp4
+id5576,D,train,FakeVideo-FakeAudio/Asian (East)/women/id05576/00368_id06066_wavtolip.mp4
+id559,A,train,RealVideo-RealAudio/Caucasian (European)/men/id00559/00078.mp4
+id559,B,train,RealVideo-FakeAudio/Caucasian (European)/men/id00559/00078_fake.mp4
+id559,C,train,FakeVideo-RealAudio/Caucasian (European)/men/id00559/00078_id01126_zorX3gXf_vg.mp4
+id559,D,train,FakeVideo-FakeAudio/Caucasian (European)/men/id00559/00078_id00368_KohcGDsg29U_id00253_wavtolip.mp4
+id56,A,test,RealVideo-RealAudio/Asian (East)/men/id00056/00028.mp4
+id56,B,test,RealVideo-FakeAudio/Asian (East)/men/id00056/00028_fake.mp4
+id56,C,test,FakeVideo-RealAudio/Asian (East)/men/id00056/00028_id00597_wavtolip.mp4
+id56,D,test,FakeVideo-FakeAudio/Asian (East)/men/id00056/00028_id07102_4gKPlwvjpsI_faceswap_id05268_wavtolip.mp4
+id560,A,val,RealVideo-RealAudio/Asian (East)/men/id00560/00041.mp4
+id560,B,val,RealVideo-FakeAudio/Asian (East)/men/id00560/00041_fake.mp4
+id560,C,val,FakeVideo-RealAudio/Asian (East)/men/id00560/00041_id01683_wavtolip.mp4
+id560,D,val,FakeVideo-FakeAudio/Asian (East)/men/id00560/00041_id05383_wavtolip.mp4
+id5620,A,train,RealVideo-RealAudio/Asian (East)/women/id05620/00005.mp4
+id5620,B,train,RealVideo-FakeAudio/Asian (East)/women/id05620/00005_fake.mp4
+id5620,C,train,FakeVideo-RealAudio/Asian (East)/women/id05620/00005_id00935_wavtolip.mp4
+id5620,D,train,FakeVideo-FakeAudio/Asian (East)/women/id05620/00005_id00566_V3Hg_HMhuwQ_id00430_wavtolip.mp4
+id5631,A,train,RealVideo-RealAudio/Asian (East)/women/id05631/00073.mp4
+id5631,B,train,RealVideo-FakeAudio/Asian (East)/women/id05631/00073_fake.mp4
+id5631,C,train,FakeVideo-RealAudio/Asian (East)/women/id05631/00073_id03379_wavtolip.mp4
+id5631,D,train,FakeVideo-FakeAudio/Asian (East)/women/id05631/00073_id06065_Rni34oVUpTA_faceswap_id00430_wavtolip.mp4
+id566,A,val,RealVideo-RealAudio/Asian (East)/women/id00566/00032.mp4
+id566,B,val,RealVideo-FakeAudio/Asian (East)/women/id00566/00032_fake.mp4
+id566,C,val,FakeVideo-RealAudio/Asian (East)/women/id00566/00032_id06061_TckvmWR97vo.mp4
+id566,D,val,FakeVideo-FakeAudio/Asian (East)/women/id00566/00032_id09174_Qspzu6tyArc_id06066_wavtolip.mp4
+id568,A,train,RealVideo-RealAudio/African/women/id00568/00384.mp4
+id568,B,train,RealVideo-FakeAudio/African/women/id00568/00384_fake.mp4
+id568,C,train,FakeVideo-RealAudio/African/women/id00568/00384_id05252_CMxIX3absYM_faceswap.mp4
+id568,D,train,FakeVideo-FakeAudio/African/women/id00568/00384_id02301_wavtolip.mp4
+id569,A,test,RealVideo-RealAudio/Caucasian (European)/women/id00569/00239.mp4
+id569,B,test,RealVideo-FakeAudio/Caucasian (European)/women/id00569/00239_fake.mp4
+id569,C,test,FakeVideo-RealAudio/Caucasian (European)/women/id00569/00239_id01002_wavtolip.mp4
+id569,D,test,FakeVideo-FakeAudio/Caucasian (European)/women/id00569/00239_id01002_eQTviHjyISo_id00496_wavtolip.mp4
+id5743,A,test,RealVideo-RealAudio/Asian (East)/men/id05743/00015.mp4
+id5743,B,test,RealVideo-FakeAudio/Asian (East)/men/id05743/00015_fake.mp4
+id5743,C,test,FakeVideo-RealAudio/Asian (East)/men/id05743/00015_id04687_cSxCV6zdmwo.mp4
+id5743,D,test,FakeVideo-FakeAudio/Asian (East)/men/id05743/00015_id05743_wavtolip.mp4
+id575,A,val,RealVideo-RealAudio/Caucasian (American)/women/id00575/00092.mp4
+id575,B,val,RealVideo-FakeAudio/Caucasian (American)/women/id00575/00092_fake.mp4
+id575,C,val,FakeVideo-RealAudio/Caucasian (American)/women/id00575/00092_id01231_XXpYdOHUF-g.mp4
+id575,D,val,FakeVideo-FakeAudio/Caucasian (American)/women/id00575/00092_id00752_mqS1sUVFjhM_id00848_wavtolip.mp4
+id577,A,train,RealVideo-RealAudio/African/women/id00577/00010.mp4
+id577,B,train,RealVideo-FakeAudio/African/women/id00577/00010_fake.mp4
+id577,C,train,FakeVideo-RealAudio/African/women/id00577/00010_id04689_wavtolip.mp4
+id577,D,train,FakeVideo-FakeAudio/African/women/id00577/00010_id03103_wiCYm3THQPw_id00829_wavtolip.mp4
+id579,A,train,RealVideo-RealAudio/Asian (East)/women/id00579/00030.mp4
+id579,B,train,RealVideo-FakeAudio/Asian (East)/women/id00579/00030_fake.mp4
+id579,C,train,FakeVideo-RealAudio/Asian (East)/women/id00579/00030_id06060_wavtolip.mp4
+id579,D,train,FakeVideo-FakeAudio/Asian (East)/women/id00579/00030_id06462_Nn79kE76MA4_faceswap_id07799_wavtolip.mp4
+id581,A,train,RealVideo-RealAudio/Caucasian (European)/women/id00581/00010.mp4
+id581,B,train,RealVideo-FakeAudio/Caucasian (European)/women/id00581/00010_fake.mp4
+id581,C,train,FakeVideo-RealAudio/Caucasian (European)/women/id00581/00010_id00434_wavtolip.mp4
+id581,D,train,FakeVideo-FakeAudio/Caucasian (European)/women/id00581/00010_id00591_1Jo8xElXQMs_id00735_wavtolip.mp4
+id582,A,train,RealVideo-RealAudio/Asian (East)/women/id00582/00006.mp4
+id582,B,train,RealVideo-FakeAudio/Asian (East)/women/id00582/00006_fake.mp4
+id582,C,train,FakeVideo-RealAudio/Asian (East)/women/id00582/00006_id03211_HK4oe6Hi91E.mp4
+id582,D,train,FakeVideo-FakeAudio/Asian (East)/women/id00582/00006_id06065_wavtolip.mp4
+id5844,A,train,RealVideo-RealAudio/Asian (East)/women/id05844/00072.mp4
+id5844,B,train,RealVideo-FakeAudio/Asian (East)/women/id05844/00072_fake.mp4
+id5844,C,train,FakeVideo-RealAudio/Asian (East)/women/id05844/00072_id05631_xXRQCFAdR-0.mp4
+id5844,D,train,FakeVideo-FakeAudio/Asian (East)/women/id05844/00072_id06158_C6FpHdewEzA_id05620_wavtolip.mp4
+id5845,A,train,RealVideo-RealAudio/Asian (South)/women/id05845/00027.mp4
+id5845,B,train,RealVideo-FakeAudio/Asian (South)/women/id05845/00027_fake.mp4
+id5845,C,train,FakeVideo-RealAudio/Asian (South)/women/id05845/00027_id05435_OvX-Jv_whcU.mp4
+id5845,D,train,FakeVideo-FakeAudio/Asian (South)/women/id05845/00027_id02310_wavtolip.mp4
+id589,A,train,RealVideo-RealAudio/Caucasian (European)/women/id00589/00130.mp4
+id589,B,train,RealVideo-FakeAudio/Caucasian (European)/women/id00589/00130_fake.mp4
+id589,C,train,FakeVideo-RealAudio/Caucasian (European)/women/id00589/00130_id00270_wavtolip.mp4
+id589,D,train,FakeVideo-FakeAudio/Caucasian (European)/women/id00589/00130_id00634_z5t9oJizDQg_faceswap_id00591_wavtolip.mp4
+id591,A,val,RealVideo-RealAudio/Caucasian (European)/women/id00591/00001.mp4
+id591,B,val,RealVideo-FakeAudio/Caucasian (European)/women/id00591/00001_fake.mp4
+id591,C,val,FakeVideo-RealAudio/Caucasian (European)/women/id00591/00001_id00270_wavtolip.mp4
+id591,D,val,FakeVideo-FakeAudio/Caucasian (European)/women/id00591/00001_id00897_0ayFw8JhoyI_faceswap_id03371_wavtolip.mp4
+id592,A,train,RealVideo-RealAudio/African/women/id00592/00017.mp4
+id592,B,train,RealVideo-FakeAudio/African/women/id00592/00017_fake.mp4
+id592,C,train,FakeVideo-RealAudio/African/women/id00592/00017_id03658_8Wtu9VXKqjY.mp4
+id592,D,train,FakeVideo-FakeAudio/African/women/id00592/00017_id05106_ZnnDdjlABM4_id04547_wavtolip.mp4
+id5920,A,train,RealVideo-RealAudio/Asian (South)/women/id05920/00161.mp4
+id5920,B,train,RealVideo-FakeAudio/Asian (South)/women/id05920/00161_fake.mp4
+id5920,C,train,FakeVideo-RealAudio/Asian (South)/women/id05920/00161_id04070_wavtolip.mp4
+id5920,D,train,FakeVideo-FakeAudio/Asian (South)/women/id05920/00161_id07049_BiljgZcyWI4_id07689_wavtolip.mp4
+id5931,A,train,RealVideo-RealAudio/Asian (South)/women/id05931/00013.mp4
+id5931,B,train,RealVideo-FakeAudio/Asian (South)/women/id05931/00013_fake.mp4
+id5931,C,train,FakeVideo-RealAudio/Asian (South)/women/id05931/00013_0.mp4
+id5931,D,train,FakeVideo-FakeAudio/Asian (South)/women/id05931/00013_id03815_wavtolip.mp4
+id594,A,train,RealVideo-RealAudio/Caucasian (European)/men/id00594/00005.mp4
+id594,B,train,RealVideo-FakeAudio/Caucasian (European)/men/id00594/00005_fake.mp4
+id594,C,train,FakeVideo-RealAudio/Caucasian (European)/men/id00594/00005_id01052_Kf4nlIEHfaU.mp4
+id594,D,train,FakeVideo-FakeAudio/Caucasian (European)/men/id00594/00005_id01098_wavtolip.mp4
+id597,A,val,RealVideo-RealAudio/Asian (East)/men/id00597/00019.mp4
+id597,B,val,RealVideo-FakeAudio/Asian (East)/men/id00597/00019_fake.mp4
+id597,C,val,FakeVideo-RealAudio/Asian (East)/men/id00597/00019_id09053_wavtolip.mp4
+id597,D,val,FakeVideo-FakeAudio/Asian (East)/men/id00597/00019_id04687_cSxCV6zdmwo_id06591_wavtolip.mp4
+id5980,A,train,RealVideo-RealAudio/African/women/id05980/00143.mp4
+id5980,B,train,RealVideo-FakeAudio/African/women/id05980/00143_fake.mp4
+id5980,C,train,FakeVideo-RealAudio/African/women/id05980/00143_id04939_wavtolip.mp4
+id5980,D,train,FakeVideo-FakeAudio/African/women/id05980/00143_id01907_wavtolip.mp4
+id60,A,train,RealVideo-RealAudio/Caucasian (American)/men/id00060/00307.mp4
+id60,B,train,RealVideo-FakeAudio/Caucasian (American)/men/id00060/00307_fake.mp4
+id60,C,train,FakeVideo-RealAudio/Caucasian (American)/men/id00060/00307_id00943_LxSv2rnBGA8.mp4
+id60,D,train,FakeVideo-FakeAudio/Caucasian (American)/men/id00060/00307_id00529_xtx2GeQN-DQ_faceswap_id01172_wavtolip.mp4
+id6054,A,train,RealVideo-RealAudio/Asian (East)/women/id06054/00010.mp4
+id6054,B,train,RealVideo-FakeAudio/Asian (East)/women/id06054/00010_fake.mp4
+id6054,C,train,FakeVideo-RealAudio/Asian (East)/women/id06054/00010_id06054_wavtolip.mp4
+id6054,D,train,FakeVideo-FakeAudio/Asian (East)/women/id06054/00010_id09171_wavtolip.mp4
+id6060,A,train,RealVideo-RealAudio/Asian (East)/women/id06060/00219.mp4
+id6060,B,train,RealVideo-FakeAudio/Asian (East)/women/id06060/00219_fake.mp4
+id6060,C,train,FakeVideo-RealAudio/Asian (East)/women/id06060/00219_id06225_wavtolip.mp4
+id6060,D,train,FakeVideo-FakeAudio/Asian (East)/women/id06060/00219_id02587_KzwJPH5_8j0_id02587_wavtolip.mp4
+id6061,A,train,RealVideo-RealAudio/Asian (East)/women/id06061/00002.mp4
+id6061,B,train,RealVideo-FakeAudio/Asian (East)/women/id06061/00002_fake.mp4
+id6061,C,train,FakeVideo-RealAudio/Asian (East)/women/id06061/00002_id04057_wavtolip.mp4
+id6061,D,train,FakeVideo-FakeAudio/Asian (East)/women/id06061/00002_id08397_zvY3EjwSL1Q_id06066_wavtolip.mp4
+id6065,A,train,RealVideo-RealAudio/Asian (East)/women/id06065/00160.mp4
+id6065,B,train,RealVideo-FakeAudio/Asian (East)/women/id06065/00160_fake.mp4
+id6065,C,train,FakeVideo-RealAudio/Asian (East)/women/id06065/00160_id09125_wavtolip.mp4
+id6065,D,train,FakeVideo-FakeAudio/Asian (East)/women/id06065/00160_id05631_xXRQCFAdR-0_faceswap_id01281_wavtolip.mp4
+id6066,A,train,RealVideo-RealAudio/Asian (East)/women/id06066/00028.mp4
+id6066,B,train,RealVideo-FakeAudio/Asian (East)/women/id06066/00028_fake.mp4
+id6066,C,train,FakeVideo-RealAudio/Asian (East)/women/id06066/00028_id09125_wavtolip.mp4
+id6066,D,train,FakeVideo-FakeAudio/Asian (East)/women/id06066/00028_id00763_lI1GEn3Ima0_id00579_wavtolip.mp4
+id6158,A,train,RealVideo-RealAudio/Asian (East)/women/id06158/00015.mp4
+id6158,B,train,RealVideo-FakeAudio/Asian (East)/women/id06158/00015_fake.mp4
+id6158,C,train,FakeVideo-RealAudio/Asian (East)/women/id06158/00015_id00137_wavtolip.mp4
+id6158,D,train,FakeVideo-FakeAudio/Asian (East)/women/id06158/00015_id03940_axeR0CLu96U_faceswap_id05620_wavtolip.mp4
+id616,A,train,RealVideo-RealAudio/Caucasian (American)/women/id00616/00305.mp4
+id616,B,train,RealVideo-FakeAudio/Caucasian (American)/women/id00616/00305_fake.mp4
+id616,C,train,FakeVideo-RealAudio/Caucasian (American)/women/id00616/00305_id00291_wavtolip.mp4
+id616,D,train,FakeVideo-FakeAudio/Caucasian (American)/women/id00616/00305_id00431_DyRvPN6rEfU_id00261_wavtolip.mp4
+id618,A,test,RealVideo-RealAudio/Caucasian (American)/women/id00618/00195.mp4
+id618,B,test,RealVideo-FakeAudio/Caucasian (American)/women/id00618/00195_fake.mp4
+id618,C,test,FakeVideo-RealAudio/Caucasian (American)/women/id00618/00195_id00418_wavtolip.mp4
+id618,D,test,FakeVideo-FakeAudio/Caucasian (American)/women/id00618/00195_id01231_XXpYdOHUF-g_id00180_wavtolip.mp4
+id62,A,train,RealVideo-RealAudio/Caucasian (American)/men/id00062/00278.mp4
+id62,B,train,RealVideo-FakeAudio/Caucasian (American)/men/id00062/00278_fake.mp4
+id62,C,train,FakeVideo-RealAudio/Caucasian (American)/men/id00062/00278_id00169_wavtolip.mp4
+id62,D,train,FakeVideo-FakeAudio/Caucasian (American)/men/id00062/00278_id00088_wavtolip.mp4
+id6225,A,test,RealVideo-RealAudio/Asian (East)/women/id06225/00005.mp4
+id6225,B,test,RealVideo-FakeAudio/Asian (East)/women/id06225/00005_fake.mp4
+id6225,C,test,FakeVideo-RealAudio/Asian (East)/women/id06225/00005_id06427_wavtolip.mp4
+id6225,D,test,FakeVideo-FakeAudio/Asian (East)/women/id06225/00005_id09116_wavtolip.mp4
+id6232,A,test,RealVideo-RealAudio/Asian (South)/women/id06232/00025.mp4
+id6232,B,test,RealVideo-FakeAudio/Asian (South)/women/id06232/00025_fake.mp4
+id6232,C,test,FakeVideo-RealAudio/Asian (South)/women/id06232/00025_id05478_VJkjRzPt-Jw.mp4
+id6232,D,test,FakeVideo-FakeAudio/Asian (South)/women/id06232/00025_id03559_pgetxl1qbzM_faceswap_id07008_wavtolip.mp4
+id6254,A,train,RealVideo-RealAudio/Asian (South)/women/id06254/00043.mp4
+id6254,B,train,RealVideo-FakeAudio/Asian (South)/women/id06254/00043_fake.mp4
+id6254,C,train,FakeVideo-RealAudio/Asian (South)/women/id06254/00043_id07008_wavtolip.mp4
+id6254,D,train,FakeVideo-FakeAudio/Asian (South)/women/id06254/00043_id04927_wavtolip.mp4
+id6268,A,train,RealVideo-RealAudio/Asian (South)/women/id06268/00159.mp4
+id6268,B,train,RealVideo-FakeAudio/Asian (South)/women/id06268/00159_fake.mp4
+id6268,C,train,FakeVideo-RealAudio/Asian (South)/women/id06268/00159_id07049_BiljgZcyWI4.mp4
+id6268,D,train,FakeVideo-FakeAudio/Asian (South)/women/id06268/00159_id05434_wavtolip.mp4
+id6269,A,train,RealVideo-RealAudio/Asian (East)/men/id06269/00005.mp4
+id6269,B,train,RealVideo-FakeAudio/Asian (East)/men/id06269/00005_fake.mp4
+id6269,C,train,FakeVideo-RealAudio/Asian (East)/men/id06269/00005_id03168_wavtolip.mp4
+id6269,D,train,FakeVideo-FakeAudio/Asian (East)/men/id06269/00005_id06470_XoAiqCrOlyk_faceswap_id06467_wavtolip.mp4
+id63,A,train,RealVideo-RealAudio/Caucasian (European)/men/id00063/00021.mp4
+id63,B,train,RealVideo-FakeAudio/Caucasian (European)/men/id00063/00021_fake.mp4
+id63,C,train,FakeVideo-RealAudio/Caucasian (European)/men/id00063/00021_id00368_wavtolip.mp4
+id63,D,train,FakeVideo-FakeAudio/Caucasian (European)/men/id00063/00021_id02567_wavtolip.mp4
+id633,A,test,RealVideo-RealAudio/Caucasian (European)/women/id00633/00088.mp4
+id633,B,test,RealVideo-FakeAudio/Caucasian (European)/women/id00633/00088_fake.mp4
+id633,C,test,FakeVideo-RealAudio/Caucasian (European)/women/id00633/00088_id03589_wavtolip.mp4
+id633,D,test,FakeVideo-FakeAudio/Caucasian (European)/women/id00633/00088_id01002_eQTviHjyISo_faceswap_id00270_wavtolip.mp4
+id6334,A,test,RealVideo-RealAudio/Asian (South)/men/id06334/00015.mp4
+id6334,B,test,RealVideo-FakeAudio/Asian (South)/men/id06334/00015_fake.mp4
+id6334,C,test,FakeVideo-RealAudio/Asian (South)/men/id06334/00015_id07194_wavtolip.mp4
+id6334,D,test,FakeVideo-FakeAudio/Asian (South)/men/id06334/00015_id07210_wavtolip.mp4
+id634,A,train,RealVideo-RealAudio/Caucasian (European)/women/id00634/00078.mp4
+id634,B,train,RealVideo-FakeAudio/Caucasian (European)/women/id00634/00078_fake.mp4
+id634,C,train,FakeVideo-RealAudio/Caucasian (European)/women/id00634/00078_id00591_1Jo8xElXQMs.mp4
+id634,D,train,FakeVideo-FakeAudio/Caucasian (European)/women/id00634/00078_id03649_389qfFqUddI_faceswap_id03941_wavtolip.mp4
+id6343,A,train,RealVideo-RealAudio/Asian (South)/women/id06343/00023.mp4
+id6343,B,train,RealVideo-FakeAudio/Asian (South)/women/id06343/00023_fake.mp4
+id6343,C,train,FakeVideo-RealAudio/Asian (South)/women/id06343/00023_id06438_vf3xBVgYqYA.mp4
+id6343,D,train,FakeVideo-FakeAudio/Asian (South)/women/id06343/00023_id06438_vf3xBVgYqYA_faceswap_id01026_wavtolip.mp4
+id6354,A,train,RealVideo-RealAudio/Asian (South)/men/id06354/00021.mp4
+id6354,B,train,RealVideo-FakeAudio/Asian (South)/men/id06354/00021_fake.mp4
+id6354,C,train,FakeVideo-RealAudio/Asian (South)/men/id06354/00021_id00350_75IFJNFAMIM.mp4
+id6354,D,train,FakeVideo-FakeAudio/Asian (South)/men/id06354/00021_id07108_qwfQPcvjGRY_id07233_wavtolip.mp4
+id6355,A,train,RealVideo-RealAudio/Asian (South)/men/id06355/00347.mp4
+id6355,B,train,RealVideo-FakeAudio/Asian (South)/men/id06355/00347_fake.mp4
+id6355,C,train,FakeVideo-RealAudio/Asian (South)/men/id06355/00347_id00732_wavtolip.mp4
+id6355,D,train,FakeVideo-FakeAudio/Asian (South)/men/id06355/00347_id07195_wXqfHGtaBn4_id03599_wavtolip.mp4
+id6388,A,val,RealVideo-RealAudio/Asian (East)/women/id06388/00005.mp4
+id6388,B,val,RealVideo-FakeAudio/Asian (East)/women/id06388/00005_fake.mp4
+id6388,C,val,FakeVideo-RealAudio/Asian (East)/women/id06388/00005_id01281_ojEe5zGWESc_faceswap.mp4
+id6388,D,val,FakeVideo-FakeAudio/Asian (East)/women/id06388/00005_id01281_ojEe5zGWESc_faceswap_id08139_wavtolip.mp4
+id6427,A,val,RealVideo-RealAudio/Asian (East)/women/id06427/00138.mp4
+id6427,B,val,RealVideo-FakeAudio/Asian (East)/women/id06427/00138_fake.mp4
+id6427,C,val,FakeVideo-RealAudio/Asian (East)/women/id06427/00138_id04066_DkqznbB2WxQ.mp4
+id6427,D,val,FakeVideo-FakeAudio/Asian (East)/women/id06427/00138_id03379_wavtolip.mp4
+id6428,A,train,RealVideo-RealAudio/Asian (South)/women/id06428/00043.mp4
+id6428,B,train,RealVideo-FakeAudio/Asian (South)/women/id06428/00043_fake.mp4
+id6428,C,train,FakeVideo-RealAudio/Asian (South)/women/id06428/00043_id06232_wavtolip.mp4
+id6428,D,train,FakeVideo-FakeAudio/Asian (South)/women/id06428/00043_id03815_hw41YlLps4w_id04582_wavtolip.mp4
+id6437,A,train,RealVideo-RealAudio/Asian (South)/women/id06437/00028.mp4
+id6437,B,train,RealVideo-FakeAudio/Asian (South)/women/id06437/00028_fake.mp4
+id6437,C,train,FakeVideo-RealAudio/Asian (South)/women/id06437/00028_id03897_wavtolip.mp4
+id6437,D,train,FakeVideo-FakeAudio/Asian (South)/women/id06437/00028_id03985_wavtolip.mp4
+id6438,A,train,RealVideo-RealAudio/Asian (South)/women/id06438/00110.mp4
+id6438,B,train,RealVideo-FakeAudio/Asian (South)/women/id06438/00110_fake.mp4
+id6438,C,train,FakeVideo-RealAudio/Asian (South)/women/id06438/00110_id06752_PYYIloTJiH0.mp4
+id6438,D,train,FakeVideo-FakeAudio/Asian (South)/women/id06438/00110_id06437_3BZvvzBhj8s_faceswap_id07689_wavtolip.mp4
+id6439,A,train,RealVideo-RealAudio/Asian (South)/women/id06439/00118.mp4
+id6439,B,train,RealVideo-FakeAudio/Asian (South)/women/id06439/00118_fake.mp4
+id6439,C,train,FakeVideo-RealAudio/Asian (South)/women/id06439/00118_id06232_wavtolip.mp4
+id6439,D,train,FakeVideo-FakeAudio/Asian (South)/women/id06439/00118_id00417_GhIZam3v09g_faceswap_id05931_wavtolip.mp4
+id6443,A,train,RealVideo-RealAudio/Asian (East)/women/id06443/00232.mp4
+id6443,B,train,RealVideo-FakeAudio/Asian (East)/women/id06443/00232_fake.mp4
+id6443,C,train,FakeVideo-RealAudio/Asian (East)/women/id06443/00232_id07739_wavtolip.mp4
+id6443,D,train,FakeVideo-FakeAudio/Asian (East)/women/id06443/00232_id08397_wavtolip.mp4
+id6445,A,train,RealVideo-RealAudio/Asian (South)/women/id06445/00150.mp4
+id6445,B,train,RealVideo-FakeAudio/Asian (South)/women/id06445/00150_fake.mp4
+id6445,C,train,FakeVideo-RealAudio/Asian (South)/women/id06445/00150_id00043_DxY87QyzDN8.mp4
+id6445,D,train,FakeVideo-FakeAudio/Asian (South)/women/id06445/00150_id05435_wavtolip.mp4
+id6462,A,val,RealVideo-RealAudio/Asian (East)/women/id06462/00014.mp4
+id6462,B,val,RealVideo-FakeAudio/Asian (East)/women/id06462/00014_fake.mp4
+id6462,C,val,FakeVideo-RealAudio/Asian (East)/women/id06462/00014_id08397_wavtolip.mp4
+id6462,D,val,FakeVideo-FakeAudio/Asian (East)/women/id06462/00014_id02807_eFC0STvhou4_faceswap_id03379_wavtolip.mp4
+id6467,A,test,RealVideo-RealAudio/Asian (East)/men/id06467/00010.mp4
+id6467,B,test,RealVideo-FakeAudio/Asian (East)/men/id06467/00010_fake.mp4
+id6467,C,test,FakeVideo-RealAudio/Asian (East)/men/id06467/00010_id02553_QTahH2rc8go.mp4
+id6467,D,test,FakeVideo-FakeAudio/Asian (East)/men/id06467/00010_id04111_Fg4CZ7ZzAGU_id01204_wavtolip.mp4
+id6470,A,train,RealVideo-RealAudio/Asian (East)/men/id06470/00052.mp4
+id6470,B,train,RealVideo-FakeAudio/Asian (East)/men/id06470/00052_fake.mp4
+id6470,C,train,FakeVideo-RealAudio/Asian (East)/men/id06470/00052_id02553_QTahH2rc8go.mp4
+id6470,D,train,FakeVideo-FakeAudio/Asian (East)/men/id06470/00052_id04691_wavtolip.mp4
+id6535,A,train,RealVideo-RealAudio/Asian (East)/men/id06535/00183.mp4
+id6535,B,train,RealVideo-FakeAudio/Asian (East)/men/id06535/00183_fake.mp4
+id6535,C,train,FakeVideo-RealAudio/Asian (East)/men/id06535/00183_id06591_wavtolip.mp4
+id6535,D,train,FakeVideo-FakeAudio/Asian (East)/men/id06535/00183_2_id04687_wavtolip.mp4
+id6591,A,train,RealVideo-RealAudio/Asian (East)/men/id06591/00021.mp4
+id6591,B,train,RealVideo-FakeAudio/Asian (East)/men/id06591/00021_fake.mp4
+id6591,C,train,FakeVideo-RealAudio/Asian (East)/men/id06591/00021_id06467_wavtolip.mp4
+id6591,D,train,FakeVideo-FakeAudio/Asian (East)/men/id06591/00021_id04111_wavtolip.mp4
+id6752,A,val,RealVideo-RealAudio/Asian (South)/women/id06752/00221.mp4
+id6752,B,val,RealVideo-FakeAudio/Asian (South)/women/id06752/00221_fake.mp4
+id6752,C,val,FakeVideo-RealAudio/Asian (South)/women/id06752/00221_id07051_wavtolip.mp4
+id6752,D,val,FakeVideo-FakeAudio/Asian (South)/women/id06752/00221_id06254_8VSfI86Fua4_faceswap_id00488_wavtolip.mp4
+id6753,A,train,RealVideo-RealAudio/Asian (South)/men/id06753/00021.mp4
+id6753,B,train,RealVideo-FakeAudio/Asian (South)/men/id06753/00021_fake.mp4
+id6753,C,train,FakeVideo-RealAudio/Asian (South)/men/id06753/00021_id00857_yJ7bbvwL4kU_faceswap.mp4
+id6753,D,train,FakeVideo-FakeAudio/Asian (South)/men/id06753/00021_id00350_75IFJNFAMIM_id08314_wavtolip.mp4
+id68,A,train,RealVideo-RealAudio/Caucasian (European)/women/id00068/00004.mp4
+id68,B,train,RealVideo-FakeAudio/Caucasian (European)/women/id00068/00004_fake.mp4
+id68,C,train,FakeVideo-RealAudio/Caucasian (European)/women/id00068/00004_id00365_XV-imLNJvfk.mp4
+id68,D,train,FakeVideo-FakeAudio/Caucasian (European)/women/id00068/00004_1_id00581_wavtolip.mp4
+id680,A,train,RealVideo-RealAudio/Caucasian (American)/women/id00680/00110.mp4
+id680,B,train,RealVideo-FakeAudio/Caucasian (American)/women/id00680/00110_fake.mp4
+id680,C,train,FakeVideo-RealAudio/Caucasian (American)/women/id00680/00110_id00385_wavtolip.mp4
+id680,D,train,FakeVideo-FakeAudio/Caucasian (American)/women/id00680/00110_id01223_TO3ym8Gwp7k_id00145_wavtolip.mp4
+id6807,A,train,RealVideo-RealAudio/Asian (East)/men/id06807/00015.mp4
+id6807,B,train,RealVideo-FakeAudio/Asian (East)/men/id06807/00015_fake.mp4
+id6807,C,train,FakeVideo-RealAudio/Asian (East)/men/id06807/00015_id06591_wavtolip.mp4
+id6807,D,train,FakeVideo-FakeAudio/Asian (East)/men/id06807/00015_id04111_wavtolip.mp4
+id685,A,train,RealVideo-RealAudio/Asian (South)/men/id00685/00146.mp4
+id685,B,train,RealVideo-FakeAudio/Asian (South)/men/id00685/00146_fake.mp4
+id685,C,train,FakeVideo-RealAudio/Asian (South)/men/id00685/00146_id04537_wavtolip.mp4
+id685,D,train,FakeVideo-FakeAudio/Asian (South)/men/id00685/00146_id08314_wavtolip.mp4
+id6878,A,val,RealVideo-RealAudio/Asian (East)/men/id06878/00001.mp4
+id6878,B,val,RealVideo-FakeAudio/Asian (East)/men/id06878/00001_fake.mp4
+id6878,C,val,FakeVideo-RealAudio/Asian (East)/men/id06878/00001_id02365_wavtolip.mp4
+id6878,D,val,FakeVideo-FakeAudio/Asian (East)/men/id06878/00001_id06878_wavtolip.mp4
+id694,A,train,RealVideo-RealAudio/Caucasian (European)/men/id00694/00340.mp4
+id694,B,train,RealVideo-FakeAudio/Caucasian (European)/men/id00694/00340_fake.mp4
+id694,C,train,FakeVideo-RealAudio/Caucasian (European)/men/id00694/00340_id00415_saYfEadFy_s.mp4
+id694,D,train,FakeVideo-FakeAudio/Caucasian (European)/men/id00694/00340_id00535_wavtolip.mp4
+id696,A,train,RealVideo-RealAudio/Caucasian (American)/men/id00696/00005.mp4
+id696,B,train,RealVideo-FakeAudio/Caucasian (American)/men/id00696/00005_fake.mp4
+id696,C,train,FakeVideo-RealAudio/Caucasian (American)/men/id00696/00005_id01124_Lnf2oGSM00s_faceswap.mp4
+id696,D,train,FakeVideo-FakeAudio/Caucasian (American)/men/id00696/00005_id00018_sap-FjURHlc_id00184_wavtolip.mp4
+id7008,A,train,RealVideo-RealAudio/Asian (South)/women/id07008/00175.mp4
+id7008,B,train,RealVideo-FakeAudio/Asian (South)/women/id07008/00175_fake.mp4
+id7008,C,train,FakeVideo-RealAudio/Asian (South)/women/id07008/00175_id04927_wavtolip.mp4
+id7008,D,train,FakeVideo-FakeAudio/Asian (South)/women/id07008/00175_id05434_6p7kCmdOjDQ_id00080_wavtolip.mp4
+id701,A,test,RealVideo-RealAudio/African/men/id00701/00092.mp4
+id701,B,test,RealVideo-FakeAudio/African/men/id00701/00092_fake.mp4
+id701,C,test,FakeVideo-RealAudio/African/men/id00701/00092_id01392_fF-g0KFJ7lg.mp4
+id701,D,test,FakeVideo-FakeAudio/African/men/id00701/00092_id00987_wavtolip.mp4
+id7039,A,test,RealVideo-RealAudio/Asian (East)/women/id07039/00105.mp4
+id7039,B,test,RealVideo-FakeAudio/Asian (East)/women/id07039/00105_fake.mp4
+id7039,C,test,FakeVideo-RealAudio/Asian (East)/women/id07039/00105_id00566_wavtolip.mp4
+id7039,D,test,FakeVideo-FakeAudio/Asian (East)/women/id07039/00105_id00935_wavtolip.mp4
+id7049,A,train,RealVideo-RealAudio/Asian (South)/women/id07049/00043.mp4
+id7049,B,train,RealVideo-FakeAudio/Asian (South)/women/id07049/00043_fake.mp4
+id7049,C,train,FakeVideo-RealAudio/Asian (South)/women/id07049/00043_id00417_wavtolip.mp4
+id7049,D,train,FakeVideo-FakeAudio/Asian (South)/women/id07049/00043_id06439_h6KjOx7n15A_id02310_wavtolip.mp4
+id7051,A,val,RealVideo-RealAudio/Asian (South)/women/id07051/00083.mp4
+id7051,B,val,RealVideo-FakeAudio/Asian (South)/women/id07051/00083_fake.mp4
+id7051,C,val,FakeVideo-RealAudio/Asian (South)/women/id07051/00083_id06428_A9nvRKd1afA_faceswap.mp4
+id7051,D,val,FakeVideo-FakeAudio/Asian (South)/women/id07051/00083_id07008_wavtolip.mp4
+id7058,A,train,RealVideo-RealAudio/Asian (South)/men/id07058/00010.mp4
+id7058,B,train,RealVideo-FakeAudio/Asian (South)/men/id07058/00010_fake.mp4
+id7058,C,train,FakeVideo-RealAudio/Asian (South)/men/id07058/00010_id00857_yJ7bbvwL4kU.mp4
+id7058,D,train,FakeVideo-FakeAudio/Asian (South)/men/id07058/00010_id00857_yJ7bbvwL4kU_id00033_wavtolip.mp4
+id707,A,val,RealVideo-RealAudio/African/women/id00707/00052.mp4
+id707,B,val,RealVideo-FakeAudio/African/women/id00707/00052_fake.mp4
+id707,C,val,FakeVideo-RealAudio/African/women/id00707/00052_id00592_wavtolip.mp4
+id707,D,val,FakeVideo-FakeAudio/African/women/id00707/00052_id02508_wavtolip.mp4
+id7078,A,train,RealVideo-RealAudio/Asian (South)/women/id07078/00405.mp4
+id7078,B,train,RealVideo-FakeAudio/Asian (South)/women/id07078/00405_fake.mp4
+id7078,C,train,FakeVideo-RealAudio/Asian (South)/women/id07078/00405_id07236_wavtolip.mp4
+id7078,D,train,FakeVideo-FakeAudio/Asian (South)/women/id07078/00405_id06439_wavtolip.mp4
+id708,A,train,RealVideo-RealAudio/Caucasian (American)/men/id00708/00043.mp4
+id708,B,train,RealVideo-FakeAudio/Caucasian (American)/men/id00708/00043_fake.mp4
+id708,C,train,FakeVideo-RealAudio/Caucasian (American)/men/id00708/00043_id00179_Ux9OYyipQi8_faceswap.mp4
+id708,D,train,FakeVideo-FakeAudio/Caucasian (American)/men/id00708/00043_id01035_wavtolip.mp4
+id709,A,val,RealVideo-RealAudio/Caucasian (European)/men/id00709/00206.mp4
+id709,B,val,RealVideo-FakeAudio/Caucasian (European)/men/id00709/00206_fake.mp4
+id709,C,val,FakeVideo-RealAudio/Caucasian (European)/men/id00709/00206_id00063_wavtolip.mp4
+id709,D,val,FakeVideo-FakeAudio/Caucasian (European)/men/id00709/00206_id00919_wavtolip.mp4
+id71,A,val,RealVideo-RealAudio/Caucasian (European)/women/id00071/00014.mp4
+id71,B,val,RealVideo-FakeAudio/Caucasian (European)/women/id00071/00014_fake.mp4
+id71,C,val,FakeVideo-RealAudio/Caucasian (European)/women/id00071/00014_id00188_e-vm5FB3idA.mp4
+id71,D,val,FakeVideo-FakeAudio/Caucasian (European)/women/id00071/00014_id00897_0ayFw8JhoyI_id00496_wavtolip.mp4
+id7102,A,train,RealVideo-RealAudio/Asian (East)/men/id07102/00052.mp4
+id7102,B,train,RealVideo-FakeAudio/Asian (East)/men/id07102/00052_fake.mp4
+id7102,C,train,FakeVideo-RealAudio/Asian (East)/men/id07102/00052_id00056_wavtolip.mp4
+id7102,D,train,FakeVideo-FakeAudio/Asian (East)/men/id07102/00052_id00056_GUh0mNVw0U8_id04884_wavtolip.mp4
+id7108,A,train,RealVideo-RealAudio/Asian (South)/men/id07108/00412.mp4
+id7108,B,train,RealVideo-FakeAudio/Asian (South)/men/id07108/00412_fake.mp4
+id7108,C,train,FakeVideo-RealAudio/Asian (South)/men/id07108/00412_id06355_wavtolip.mp4
+id7108,D,train,FakeVideo-FakeAudio/Asian (South)/men/id07108/00412_id06355_wavtolip.mp4
+id7136,A,train,RealVideo-RealAudio/Asian (South)/women/id07136/00052.mp4
+id7136,B,train,RealVideo-FakeAudio/Asian (South)/women/id07136/00052_fake.mp4
+id7136,C,train,FakeVideo-RealAudio/Asian (South)/women/id07136/00052_id02310_wavtolip.mp4
+id7136,D,train,FakeVideo-FakeAudio/Asian (South)/women/id07136/00052_id07051_wavtolip.mp4
+id7161,A,train,RealVideo-RealAudio/Asian (South)/men/id07161/00159.mp4
+id7161,B,train,RealVideo-FakeAudio/Asian (South)/men/id07161/00159_fake.mp4
+id7161,C,train,FakeVideo-RealAudio/Asian (South)/men/id07161/00159_id07194_NDJaiff98Fo.mp4
+id7161,D,train,FakeVideo-FakeAudio/Asian (South)/men/id07161/00159_id03344_vyNnOo6lU0o_id00103_wavtolip.mp4
+id7163,A,train,RealVideo-RealAudio/Asian (South)/men/id07163/00141.mp4
+id7163,B,train,RealVideo-FakeAudio/Asian (South)/men/id07163/00141_fake.mp4
+id7163,C,train,FakeVideo-RealAudio/Asian (South)/men/id07163/00141_id04599_wavtolip.mp4
+id7163,D,train,FakeVideo-FakeAudio/Asian (South)/men/id07163/00141_id00685_Hgrz1Tbmix4_faceswap_id04562_wavtolip.mp4
+id7165,A,train,RealVideo-RealAudio/Asian (South)/men/id07165/00368.mp4
+id7165,B,train,RealVideo-FakeAudio/Asian (South)/men/id07165/00368_fake.mp4
+id7165,C,train,FakeVideo-RealAudio/Asian (South)/men/id07165/00368_id00685_wavtolip.mp4
+id7165,D,train,FakeVideo-FakeAudio/Asian (South)/men/id07165/00368_id08314_wavtolip.mp4
+id7179,A,val,RealVideo-RealAudio/Asian (South)/men/id07179/00206.mp4
+id7179,B,val,RealVideo-FakeAudio/Asian (South)/men/id07179/00206_fake.mp4
+id7179,C,val,FakeVideo-RealAudio/Asian (South)/men/id07179/00206_id07200_wavtolip.mp4
+id7179,D,val,FakeVideo-FakeAudio/Asian (South)/men/id07179/00206_id00078_wavtolip.mp4
+id7182,A,train,RealVideo-RealAudio/Asian (South)/men/id07182/00040.mp4
+id7182,B,train,RealVideo-FakeAudio/Asian (South)/men/id07182/00040_fake.mp4
+id7182,C,train,FakeVideo-RealAudio/Asian (South)/men/id07182/00040_id08457_vFyjAJwQulM.mp4
+id7182,D,train,FakeVideo-FakeAudio/Asian (South)/men/id07182/00040_id04537_wavtolip.mp4
+id7194,A,train,RealVideo-RealAudio/Asian (South)/men/id07194/00014.mp4
+id7194,B,train,RealVideo-FakeAudio/Asian (South)/men/id07194/00014_fake.mp4
+id7194,C,train,FakeVideo-RealAudio/Asian (South)/men/id07194/00014_id07058_JXJTxhrICl0_faceswap.mp4
+id7194,D,train,FakeVideo-FakeAudio/Asian (South)/men/id07194/00014_id07058_JXJTxhrICl0_id03945_wavtolip.mp4
+id7195,A,train,RealVideo-RealAudio/Asian (South)/men/id07195/00186.mp4
+id7195,B,train,RealVideo-FakeAudio/Asian (South)/men/id07195/00186_fake.mp4
+id7195,C,train,FakeVideo-RealAudio/Asian (South)/men/id07195/00186_id00732_wavtolip.mp4
+id7195,D,train,FakeVideo-FakeAudio/Asian (South)/men/id07195/00186_id07108_qwfQPcvjGRY_faceswap_id07195_wavtolip.mp4
+id7200,A,train,RealVideo-RealAudio/Asian (South)/men/id07200/00045.mp4
+id7200,B,train,RealVideo-FakeAudio/Asian (South)/men/id07200/00045_fake.mp4
+id7200,C,train,FakeVideo-RealAudio/Asian (South)/men/id07200/00045_id00082_wavtolip.mp4
+id7200,D,train,FakeVideo-FakeAudio/Asian (South)/men/id07200/00045_id00459_wavtolip.mp4
+id7210,A,test,RealVideo-RealAudio/Asian (South)/men/id07210/00005.mp4
+id7210,B,test,RealVideo-FakeAudio/Asian (South)/men/id07210/00005_fake.mp4
+id7210,C,test,FakeVideo-RealAudio/Asian (South)/men/id07210/00005_id03599_wavtolip.mp4
+id7210,D,test,FakeVideo-FakeAudio/Asian (South)/men/id07210/00005_id04599_wavtolip.mp4
+id7233,A,train,RealVideo-RealAudio/Asian (South)/men/id07233/00010.mp4
+id7233,B,train,RealVideo-FakeAudio/Asian (South)/men/id07233/00010_fake.mp4
+id7233,C,train,FakeVideo-RealAudio/Asian (South)/men/id07233/00010_id00459_wavtolip.mp4
+id7233,D,train,FakeVideo-FakeAudio/Asian (South)/men/id07233/00010_id00082_wavtolip.mp4
+id7236,A,val,RealVideo-RealAudio/Asian (South)/women/id07236/00143.mp4
+id7236,B,val,RealVideo-FakeAudio/Asian (South)/women/id07236/00143_fake.mp4
+id7236,C,val,FakeVideo-RealAudio/Asian (South)/women/id07236/00143_0.mp4
+id7236,D,val,FakeVideo-FakeAudio/Asian (South)/women/id07236/00143_id05435_OvX-Jv_whcU_id07049_wavtolip.mp4
+id732,A,train,RealVideo-RealAudio/Asian (South)/men/id00732/00118.mp4
+id732,B,train,RealVideo-FakeAudio/Asian (South)/men/id00732/00118_fake.mp4
+id732,C,train,FakeVideo-RealAudio/Asian (South)/men/id00732/00118_id07058_JXJTxhrICl0.mp4
+id732,D,train,FakeVideo-FakeAudio/Asian (South)/men/id00732/00118_id07768_mD6x-0ihLOI_id07195_wavtolip.mp4
+id7338,A,train,RealVideo-RealAudio/Asian (East)/men/id07338/00003.mp4
+id7338,B,train,RealVideo-FakeAudio/Asian (East)/men/id07338/00003_fake.mp4
+id7338,C,train,FakeVideo-RealAudio/Asian (East)/men/id07338/00003_id04774_wavtolip.mp4
+id7338,D,train,FakeVideo-FakeAudio/Asian (East)/men/id07338/00003_id01204_wavtolip.mp4
+id735,A,val,RealVideo-RealAudio/Caucasian (European)/women/id00735/00037.mp4
+id735,B,val,RealVideo-FakeAudio/Caucasian (European)/women/id00735/00037_fake.mp4
+id735,C,val,FakeVideo-RealAudio/Caucasian (European)/women/id00735/00037_id00823_wavtolip.mp4
+id735,D,val,FakeVideo-FakeAudio/Caucasian (European)/women/id00735/00037_id03844_AEAEN1Lns2c_faceswap_id00373_wavtolip.mp4
+id7377,A,train,RealVideo-RealAudio/Asian (South)/women/id07377/00025.mp4
+id7377,B,train,RealVideo-FakeAudio/Asian (South)/women/id07377/00025_fake.mp4
+id7377,C,train,FakeVideo-RealAudio/Asian (South)/women/id07377/00025_id00739_wavtolip.mp4
+id7377,D,train,FakeVideo-FakeAudio/Asian (South)/women/id07377/00025_id06428_A9nvRKd1afA_id07236_wavtolip.mp4
+id7383,A,test,RealVideo-RealAudio/Asian (East)/women/id07383/00011.mp4
+id7383,B,test,RealVideo-FakeAudio/Asian (East)/women/id07383/00011_fake.mp4
+id7383,C,test,FakeVideo-RealAudio/Asian (East)/women/id07383/00011_id07039_wavtolip.mp4
+id7383,D,test,FakeVideo-FakeAudio/Asian (East)/women/id07383/00011_id00935_09fNE0b4Dlg_id09181_wavtolip.mp4
+id739,A,train,RealVideo-RealAudio/Asian (South)/women/id00739/00005.mp4
+id739,B,train,RealVideo-FakeAudio/Asian (South)/women/id00739/00005_fake.mp4
+id739,C,train,FakeVideo-RealAudio/Asian (South)/women/id00739/00005_id00417_GhIZam3v09g_faceswap.mp4
+id739,D,train,FakeVideo-FakeAudio/Asian (South)/women/id00739/00005_id07136_4e43eS5p3_M_id04583_wavtolip.mp4
+id740,A,train,RealVideo-RealAudio/Asian (East)/men/id00740/00015.mp4
+id740,B,train,RealVideo-FakeAudio/Asian (East)/men/id00740/00015_fake.mp4
+id740,C,train,FakeVideo-RealAudio/Asian (East)/men/id00740/00015_id06467_bN8jVda0Byw.mp4
+id740,D,train,FakeVideo-FakeAudio/Asian (East)/men/id00740/00015_id04222_wavtolip.mp4
+id745,A,train,RealVideo-RealAudio/Asian (South)/men/id00745/00165.mp4
+id745,B,train,RealVideo-FakeAudio/Asian (South)/men/id00745/00165_fake.mp4
+id745,C,train,FakeVideo-RealAudio/Asian (South)/men/id00745/00165_id07200_wavtolip.mp4
+id745,D,train,FakeVideo-FakeAudio/Asian (South)/men/id00745/00165_id03945_wavtolip.mp4
+id7463,A,train,RealVideo-RealAudio/Asian (South)/men/id07463/00028.mp4
+id7463,B,train,RealVideo-FakeAudio/Asian (South)/men/id07463/00028_fake.mp4
+id7463,C,train,FakeVideo-RealAudio/Asian (South)/men/id07463/00028_id07210_wavtolip.mp4
+id7463,D,train,FakeVideo-FakeAudio/Asian (South)/men/id07463/00028_id04562_qio_Gs7wjvY_faceswap_id07233_wavtolip.mp4
+id747,A,train,RealVideo-RealAudio/Asian (South)/women/id00747/00053.mp4
+id747,B,train,RealVideo-FakeAudio/Asian (South)/women/id00747/00053_fake.mp4
+id747,C,train,FakeVideo-RealAudio/Asian (South)/women/id00747/00053_id04490_wavtolip.mp4
+id747,D,train,FakeVideo-FakeAudio/Asian (South)/women/id00747/00053_id04927_8MD618FRyfA_id04582_wavtolip.mp4
+id752,A,test,RealVideo-RealAudio/Caucasian (American)/women/id00752/00340.mp4
+id752,B,test,RealVideo-FakeAudio/Caucasian (American)/women/id00752/00340_fake.mp4
+id752,C,test,FakeVideo-RealAudio/Caucasian (American)/women/id00752/00340_0.mp4
+id752,D,test,FakeVideo-FakeAudio/Caucasian (American)/women/id00752/00340_id00848_wavtolip.mp4
+id76,A,train,RealVideo-RealAudio/African/men/id00076/00109.mp4
+id76,B,train,RealVideo-FakeAudio/African/men/id00076/00109_fake.mp4
+id76,C,train,FakeVideo-RealAudio/African/men/id00076/00109_id01717_wavtolip.mp4
+id76,D,train,FakeVideo-FakeAudio/African/men/id00076/00109_id01691_wavtolip.mp4
+id761,A,train,RealVideo-RealAudio/African/men/id00761/00072.mp4
+id761,B,train,RealVideo-FakeAudio/African/men/id00761/00072_fake.mp4
+id761,C,train,FakeVideo-RealAudio/African/men/id00761/00072_id01835_UZbWA0QfXXA.mp4
+id761,D,train,FakeVideo-FakeAudio/African/men/id00761/00072_id01076_9bqxgm5fT58_id01207_wavtolip.mp4
+id763,A,test,RealVideo-RealAudio/Asian (East)/women/id00763/00074.mp4
+id763,B,test,RealVideo-FakeAudio/Asian (East)/women/id00763/00074_fake.mp4
+id763,C,test,FakeVideo-RealAudio/Asian (East)/women/id00763/00074_id04066_wavtolip.mp4
+id763,D,test,FakeVideo-FakeAudio/Asian (East)/women/id00763/00074_id00763_wavtolip.mp4
+id7686,A,train,RealVideo-RealAudio/Asian (South)/women/id07686/00254.mp4
+id7686,B,train,RealVideo-FakeAudio/Asian (South)/women/id07686/00254_fake.mp4
+id7686,C,train,FakeVideo-RealAudio/Asian (South)/women/id07686/00254_id00080_wavtolip.mp4
+id7686,D,train,FakeVideo-FakeAudio/Asian (South)/women/id07686/00254_id03897_wavtolip.mp4
+id7689,A,train,RealVideo-RealAudio/Asian (South)/women/id07689/00028.mp4
+id7689,B,train,RealVideo-FakeAudio/Asian (South)/women/id07689/00028_fake.mp4
+id7689,C,train,FakeVideo-RealAudio/Asian (South)/women/id07689/00028_2.mp4
+id7689,D,train,FakeVideo-FakeAudio/Asian (South)/women/id07689/00028_id03985_01aVtyjfVFM_faceswap_id06254_wavtolip.mp4
+id769,A,train,RealVideo-RealAudio/Asian (South)/men/id00769/00015.mp4
+id769,B,train,RealVideo-FakeAudio/Asian (South)/men/id00769/00015_fake.mp4
+id769,C,train,FakeVideo-RealAudio/Asian (South)/men/id00769/00015_id04554_wavtolip.mp4
+id769,D,train,FakeVideo-FakeAudio/Asian (South)/men/id00769/00015_id07194_NDJaiff98Fo_faceswap_id07161_wavtolip.mp4
+id773,A,train,RealVideo-RealAudio/Asian (South)/men/id00773/00038.mp4
+id773,B,train,RealVideo-FakeAudio/Asian (South)/men/id00773/00038_fake.mp4
+id773,C,train,FakeVideo-RealAudio/Asian (South)/men/id00773/00038_id06354_wavtolip.mp4
+id773,D,train,FakeVideo-FakeAudio/Asian (South)/men/id00773/00038_id00860_wavtolip.mp4
+id7739,A,test,RealVideo-RealAudio/Asian (East)/women/id07739/00019.mp4
+id7739,B,test,RealVideo-FakeAudio/Asian (East)/women/id07739/00019_fake.mp4
+id7739,C,test,FakeVideo-RealAudio/Asian (East)/women/id07739/00019_id04144_wavtolip.mp4
+id7739,D,test,FakeVideo-FakeAudio/Asian (East)/women/id07739/00019_id03379_A32nCObAHiI_id00935_wavtolip.mp4
+id775,A,train,RealVideo-RealAudio/Caucasian (American)/men/id00775/00092.mp4
+id775,B,train,RealVideo-FakeAudio/Caucasian (American)/men/id00775/00092_fake.mp4
+id775,C,train,FakeVideo-RealAudio/Caucasian (American)/men/id00775/00092_id03757_L-M-XbdFLQM.mp4
+id775,D,train,FakeVideo-FakeAudio/Caucasian (American)/men/id00775/00092_id03678_wavtolip.mp4
+id7768,A,train,RealVideo-RealAudio/Asian (South)/men/id07768/00143.mp4
+id7768,B,train,RealVideo-FakeAudio/Asian (South)/men/id07768/00143_fake.mp4
+id7768,C,train,FakeVideo-RealAudio/Asian (South)/men/id07768/00143_id00033_gduDuRWhnlQ.mp4
+id7768,D,train,FakeVideo-FakeAudio/Asian (South)/men/id07768/00143_id03344_vyNnOo6lU0o_id06753_wavtolip.mp4
+id777,A,val,RealVideo-RealAudio/Caucasian (American)/men/id00777/00160.mp4
+id777,B,val,RealVideo-FakeAudio/Caucasian (American)/men/id00777/00160_fake.mp4
+id777,C,val,FakeVideo-RealAudio/Caucasian (American)/men/id00777/00160_id00243_wavtolip.mp4
+id777,D,val,FakeVideo-FakeAudio/Caucasian (American)/men/id00777/00160_id01175_wavtolip.mp4
+id7799,A,train,RealVideo-RealAudio/Asian (East)/women/id07799/00063.mp4
+id7799,B,train,RealVideo-FakeAudio/Asian (East)/women/id07799/00063_fake.mp4
+id7799,C,train,FakeVideo-RealAudio/Asian (East)/women/id07799/00063_id08139_wavtolip.mp4
+id7799,D,train,FakeVideo-FakeAudio/Asian (East)/women/id07799/00063_id09171_B-JRLp6chC0_id09171_wavtolip.mp4
+id78,A,train,RealVideo-RealAudio/Asian (South)/men/id00078/00114.mp4
+id78,B,train,RealVideo-FakeAudio/Asian (South)/men/id00078/00114_fake.mp4
+id78,C,train,FakeVideo-RealAudio/Asian (South)/men/id00078/00114_id07210_0160kET2rUM.mp4
+id78,D,train,FakeVideo-FakeAudio/Asian (South)/men/id00078/00114_id03180_wavtolip.mp4
+id781,A,test,RealVideo-RealAudio/African/men/id00781/00092.mp4
+id781,B,test,RealVideo-FakeAudio/African/men/id00781/00092_fake.mp4
+id781,C,test,FakeVideo-RealAudio/African/men/id00781/00092_id01236_wavtolip.mp4
+id781,D,test,FakeVideo-FakeAudio/African/men/id00781/00092_id02316_wavtolip.mp4
+id7901,A,val,RealVideo-RealAudio/Asian (East)/women/id07901/00040.mp4
+id7901,B,val,RealVideo-FakeAudio/Asian (East)/women/id07901/00040_fake.mp4
+id7901,C,val,FakeVideo-RealAudio/Asian (East)/women/id07901/00040_id06388_wavtolip.mp4
+id7901,D,val,FakeVideo-FakeAudio/Asian (East)/women/id07901/00040_id06060_wavtolip.mp4
+id80,A,test,RealVideo-RealAudio/Asian (South)/women/id00080/00281.mp4
+id80,B,test,RealVideo-FakeAudio/Asian (South)/women/id00080/00281_fake.mp4
+id80,C,test,FakeVideo-RealAudio/Asian (South)/women/id00080/00281_id03815_wavtolip.mp4
+id80,D,test,FakeVideo-FakeAudio/Asian (South)/women/id00080/00281_id00235_wavtolip.mp4
+id806,A,test,RealVideo-RealAudio/Caucasian (European)/women/id00806/00005.mp4
+id806,B,test,RealVideo-FakeAudio/Caucasian (European)/women/id00806/00005_fake.mp4
+id806,C,test,FakeVideo-RealAudio/Caucasian (European)/women/id00806/00005_id01002_eQTviHjyISo.mp4
+id806,D,test,FakeVideo-FakeAudio/Caucasian (European)/women/id00806/00005_id00379_fgkgYHCuk4g_faceswap_id00232_wavtolip.mp4
+id813,A,test,RealVideo-RealAudio/Caucasian (European)/women/id00813/00169.mp4
+id813,B,test,RealVideo-FakeAudio/Caucasian (European)/women/id00813/00169_fake.mp4
+id813,C,test,FakeVideo-RealAudio/Caucasian (European)/women/id00813/00169_id00042_wavtolip.mp4
+id813,D,test,FakeVideo-FakeAudio/Caucasian (European)/women/id00813/00169_id03844_wavtolip.mp4
+id8139,A,val,RealVideo-RealAudio/Asian (East)/women/id08139/00067.mp4
+id8139,B,val,RealVideo-FakeAudio/Asian (East)/women/id08139/00067_fake.mp4
+id8139,C,val,FakeVideo-RealAudio/Asian (East)/women/id08139/00067_id06065_wavtolip.mp4
+id8139,D,val,FakeVideo-FakeAudio/Asian (East)/women/id08139/00067_id03379_wavtolip.mp4
+id816,A,val,RealVideo-RealAudio/Asian (South)/men/id00816/00118.mp4
+id816,B,val,RealVideo-FakeAudio/Asian (South)/men/id00816/00118_fake.mp4
+id816,C,val,FakeVideo-RealAudio/Asian (South)/men/id00816/00118_id07179_wavtolip.mp4
+id816,D,val,FakeVideo-FakeAudio/Asian (South)/men/id00816/00118_id00857_wavtolip.mp4
+id82,A,train,RealVideo-RealAudio/Asian (South)/men/id00082/00052.mp4
+id82,B,train,RealVideo-FakeAudio/Asian (South)/men/id00082/00052_fake.mp4
+id82,C,train,FakeVideo-RealAudio/Asian (South)/men/id00082/00052_id04526_wavtolip.mp4
+id82,D,train,FakeVideo-FakeAudio/Asian (South)/men/id00082/00052_id07200_wavtolip.mp4
+id823,A,train,RealVideo-RealAudio/Caucasian (European)/women/id00823/00125.mp4
+id823,B,train,RealVideo-FakeAudio/Caucasian (European)/women/id00823/00125_fake.mp4
+id823,C,train,FakeVideo-RealAudio/Caucasian (European)/women/id00823/00125_id03371_wavtolip.mp4
+id823,D,train,FakeVideo-FakeAudio/Caucasian (European)/women/id00823/00125_id00434_wavtolip.mp4
+id826,A,train,RealVideo-RealAudio/Caucasian (European)/women/id00826/00065.mp4
+id826,B,train,RealVideo-FakeAudio/Caucasian (European)/women/id00826/00065_fake.mp4
+id826,C,train,FakeVideo-RealAudio/Caucasian (European)/women/id00826/00065_id03816_wavtolip.mp4
+id826,D,train,FakeVideo-FakeAudio/Caucasian (European)/women/id00826/00065_id00068_A7uFnQw--bY_id00806_wavtolip.mp4
+id829,A,train,RealVideo-RealAudio/African/women/id00829/00271.mp4
+id829,B,train,RealVideo-FakeAudio/African/women/id00829/00271_fake.mp4
+id829,C,train,FakeVideo-RealAudio/African/women/id00829/00271_id01907_LBcRkuRq0uY.mp4
+id829,D,train,FakeVideo-FakeAudio/African/women/id00829/00271_id04705_wavtolip.mp4
+id8299,A,train,RealVideo-RealAudio/Asian (East)/men/id08299/00110.mp4
+id8299,B,train,RealVideo-FakeAudio/Asian (East)/men/id08299/00110_fake.mp4
+id8299,C,train,FakeVideo-RealAudio/Asian (East)/men/id08299/00110_1.mp4
+id8299,D,train,FakeVideo-FakeAudio/Asian (East)/men/id08299/00110_id03889_wavtolip.mp4
+id830,A,train,RealVideo-RealAudio/African/men/id00830/00143.mp4
+id830,B,train,RealVideo-FakeAudio/African/men/id00830/00143_fake.mp4
+id830,C,train,FakeVideo-RealAudio/African/men/id00830/00143_id01544_wavtolip.mp4
+id830,D,train,FakeVideo-FakeAudio/African/men/id00830/00143_id00475_xQjvXRcnPvw_id00761_wavtolip.mp4
+id8313,A,train,RealVideo-RealAudio/Asian (South)/men/id08313/00202.mp4
+id8313,B,train,RealVideo-FakeAudio/Asian (South)/men/id08313/00202_fake.mp4
+id8313,C,train,FakeVideo-RealAudio/Asian (South)/men/id08313/00202_id06354_wavtolip.mp4
+id8313,D,train,FakeVideo-FakeAudio/Asian (South)/men/id08313/00202_id04537_wavtolip.mp4
+id8314,A,train,RealVideo-RealAudio/Asian (South)/men/id08314/00028.mp4
+id8314,B,train,RealVideo-FakeAudio/Asian (South)/men/id08314/00028_fake.mp4
+id8314,C,train,FakeVideo-RealAudio/Asian (South)/men/id08314/00028_id04537_wavtolip.mp4
+id8314,D,train,FakeVideo-FakeAudio/Asian (South)/men/id08314/00028_id06753_wavtolip.mp4
+id832,A,train,RealVideo-RealAudio/African/women/id00832/00078.mp4
+id832,B,train,RealVideo-FakeAudio/African/women/id00832/00078_fake.mp4
+id832,C,train,FakeVideo-RealAudio/African/women/id00832/00078_id04437_wavtolip.mp4
+id832,D,train,FakeVideo-FakeAudio/African/women/id00832/00078_id00371_t20i0HtPwW0_faceswap_id00371_wavtolip.mp4
+id835,A,train,RealVideo-RealAudio/Caucasian (American)/women/id00835/00195.mp4
+id835,B,train,RealVideo-FakeAudio/Caucasian (American)/women/id00835/00195_fake.mp4
+id835,C,train,FakeVideo-RealAudio/Caucasian (American)/women/id00835/00195_0.mp4
+id835,D,train,FakeVideo-FakeAudio/Caucasian (American)/women/id00835/00195_id00418_KSTOz7H0OuQ_faceswap_id01225_wavtolip.mp4
+id8397,A,val,RealVideo-RealAudio/Asian (East)/women/id08397/00167.mp4
+id8397,B,val,RealVideo-FakeAudio/Asian (East)/women/id08397/00167_fake.mp4
+id8397,C,val,FakeVideo-RealAudio/Asian (East)/women/id08397/00167_id07799_gO6nidmxrJU.mp4
+id8397,D,val,FakeVideo-FakeAudio/Asian (East)/women/id08397/00167_id06065_wavtolip.mp4
+id8402,A,train,RealVideo-RealAudio/Asian (East)/women/id08402/00092.mp4
+id8402,B,train,RealVideo-FakeAudio/Asian (East)/women/id08402/00092_fake.mp4
+id8402,C,train,FakeVideo-RealAudio/Asian (East)/women/id08402/00092_id06462_wavtolip.mp4
+id8402,D,train,FakeVideo-FakeAudio/Asian (East)/women/id08402/00092_id05631_wavtolip.mp4
+id841,A,test,RealVideo-RealAudio/Caucasian (American)/women/id00841/00078.mp4
+id841,B,test,RealVideo-FakeAudio/Caucasian (American)/women/id00841/00078_fake.mp4
+id841,C,test,FakeVideo-RealAudio/Caucasian (American)/women/id00841/00078_id00145_JveyoCdoCuI.mp4
+id841,D,test,FakeVideo-FakeAudio/Caucasian (American)/women/id00841/00078_id01075_MtJUiHspdT0_id01216_wavtolip.mp4
+id842,A,train,RealVideo-RealAudio/Caucasian (American)/women/id00842/00043.mp4
+id842,B,train,RealVideo-FakeAudio/Caucasian (American)/women/id00842/00043_fake.mp4
+id842,C,train,FakeVideo-RealAudio/Caucasian (American)/women/id00842/00043_id02464_1hxJsZYV7mI.mp4
+id842,D,train,FakeVideo-FakeAudio/Caucasian (American)/women/id00842/00043_id01075_MtJUiHspdT0_id01005_wavtolip.mp4
+id8457,A,test,RealVideo-RealAudio/Asian (South)/men/id08457/00417.mp4
+id8457,B,test,RealVideo-FakeAudio/Asian (South)/men/id08457/00417_fake.mp4
+id8457,C,test,FakeVideo-RealAudio/Asian (South)/men/id08457/00417_id08313_wavtolip.mp4
+id8457,D,test,FakeVideo-FakeAudio/Asian (South)/men/id08457/00417_id04601_wavtolip.mp4
+id848,A,train,RealVideo-RealAudio/Caucasian (American)/women/id00848/00028.mp4
+id848,B,train,RealVideo-FakeAudio/Caucasian (American)/women/id00848/00028_fake.mp4
+id848,C,train,FakeVideo-RealAudio/Caucasian (American)/women/id00848/00028_id00458_wavtolip.mp4
+id848,D,train,FakeVideo-FakeAudio/Caucasian (American)/women/id00848/00028_id03781_jbHfYGVNqTg_id00835_wavtolip.mp4
+id857,A,test,RealVideo-RealAudio/Asian (South)/men/id00857/00347.mp4
+id857,B,test,RealVideo-FakeAudio/Asian (South)/men/id00857/00347_fake.mp4
+id857,C,test,FakeVideo-RealAudio/Asian (South)/men/id00857/00347_id04561_tU_UYY5hSvc.mp4
+id857,D,test,FakeVideo-FakeAudio/Asian (South)/men/id00857/00347_id03344_vyNnOo6lU0o_id08457_wavtolip.mp4
+id860,A,train,RealVideo-RealAudio/Asian (South)/men/id00860/00154.mp4
+id860,B,train,RealVideo-FakeAudio/Asian (South)/men/id00860/00154_fake.mp4
+id860,C,train,FakeVideo-RealAudio/Asian (South)/men/id00860/00154_id04537_G1e1UFopjfI.mp4
+id860,D,train,FakeVideo-FakeAudio/Asian (South)/men/id00860/00154_id07200_quCElxMhW6g_id04562_wavtolip.mp4
+id8613,A,train,RealVideo-RealAudio/Asian (East)/men/id08613/00074.mp4
+id8613,B,train,RealVideo-FakeAudio/Asian (East)/men/id08613/00074_fake.mp4
+id8613,C,train,FakeVideo-RealAudio/Asian (East)/men/id08613/00074_id09143_wavtolip.mp4
+id8613,D,train,FakeVideo-FakeAudio/Asian (East)/men/id08613/00074_id04691_wavtolip.mp4
+id863,A,test,RealVideo-RealAudio/Asian (East)/men/id00863/00069.mp4
+id863,B,test,RealVideo-FakeAudio/Asian (East)/men/id00863/00069_fake.mp4
+id863,C,test,FakeVideo-RealAudio/Asian (East)/men/id00863/00069_id00863_wavtolip.mp4
+id863,D,test,FakeVideo-FakeAudio/Asian (East)/men/id00863/00069_id04884_wavtolip.mp4
+id8652,A,test,RealVideo-RealAudio/Asian (East)/men/id08652/00006.mp4
+id8652,B,test,RealVideo-FakeAudio/Asian (East)/men/id08652/00006_fake.mp4
+id8652,C,test,FakeVideo-RealAudio/Asian (East)/men/id08652/00006_id08652_wavtolip.mp4
+id8652,D,test,FakeVideo-FakeAudio/Asian (East)/men/id08652/00006_id08299_wavtolip.mp4
+id87,A,train,RealVideo-RealAudio/Caucasian (American)/men/id00087/00002.mp4
+id87,B,train,RealVideo-FakeAudio/Caucasian (American)/men/id00087/00002_fake.mp4
+id87,C,train,FakeVideo-RealAudio/Caucasian (American)/men/id00087/00002_id03757_L-M-XbdFLQM.mp4
+id87,D,train,FakeVideo-FakeAudio/Caucasian (American)/men/id00087/00002_id01042_afqWPqWwJIY_id00943_wavtolip.mp4
+id88,A,train,RealVideo-RealAudio/Caucasian (American)/men/id00088/00005.mp4
+id88,B,train,RealVideo-FakeAudio/Caucasian (American)/men/id00088/00005_fake.mp4
+id88,C,train,FakeVideo-RealAudio/Caucasian (American)/men/id00088/00005_id01035_wavtolip.mp4
+id88,D,train,FakeVideo-FakeAudio/Caucasian (American)/men/id00088/00005_id01124_wavtolip.mp4
+id8819,A,test,RealVideo-RealAudio/Asian (East)/women/id08819/00052.mp4
+id8819,B,test,RealVideo-FakeAudio/Asian (East)/women/id08819/00052_fake.mp4
+id8819,C,test,FakeVideo-RealAudio/Asian (East)/women/id08819/00052_id07039_wavtolip.mp4
+id8819,D,test,FakeVideo-FakeAudio/Asian (East)/women/id08819/00052_id07739_TmuvLVNBm8o_id07799_wavtolip.mp4
+id897,A,train,RealVideo-RealAudio/Caucasian (European)/women/id00897/00005.mp4
+id897,B,train,RealVideo-FakeAudio/Caucasian (European)/women/id00897/00005_fake.mp4
+id897,C,train,FakeVideo-RealAudio/Caucasian (European)/women/id00897/00005_id00813_dKs9CWJIkSI.mp4
+id897,D,train,FakeVideo-FakeAudio/Caucasian (European)/women/id00897/00005_id00271_wavtolip.mp4
+id9053,A,train,RealVideo-RealAudio/Asian (East)/men/id09053/00005.mp4
+id9053,B,train,RealVideo-FakeAudio/Asian (East)/men/id09053/00005_fake.mp4
+id9053,C,train,FakeVideo-RealAudio/Asian (East)/men/id09053/00005_id02553_QTahH2rc8go.mp4
+id9053,D,train,FakeVideo-FakeAudio/Asian (East)/men/id09053/00005_id04789_wavtolip.mp4
+id909,A,train,RealVideo-RealAudio/Caucasian (European)/men/id00909/00037.mp4
+id909,B,train,RealVideo-FakeAudio/Caucasian (European)/men/id00909/00037_fake.mp4
+id909,C,train,FakeVideo-RealAudio/Caucasian (European)/men/id00909/00037_id00183_z2DhZllPWUQ.mp4
+id909,D,train,FakeVideo-FakeAudio/Caucasian (European)/men/id00909/00037_id01098_wavtolip.mp4
+id9116,A,train,RealVideo-RealAudio/Asian (East)/women/id09116/00026.mp4
+id9116,B,train,RealVideo-FakeAudio/Asian (East)/women/id09116/00026_fake.mp4
+id9116,C,train,FakeVideo-RealAudio/Asian (East)/women/id09116/00026_id00579_wavtolip.mp4
+id9116,D,train,FakeVideo-FakeAudio/Asian (East)/women/id09116/00026_id03211_HK4oe6Hi91E_id06443_wavtolip.mp4
+id9125,A,train,RealVideo-RealAudio/Asian (East)/women/id09125/00098.mp4
+id9125,B,train,RealVideo-FakeAudio/Asian (East)/women/id09125/00098_fake.mp4
+id9125,C,train,FakeVideo-RealAudio/Asian (East)/women/id09125/00098_id09181_ypUYBHscgD8.mp4
+id9125,D,train,FakeVideo-FakeAudio/Asian (East)/women/id09125/00098_id07799_wavtolip.mp4
+id9143,A,val,RealVideo-RealAudio/Asian (East)/men/id09143/00056.mp4
+id9143,B,val,RealVideo-FakeAudio/Asian (East)/men/id09143/00056_fake.mp4
+id9143,C,val,FakeVideo-RealAudio/Asian (East)/men/id09143/00056_id07102_4gKPlwvjpsI.mp4
+id9143,D,val,FakeVideo-FakeAudio/Asian (East)/men/id09143/00056_id01204_biYGqpYBp7o_faceswap_id03889_wavtolip.mp4
+id9171,A,train,RealVideo-RealAudio/Asian (East)/women/id09171/00092.mp4
+id9171,B,train,RealVideo-FakeAudio/Asian (East)/women/id09171/00092_fake.mp4
+id9171,C,train,FakeVideo-RealAudio/Asian (East)/women/id09171/00092_id04057_SmHwNbR-498_faceswap.mp4
+id9171,D,train,FakeVideo-FakeAudio/Asian (East)/women/id09171/00092_id06065_Rni34oVUpTA_id09171_wavtolip.mp4
+id9174,A,train,RealVideo-RealAudio/Asian (East)/women/id09174/00015.mp4
+id9174,B,train,RealVideo-FakeAudio/Asian (East)/women/id09174/00015_fake.mp4
+id9174,C,train,FakeVideo-RealAudio/Asian (East)/women/id09174/00015_id07039_wavtolip.mp4
+id9174,D,train,FakeVideo-FakeAudio/Asian (East)/women/id09174/00015_id00137_wavtolip.mp4
+id9175,A,train,RealVideo-RealAudio/Asian (East)/women/id09175/00072.mp4
+id9175,B,train,RealVideo-FakeAudio/Asian (East)/women/id09175/00072_fake.mp4
+id9175,C,train,FakeVideo-RealAudio/Asian (East)/women/id09175/00072_id04701_7mnc8w6jRlM.mp4
+id9175,D,train,FakeVideo-FakeAudio/Asian (East)/women/id09175/00072_id04701_7mnc8w6jRlM_faceswap_id06462_wavtolip.mp4
+id9181,A,train,RealVideo-RealAudio/Asian (East)/women/id09181/00048.mp4
+id9181,B,train,RealVideo-FakeAudio/Asian (East)/women/id09181/00048_fake.mp4
+id9181,C,train,FakeVideo-RealAudio/Asian (East)/women/id09181/00048_id09181_wavtolip.mp4
+id9181,D,train,FakeVideo-FakeAudio/Asian (East)/women/id09181/00048_id08397_wavtolip.mp4
+id919,A,train,RealVideo-RealAudio/Caucasian (European)/men/id00919/00063.mp4
+id919,B,train,RealVideo-FakeAudio/Caucasian (European)/men/id00919/00063_fake.mp4
+id919,C,train,FakeVideo-RealAudio/Caucasian (European)/men/id00919/00063_id01052_wavtolip.mp4
+id919,D,train,FakeVideo-FakeAudio/Caucasian (European)/men/id00919/00063_id01156_wavtolip.mp4
+id935,A,train,RealVideo-RealAudio/Asian (East)/women/id00935/00005.mp4
+id935,B,train,RealVideo-FakeAudio/Asian (East)/women/id00935/00005_fake.mp4
+id935,C,train,FakeVideo-RealAudio/Asian (East)/women/id00935/00005_id06054_EicsCdNDfBs.mp4
+id935,D,train,FakeVideo-FakeAudio/Asian (East)/women/id00935/00005_id06054_wavtolip.mp4
+id943,A,train,RealVideo-RealAudio/Caucasian (American)/men/id00943/00304.mp4
+id943,B,train,RealVideo-FakeAudio/Caucasian (American)/men/id00943/00304_fake.mp4
+id943,C,train,FakeVideo-RealAudio/Caucasian (American)/men/id00943/00304_id00179_Ux9OYyipQi8.mp4
+id943,D,train,FakeVideo-FakeAudio/Caucasian (American)/men/id00943/00304_id00179_Ux9OYyipQi8_id00179_wavtolip.mp4
+id944,A,test,RealVideo-RealAudio/African/men/id00944/00135.mp4
+id944,B,test,RealVideo-FakeAudio/African/men/id00944/00135_fake.mp4
+id944,C,test,FakeVideo-RealAudio/African/men/id00944/00135_id01972_wavtolip.mp4
+id944,D,test,FakeVideo-FakeAudio/African/men/id00944/00135_id02494_wavtolip.mp4
+id945,A,train,RealVideo-RealAudio/Caucasian (American)/men/id00945/00107.mp4
+id945,B,train,RealVideo-FakeAudio/Caucasian (American)/men/id00945/00107_fake.mp4
+id945,C,train,FakeVideo-RealAudio/Caucasian (American)/men/id00945/00107_id00049_wavtolip.mp4
+id945,D,train,FakeVideo-FakeAudio/Caucasian (American)/men/id00945/00107_id01105_wavtolip.mp4
+id946,A,train,RealVideo-RealAudio/Caucasian (European)/men/id00946/00126.mp4
+id946,B,train,RealVideo-FakeAudio/Caucasian (European)/men/id00946/00126_fake.mp4
+id946,C,train,FakeVideo-RealAudio/Caucasian (European)/men/id00946/00126_id00990_G-qzOIgxEoE_faceswap.mp4
+id946,D,train,FakeVideo-FakeAudio/Caucasian (European)/men/id00946/00126_id00063_wavtolip.mp4
+id963,A,train,RealVideo-RealAudio/Caucasian (European)/men/id00963/00028.mp4
+id963,B,train,RealVideo-FakeAudio/Caucasian (European)/men/id00963/00028_fake.mp4
+id963,C,train,FakeVideo-RealAudio/Caucasian (European)/men/id00963/00028_id00192_wavtolip.mp4
+id963,D,train,FakeVideo-FakeAudio/Caucasian (European)/men/id00963/00028_id00999_wavtolip.mp4
+id97,A,train,RealVideo-RealAudio/Caucasian (American)/women/id00097/00162.mp4
+id97,B,train,RealVideo-FakeAudio/Caucasian (American)/women/id00097/00162_fake.mp4
+id97,C,train,FakeVideo-RealAudio/Caucasian (American)/women/id00097/00162_id03781_wavtolip.mp4
+id97,D,train,FakeVideo-FakeAudio/Caucasian (American)/women/id00097/00162_id00272_VLY1boTtbRM_id00190_wavtolip.mp4
+id971,A,train,RealVideo-RealAudio/Caucasian (American)/men/id00971/00253.mp4
+id971,B,train,RealVideo-FakeAudio/Caucasian (American)/men/id00971/00253_fake.mp4
+id971,C,train,FakeVideo-RealAudio/Caucasian (American)/men/id00971/00253_id01168_Uz7M0nTbgWM.mp4
+id971,D,train,FakeVideo-FakeAudio/Caucasian (American)/men/id00971/00253_id01210_sMdOO7NqsGY_id04216_wavtolip.mp4
+id98,A,test,RealVideo-RealAudio/Caucasian (American)/women/id00098/00004.mp4
+id98,B,test,RealVideo-FakeAudio/Caucasian (American)/women/id00098/00004_fake.mp4
+id98,C,test,FakeVideo-RealAudio/Caucasian (American)/women/id00098/00004_id00616_wavtolip.mp4
+id98,D,test,FakeVideo-FakeAudio/Caucasian (American)/women/id00098/00004_id00616_xT51pPmksJw_faceswap_id01223_wavtolip.mp4
+id981,A,train,RealVideo-RealAudio/Caucasian (European)/men/id00981/00092.mp4
+id981,B,train,RealVideo-FakeAudio/Caucasian (European)/men/id00981/00092_fake.mp4
+id981,C,train,FakeVideo-RealAudio/Caucasian (European)/men/id00981/00092_id00292_qELK8N_DykA.mp4
+id981,D,train,FakeVideo-FakeAudio/Caucasian (European)/men/id00981/00092_id00292_qELK8N_DykA_faceswap_id01099_wavtolip.mp4
+id987,A,train,RealVideo-RealAudio/African/men/id00987/00160.mp4
+id987,B,train,RealVideo-FakeAudio/African/men/id00987/00160_fake.mp4
+id987,C,train,FakeVideo-RealAudio/African/men/id00987/00160_id02316_yrrNcmZ-xmI.mp4
+id987,D,train,FakeVideo-FakeAudio/African/men/id00987/00160_id02316_yrrNcmZ-xmI_id01856_wavtolip.mp4
+id990,A,train,RealVideo-RealAudio/Caucasian (European)/men/id00990/00160.mp4
+id990,B,train,RealVideo-FakeAudio/Caucasian (European)/men/id00990/00160_fake.mp4
+id990,C,train,FakeVideo-RealAudio/Caucasian (European)/men/id00990/00160_id00946_QAiHZhQZksQ.mp4
+id990,D,train,FakeVideo-FakeAudio/Caucasian (European)/men/id00990/00160_id00187_wavtolip.mp4
+id999,A,train,RealVideo-RealAudio/Caucasian (European)/men/id00999/00028.mp4
+id999,B,train,RealVideo-FakeAudio/Caucasian (European)/men/id00999/00028_fake.mp4
+id999,C,train,FakeVideo-RealAudio/Caucasian (European)/men/id00999/00028_id01157_yDgqfOWVKko.mp4
+id999,D,train,FakeVideo-FakeAudio/Caucasian (European)/men/id00999/00028_id01102_aGFUkdgmo3A_id00225_wavtolip.mp4
